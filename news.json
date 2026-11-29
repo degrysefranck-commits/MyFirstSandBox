@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T14:39:22Z",
+  "updated_at": "2026-11-29T14:40:05Z",
   "themes": {
     "art": {
       "label": "🎨 Art",
@@ -10,24 +10,24 @@
       ],
       "items": [
         {
-          "title": "Pour les 40 ans d’Orsay, agnès b. signe une collection inspirée de deux emblèmes du musée",
-          "link": "https://www.beauxarts.com/lifestyle/pour-les-40-ans-dorsay-agnes-b-signe-une-collection-inspiree-de-deux-emblemes-du-musee/",
-          "published": "Sat, 28 Nov 2026 12:00:32 +0000",
-          "image": "https://media.beauxarts.com/uploads/2026/11/uneno-title-1-1300x975.jpg",
-          "source": "Beaux Arts"
-        },
-        {
-          "title": "À Marseille, l’exposition de Louisa Babari sonde le pouvoir des mots, de Jacques Vergès aux poésies arabes",
-          "link": "https://www.connaissancedesarts.com/arts-expositions/marseille/a-marseille-lexposition-de-louisa-babari-sonde-le-pouvoir-des-mots-de-jacques-verges-aux-poesies-arabes-11218848/",
-          "published": "Sat, 28 Nov 2026 12:00:00 +0000",
-          "image": "https://www.connaissancedesarts.com/wp-content/thumbnails/uploads/2026/11/cdadec26_babari_3-tt-width-653-height-946-fill-0-crop-0-bgcolor-eeeeee.jpg",
+          "title": "« Le territoire est un objet en relief » : aux Archives nationales, l’art contemporain déchire, brode et recompose les cartes",
+          "link": "https://www.connaissancedesarts.com/arts-expositions/art-contemporain/le-territoire-est-un-objet-en-relief-aux-archives-nationales-lart-contemporain-dechire-brode-et-recompose-les-cartes-11218816/",
+          "published": "Sun, 29 Nov 2026 10:44:01 +0000",
+          "image": "https://www.connaissancedesarts.com/wp-content/thumbnails/uploads/2026/11/cda26_contemporain_cassini_pernot-tt-width-653-height-436-fill-0-crop-0-bgcolor-eeeeee.jpg",
           "source": "Connaissance des Arts"
         },
         {
-          "title": "Exposition à Paris : le Japon s’invite au cœur des collections du musée des Arts décoratifs, entre Renaissance et design",
-          "link": "https://www.connaissancedesarts.com/metiers_art/savoir-faire/exposition-a-paris-le-japon-sinvite-au-coeur-des-collections-du-musee-des-arts-decoratifs-entre-renaissance-et-design-11219005/",
-          "published": "Sat, 28 Nov 2026 09:00:28 +0000",
-          "image": "https://www.connaissancedesarts.com/wp-content/thumbnails/uploads/2026/11/cda26_expo_paris_mad_kyoto_paris_kyoto_nina_fradet_portrait-tt-width-653-height-817-fill-0-crop-0-bgcolor-eeeeee.jpg",
+          "title": "Dans le sillage d’Art Basel Miami, 8 adresses pour prendre le pouls de la « Magic City »",
+          "link": "https://www.beauxarts.com/lifestyle/dans-le-sillage-dart-basel-miami-8-adresses-pour-prendre-le-pouls-de-la-magic-city/",
+          "published": "Sun, 29 Nov 2026 09:00:22 +0000",
+          "image": "https://media.beauxarts.com/uploads/2026/11/unemiami-hemis_4667814-1300x975.jpg",
+          "source": "Beaux Arts"
+        },
+        {
+          "title": "« La cathédrale me tombait dessus » : Monet au musée de l’Orangerie, 40 chefs-d’œuvre où le temps se fait lumière",
+          "link": "https://www.connaissancedesarts.com/arts-expositions/paris/la-cathedrale-me-tombait-dessus-monet-au-musee-de-lorangerie-40-chefs-doeuvre-ou-le-temps-se-fait-lumiere-11218992/",
+          "published": "Sun, 29 Nov 2026 06:31:53 +0000",
+          "image": "https://www.connaissancedesarts.com/wp-content/thumbnails/uploads/2026/11/cdanov26_monet-temps_londres2-tt-width-653-height-436-fill-0-crop-0-bgcolor-eeeeee.jpg",
           "source": "Connaissance des Arts"
         }
       ]
@@ -36,29 +36,30 @@
       "label": "🚗 Auto",
       "source": "https://www.autoplus.fr/rss",
       "sources": [
+        "Auto Plus",
         "Auto Moto"
       ],
       "items": [
         {
-          "title": "Formule 1 : un troisième manufacturier entre dans la course face à Pirelli",
-          "link": "https://sports.auto-moto.com/f1/actualite/formule-1-un-troisieme-manufacturier-entre-dans-la-course-face-a-pirelli-42925",
-          "published": "Sat, 28 Nov 2026 14:05:00 +0100",
-          "image": "https://static.wui.fr/28/2026/11/photo_article/42925/393570/1200-L-formule-1-un-troisime-manufacturier-entre-dans-la-course-face-pirelli.jpg",
+          "title": "Grand Prix de Valence : Marquez sur le podium pour sa dernière course, les Français dans les points",
+          "link": "https://sports.auto-moto.com/moto-gp/grand-prix-de-valence-marquez-sur-le-podium-pour-sa-derniere-course-les-francais-dans-les-points-43041",
+          "published": "Sun, 29 Nov 2026 14:46:00 +0100",
+          "image": "https://static.wui.fr/28/2026/11/photo_article/43041/393599/1200-L-grand-prix-de-valence-marquez-sur-le-podium-pour-sa-dernire-course-les-franais-dans-les-points.jpg",
           "source": "Auto Moto"
         },
         {
-          "title": "MotoGP : un départ majeur pour KTM après huit années de collaboration",
-          "link": "https://sports.auto-moto.com/moto-gp/motogp-un-depart-majeur-pour-ktm-apres-huit-annees-de-collaboration-42913",
-          "published": "Sat, 28 Nov 2026 13:00:00 +0100",
-          "image": "https://static.wui.fr/28/2026/11/photo_article/42913/393567/1200-L-motogp-un-dpart-majeur-pour-ktm-aprs-huit-annes-de-collaboration.jpg",
+          "title": "Grand Prix de Valence : pour sa dernière course, Marquez prend la tête au premier virage, le départ en vidéo",
+          "link": "https://sports.auto-moto.com/moto-gp/grand-prix-de-valence-pour-sa-derniere-course-marquez-prend-la-tete-au-premier-virage-le-depart-en-video-43037",
+          "published": "Sun, 29 Nov 2026 14:06:00 +0100",
+          "image": "https://static.wui.fr/28/2026/11/photo_article/43037/393598/1200-L-grand-prix-de-valence-pour-sa-dernire-course-marquez-prend-la-tte-au-premier-virage-le-dpart-en-vido.jpg",
           "source": "Auto Moto"
         },
         {
-          "title": "Grand Prix de Valence : « Je vais demander la VAR », Márquez ironise sur le chrono de Bezzecchi",
-          "link": "https://sports.auto-moto.com/moto-gp/grand-prix-de-valence-je-vais-demander-la-var-marquez-ironise-sur-le-chrono-de-bezzecchi-42919",
-          "published": "Sat, 28 Nov 2026 12:30:00 +0100",
-          "image": "https://static.wui.fr/28/2026/11/photo_article/42919/393569/1200-L-grand-prix-de-valence-je-vais-demander-la-var-mrquez-ironise-sur-le-chrono-de-bezzecchi.jpg",
-          "source": "Auto Moto"
+          "title": "Essai rétro : la Citroën D Super 5 (1972)",
+          "link": "https://www.autoplus.fr/voiture-ancienne/essai-retro-la-citroen-d-super-5-1972-1478780.html?utm_source=rss_feed&utm_medium=link&utm_campaign=unknown",
+          "published": "Sun, 29 Nov 2026 13:00:12 +0000",
+          "image": "https://sf1.autoplus.fr/wp-content/uploads/autoplus/2026/11/45-essai-retro-citroen-d-super-5-1972-adrien-cortesi-eras-1.jpg",
+          "source": "Auto Plus"
         }
       ]
     },
@@ -71,24 +72,24 @@
       ],
       "items": [
         {
-          "title": "James Gray, réalisateur de « Paper Tiger » : « La dimension sensorielle du cinéma est primordiale, c’est ce qui résiste le mieux au temps »",
-          "link": "https://www.lemonde.fr/culture/article/2026/11/28/james-gray-realisateur-de-paper-tiger-la-dimension-sensorielle-du-cinema-est-primordiale-c-est-ce-qui-resiste-le-mieux-au-temps_6816108_3246.html",
-          "published": "Sat, 28 Nov 2026 14:00:18 +0100",
-          "image": "https://img.lemde.fr/2026/11/06/0/0/3194/1597/644/322/60/0/a2ad5a0_ftp-1-mekejcfbqrjy-7ecebcc1d3fd428a8e9c402fb6e90b70-0-0b40fb16d5ae43539a99632ea83d2857.jpg",
+          "title": "Loa Mercury s’affranchit des genres avec son premier album « Big Bang » entre chanson française et trap",
+          "link": "https://www.lemonde.fr/culture/article/2026/11/29/loa-mercury-s-affranchit-des-genres-avec-son-premier-album-big-bang-entre-chanson-francaise-et-trap_6816333_3246.html",
+          "published": "Sun, 29 Nov 2026 12:00:17 +0100",
+          "image": "https://img.lemde.fr/2026/11/24/42/0/5350/2675/644/322/60/0/043b90d_upload-1-c8dvibyw0k2r-loa-mercury-fifou-juin261208.jpg",
           "source": "Le Monde Culture"
         },
         {
-          "title": "Pour Alba Rohrwacher, actrice dans « Un bon petit soldat », « le jeu doit être un prolongement de la vie pour arriver au cœur de l’humain »",
-          "link": "https://www.lemonde.fr/culture/article/2026/11/28/pour-alba-rohrwacher-actrice-dans-un-bon-petit-soldat-le-jeu-doit-etre-un-prolongement-de-la-vie-pour-arriver-au-c-ur-de-l-humain_6816098_3246.html",
-          "published": "Sat, 28 Nov 2026 12:00:11 +0100",
-          "image": "https://img.lemde.fr/2026/11/20/300/0/5504/2752/644/322/60/0/f2b0407_upload-1-cmbfn7ihwfbt-000-c7u62p3.jpg",
+          "title": "« Démocratiser le mécénat, c’est permettre à un commerçant, à un cabinet d’avocats ou à une PME de soutenir un projet culturel qu’aucun ne financerait seul »",
+          "link": "https://www.lemonde.fr/idees/article/2026/11/29/democratiser-le-mecenat-c-est-permettre-a-un-commercant-a-un-cabinet-d-avocats-ou-a-une-pme-de-soutenir-un-projet-culturel-qu-aucun-ne-financerait-seul_6816330_3232.html",
+          "published": "Sun, 29 Nov 2026 11:00:11 +0100",
+          "image": "https://img.lemde.fr/2026/11/20/125/0/1500/750/644/322/60/0/8d6f475_upload-1-vn3cepbfzjfn-frame-1507.jpg",
           "source": "Le Monde Culture"
         },
         {
-          "title": "Charlotte Dipanda, reine africaine",
-          "link": "https://www.france24.com/fr/%C3%A9missions/l%C3%A9gendes-urbaines/20261127-charlotte-dipanda-reine-africaine",
-          "published": "Fri, 27 Nov 2026 18:00:46 GMT",
-          "image": "https://s.france24.com/media/display/a1a81bca-ea51-11f1-8ee0-77d069279b82/w:1024/p:16x9/CHARLOTTE-DIPANDA-MINIATURE-YOUTUBE.jpg",
+          "title": "Mike Love, cofondateur des Beach Boys, est mort à 85 ans",
+          "link": "https://www.france24.com/fr/culture/20261129-mike-love-cofondateur-des-beach-boys-est-mort-%C3%A0-85-ans",
+          "published": "Sun, 29 Nov 2026 06:29:06 GMT",
+          "image": "https://s.france24.com/media/display/f262aa68-ebbd-11f1-a904-77d069279b82/w:1024/p:16x9/AP26333170477476.jpg",
           "source": "France 24 Culture"
         }
       ]
@@ -103,25 +104,25 @@
       ],
       "items": [
         {
-          "title": "Dernier appel : la Honor Pad 10 se vend par palettes à -49%, une aubaine ⚡️",
-          "link": "https://www.01net.com/bons-plans/dernier-appel-la-honor-pad-10-se-vend-par-palettes-a-49-une-aubaine.html",
-          "published": "Sat, 28 Nov 2026 14:21:48 +0000",
-          "image": "https://www.01net.com/app/uploads/2026/11/Honor-Pad-10-1344x896.jpg",
+          "title": "2x moins cher que les AirPods Max, la réf ultime des casques Sony tape droit dans le mille (-41%)",
+          "link": "https://www.01net.com/bons-plans/2x-moins-cher-que-les-airpods-max-la-ref-ultime-des-casques-sony-tape-droit-dans-le-mille-41.html",
+          "published": "Sun, 29 Nov 2026 13:35:13 +0000",
+          "image": "https://www.01net.com/app/uploads/2025/11/casque-Sony-WH-1000XM6-noir-1344x896.jpg",
           "source": "01net"
         },
         {
-          "title": "Netflix : les meilleures séries comiques de la plateforme pour vous redonner le sourire",
-          "link": "https://www.numerama.com/pop-culture/2383695-netflix-les-meilleures-series-comiques-de-la-plateforme-pour-vous-redonner-le-sourire.html",
-          "published": "Sat, 28 Nov 2026 14:20:00 +0000",
-          "image": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/11/capture-decran-2026-11-24-a-173603.png?resize=1200,675&key=1f1a5c01",
-          "source": "Numerama"
+          "title": "Firefox consacre un quart de ses efforts aux failles, sept mois après les 271 trouvées par Mythos",
+          "link": "https://www.01net.com/actualites/firefox-consacre-un-quart-de-ses-efforts-aux-failles-sept-mois-apres-les-271-trouvees-par-mythos.html",
+          "published": "Sun, 29 Nov 2026 13:06:51 +0000",
+          "image": "https://www.01net.com/app/uploads/2026/09/Firefox-1344x756.jpg",
+          "source": "01net"
         },
         {
-          "title": "Honor Magic 8 Pro : bradé à -44%, le Honor Magic 8 Pro se vend par camions (ce samedi seulement) 🚛",
-          "link": "https://www.01net.com/bons-plans/honor-magic-8-pro-avec-44-ce-honor-magic-8-pro-va-partir-aussi-vite-quil-est-arrive.html",
-          "published": "Sat, 28 Nov 2026 13:06:05 +0000",
-          "image": "https://www.01net.com/app/uploads/2026/11/honor-magic-8-pro-cyan-1344x896.jpg",
-          "source": "01net"
+          "title": "J’ai abandonné mes AirPods pour des écouteurs filaires : test des Bose Noise Cancelling Wired Earbuds",
+          "link": "https://www.presse-citron.net/test-bose-noise-cancelling-wired-earbuds/",
+          "published": "Sun, 29 Nov 2026 13:00:41 +0000",
+          "image": "https://www.presse-citron.net/app/uploads/2026/11/test-bose-ecouteurs-filaires-2026-ecoute-musique-880x587.jpg",
+          "source": "Presse Citron"
         }
       ]
     },
@@ -135,25 +136,25 @@
       ],
       "items": [
         {
+          "title": "Et si votre télé tournait une série sur vous grâce à l’IA ? L’étonnant projet de Google",
+          "link": "https://www.01net.com/actualites/google-voulait-faire-de-vous-la-star-de-series-generees-par-ia-et-cest-encore-plus-dystopique-que-ca-en-a-lair.html",
+          "published": "Sun, 29 Nov 2026 11:08:36 +0000",
+          "image": "https://www.01net.com/app/uploads/2025/11/google-tv-telecommande-2.jpg",
+          "source": "01net IA"
+        },
+        {
+          "title": "GTA 6 sur PC, Superintelligence et hypothèse de Riemann – le récap tech de la semaine",
+          "link": "https://www.numerama.com/tech/2386809-gta-6-sur-pc-superintelligence-et-hypothese-de-riemann-le-recap-tech-de-la-semaine.html",
+          "published": "Sat, 28 Nov 2026 15:13:00 +0000",
+          "image": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/05/1-27.jpg?resize=1200,675&key=17f28304",
+          "source": "Numerama IA"
+        },
+        {
           "title": "SAP préparerait au moins 10 000 suppressions de postes en priorité dans le développement et la vente",
           "link": "https://www.actuia.com/actualite/sap-preparerait-au-moins-10-000-suppressions-de-postes-en-priorite-dans-le-developpement-et-la-vente/",
           "published": "Sat, 28 Nov 2026 10:56:54 +0000",
           "image": "https://www.actuia.com/storage/uploads/generated/11643-4czxro3n-1200.jpg",
           "source": "ActuIA"
-        },
-        {
-          "title": "« La singularité a déjà commencé » : l’IA écrit des preuves plus vite que les mathématiciens ne peuvent les lire, et selon le cofondateur d’Anthropic ce n’est que le début",
-          "link": "https://www.numerama.com/tech/2387031-la-singularite-a-deja-commence-lia-ecrit-des-preuves-plus-vite-que-les-mathematiciens-ne-peuvent-les-lire-et-selon-le-cofondateur-danthropic-ce-nest-que-le-debut.html",
-          "published": "Sat, 28 Nov 2026 08:53:03 +0000",
-          "image": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/11/preuve-math-2.jpg?resize=1200,675&key=d06782f0",
-          "source": "Numerama IA"
-        },
-        {
-          "title": "Anthropic a trouvé le moyen de piéger un Claude désobéissant",
-          "link": "https://www.01net.com/actualites/anthropic-a-trouve-le-moyen-de-pieger-un-claude-desobeissant.html",
-          "published": "Fri, 27 Nov 2026 16:00:19 +0000",
-          "image": "https://www.01net.com/app/uploads/2025/08/Claude-IA-Anthropic-1344x896.jpg",
-          "source": "01net IA"
         }
       ]
     },
@@ -166,24 +167,24 @@
       ],
       "items": [
         {
-          "title": "Mexique : premiers résultats positifs pour la politique sécuritaire de la présidente Claudia Sheinbaum",
-          "link": "https://www.lemonde.fr/international/article/2026/11/28/mexique-premiers-resultats-positifs-pour-la-politique-securitaire-de-la-presidente-claudia-sheinbaum_6816113_3210.html",
-          "published": "Sat, 28 Nov 2026 15:12:34 +0100",
-          "image": "https://img.lemde.fr/2026/11/22/563/0/5327/2663/644/322/60/0/56a7f94_ftp-1-8rguqpjfbjt1-2026-11-22t023856z-1842618416-rc27rba873u7-rtrmadp-3-mexico-chapoisidro.JPG",
-          "source": "Le Monde International"
-        },
-        {
-          "title": "Ukraine : Melania Trump coordonne le retour de neuf enfants",
-          "link": "https://www.france24.com/fr/vid%C3%A9o/20261128-ukraine-melania-trump-coordonne-le-retour-de-neuf-enfants",
-          "published": "Sat, 28 Nov 2026 14:04:09 GMT",
-          "image": "https://s.france24.com/media/display/3a18377a-eb18-11f1-9519-81bc2b1dcd65/w:1024/p:16x9/FR-20261128-110354-110548-CS.jpg",
+          "title": "Rugby en direct : suivez les retrouvailles explosives entre les Bleus et les Springboks",
+          "link": "https://www.france24.com/fr/sports/20261129-rugby-en-direct-suivez-les-retrouvailles-explosives-entre-les-bleus-et-les-springboks",
+          "published": "Sun, 29 Nov 2026 14:16:03 GMT",
+          "image": "https://s.france24.com/media/display/31951cba-eb38-11f1-aee7-77d069279b82/w:1024/p:16x9/AFS-FRA.png",
           "source": "France 24 Monde"
         },
         {
-          "title": "Projet pétrolier au large des îles Malouines : le tribunal international du droit de la mer rejette la demande de blocage de l’Argentine",
-          "link": "https://www.lemonde.fr/international/article/2026/11/28/projet-petrolier-au-large-des-iles-malouines-le-tribunal-international-du-droit-de-la-mer-rejette-la-demande-de-blocage-de-l-argentine_6816110_3210.html",
-          "published": "Sat, 28 Nov 2026 14:21:59 +0100",
-          "image": "https://img.lemde.fr/2026/11/28/85/0/1024/512/644/322/60/0/b1efb43_upload-1-au4g6jpgtkes-afp-20261110-2304013094-v1-midres-internationaltribunalhearsargentinasrequestto.jpg",
+          "title": "Philippines : le procès de l’ex-président Rodrigo Duterte s’ouvre devant la CPI",
+          "link": "https://www.lemonde.fr/international/article/2026/11/29/philippines-le-proces-de-l-ex-president-rodrigo-duterte-s-ouvre-devant-la-cpi_6816348_3210.html",
+          "published": "Sun, 29 Nov 2026 15:00:11 +0100",
+          "image": "https://img.lemde.fr/2026/11/27/136/0/6192/3096/644/322/60/0/d24e70f_ftp-1-1ycc5schnqqq-2026-11-27t102013z-1188170818-rc2jvoa7oirz-rtrmadp-3-warcrimes-philippines-duterte.JPG",
+          "source": "Le Monde International"
+        },
+        {
+          "title": "Les Suisses favorables à un assouplissement des règles encadrant les exportations d’armes",
+          "link": "https://www.lemonde.fr/international/article/2026/11/29/les-suisses-favorable-a-un-assouplissement-des-regles-encadrant-les-exportations-d-armes_6816319_3211.html",
+          "published": "Sun, 29 Nov 2026 14:52:48 +0100",
+          "image": "https://img.lemde.fr/2026/11/09/421/0/5919/2959/644/322/60/0/47715ef_ftp-1-jauih9j0rrx2-2026-11-09t060012z-1169312314-rc2gcoa1j2dw-rtrmadp-3-swiss-vote-arms.JPG",
           "source": "Le Monde International"
         }
       ]
@@ -197,25 +198,25 @@
       ],
       "items": [
         {
-          "title": "Prisons au Brésil : chaque livre lu retire 4 jours de peine, si un rapport de lecture est validé par la justice",
-          "link": "https://sciencepost.fr/prisons-au-bresil-chaque-livre-lu-retire-4-jours-de-peine-si-un-rapport-de-lecture-est-valide-par-la-justice/",
-          "published": "Sat, 28 Nov 2026 14:30:00 +0000",
-          "image": "https://sciencepost.fr/wp-content/uploads/2026/11/prisons-au-bresil-chaque-livre-lu-ote-4-jours-de-peine-aux-detenus-a-une-condition-featured-1794571655.png",
+          "title": "Les chercheurs ont simulé la rencontre entre une étoile semblable au Soleil et un trou noir microscopique : le plus petit pourrait dévorer le plus grand",
+          "link": "https://www.futura-sciences.com/sciences/actualites/trou-noir-chercheurs-ont-simule-rencontre-etoile-semblable-soleil-trou-noir-microscopique-plus-petit-pourrait-devorer-plus-grand-139694/#xtor%3DRSS-8",
+          "published": "Sun, 29 Nov 2026 15:03:29 +0100",
+          "image": "https://cdn8.futura-sciences.com/buildsv6/images/wide1920/0/8/1/0811c7c96d_50263987_mit-primordialfates-01-press-700x450-cc-1.jpg",
+          "source": "Futura Sciences"
+        },
+        {
+          "title": "Ces cités que l’on croyait perdues : Polonnaruwa, la capitale oubliée des rois du Sri Lanka",
+          "link": "https://www.futura-sciences.com/sciences/actualites/archeologie-ces-cites-on-croyait-perdues-polonnaruwa-capitale-oubliee-rois-sri-lanka-137776/#xtor%3DRSS-8",
+          "published": "Sun, 29 Nov 2026 14:03:49 +0100",
+          "image": "https://cdn8.futura-sciences.com/buildsv6/images/wide1920/0/d/f/0df06ac849_50260809_polon-canonique.jpg",
+          "source": "Futura Sciences"
+        },
+        {
+          "title": "Restée brillante en ondes radio près de vingt ans puis en déclin, la source VT J1906+0849 de notre galaxie a contre toute attente regagné en éclat fin 2025",
+          "link": "https://sciencepost.fr/restee-brillante-en-ondes-radio-pres-de-vingt-ans-puis-en-declin-la-source-vt-j1906-0849-de-notre-galaxie-a-contre-toute-attente-regagne-en-eclat-fin-2025/",
+          "published": "Sun, 29 Nov 2026 09:00:00 +0000",
+          "image": "https://sciencepost.fr/wp-content/uploads/2026/10/aux-confins-de-la-voie-lactee-brille-depuis-vingt-ans-une-source-radio-qui-vient-de-se-rallumer-alor-1792738610.jpg",
           "source": "SciencePost"
-        },
-        {
-          "title": "D’étranges cheveux glacés découverts dans les bois ces jours-ci : ce n’est pas ce que vous croyez !",
-          "link": "https://www.futura-sciences.com/planete/actualites/meteorologie-etranges-cheveux-glaces-decouverts-bois-ces-jours-ci-ce-nest-pas-ce-vous-croyez-139711/#xtor%3DRSS-8",
-          "published": "Sat, 28 Nov 2026 15:08:39 +0100",
-          "image": "https://cdn8.futura-sciences.com/buildsv6/images/largeoriginal/0/7/3/0731c62839_50225957_cheveux-glace.jpg",
-          "source": "Futura Sciences"
-        },
-        {
-          "title": "Nous parlons des langues différentes, mais elles partagent un ancêtre commun : l’ADN ancien éclaire cette histoire vieille de 5 000 ans",
-          "link": "https://www.futura-sciences.com/sciences/actualites/langage-nous-parlons-langues-differentes-mais-elles-partagent-ancetre-commun-adn-ancien-eclaire-cette-histoire-vieille-5-000-ans-139638/#xtor%3DRSS-8",
-          "published": "Sat, 28 Nov 2026 14:03:21 +0100",
-          "image": "https://cdn8.futura-sciences.com/buildsv6/images/wide1920/d/3/7/d37332ff83_50263921_pierres-ale-suede.jpg",
-          "source": "Futura Sciences"
         }
       ]
     },
@@ -228,25 +229,25 @@
       ],
       "items": [
         {
+          "title": "Faut-il désinfecter sa brosse à dents ? Comment ?",
+          "link": "https://www.santemagazine.fr/sante/sante-bucco-dentaire/faut-il-desinfecter-sa-brosse-a-dents-comment-1162054",
+          "published": "Sun, 29 Nov 2026 08:00:00 +0100",
+          "image": "https://i-sam.unimedias.fr/2026/11/23/faut-il-desinfecter-sa-brosse-a-dents.jpg?auto=format%2Ccompress&crop=faces&cs=tinysrgb&fit=max&ixlib=php-4.1.0&w=1500",
+          "source": "Santé Magazine"
+        },
+        {
+          "title": "Se laver le corps avec du shampoing : pourquoi les dermatologues le déconseillent ?",
+          "link": "https://www.santemagazine.fr/beaute-forme/soins-du-corps/se-laver-le-corps-avec-du-shampoing-pourquoi-les-dermatologues-le-deconseillent-1161953",
+          "published": "Sun, 29 Nov 2026 07:40:00 +0100",
+          "image": "https://i-sam.unimedias.fr/2026/11/23/geldouchearticle.jpeg?auto=format%2Ccompress&crop=faces&cs=tinysrgb&fit=max&ixlib=php-4.1.0&w=1500",
+          "source": "Santé Magazine"
+        },
+        {
           "title": "Avec le recul de la vaccination, des maladies oubliées font un inquiétant retour",
           "link": "https://www.sciencesetavenir.fr/sante/vaccination-l-inquietant-retour-des-maladies-oubliees_196281?xtor=RSS-16",
           "published": "Sat, 28 Nov 2026 09:00:00 +0000",
           "image": "https://www.sciencesetavenir.fr/assets/img/2026/11/19/cover-r4x3w1200-6aff08195f2ca-ar-1790897-tf-70236071-1-notext-jpg.jpg",
           "source": "Sciences et Avenir"
-        },
-        {
-          "title": "Pourquoi a-t-on envie de dormir après avoir mangé ?",
-          "link": "https://www.santemagazine.fr/sante/dossiers/physiologie/pourquoi-a-t-on-envie-de-dormir-apres-avoir-mange-1156046",
-          "published": "Sat, 28 Nov 2026 07:30:00 +0100",
-          "image": "https://i-sam.unimedias.fr/2026/08/20/envie-de-dormir-apres-manger.jpg?auto=format%2Ccompress&crop=faces&cs=tinysrgb&fit=max&ixlib=php-4.1.0&w=1500",
-          "source": "Santé Magazine"
-        },
-        {
-          "title": "Suicide et automutilations : les hospitalisations continuent d’augmenter, en particulier chez les jeunes femmes",
-          "link": "https://www.santemagazine.fr/actualites/actualites-sante/suicide-et-automutilations-les-jeunes-femmes-en-premiere-ligne-face-a-une-hausse-continue-des-hospitalisations-1162193",
-          "published": "Fri, 27 Nov 2026 15:57:00 +0100",
-          "image": "https://i-sam.unimedias.fr/2026/11/27/mentalhealth.jpeg?auto=format%2Ccompress&crop=faces&cs=tinysrgb&fit=max&ixlib=php-4.1.0&w=1500",
-          "source": "Santé Magazine"
         }
       ]
     },
@@ -259,17 +260,17 @@
       ],
       "items": [
         {
-          "title": "« Je veux voir grandir ma fille et gagner des courses cet hiver » : le biathlète Quentin Fillon Maillet, Français le plus médaillé aux JO et jeune papa, rêve des Jeux de 2030",
-          "link": "https://www.lemonde.fr/sport/article/2026/11/28/je-veux-voir-grandir-ma-fille-et-gagner-des-courses-cet-hiver-le-biathlete-quentin-fillon-maillet-francais-le-plus-medaille-aux-jo-et-jeune-papa-reve-des-jeux-de-2030_6816087_3242.html",
-          "published": "Sat, 28 Nov 2026 09:18:10 +0100",
-          "image": "https://img.lemde.fr/2026/02/10/293/0/3524/1762/644/322/60/0/6a20dea_ftp-1-xejthmdxywwo-5125897-01-06.jpg",
+          "title": "Biathlon : Eric Perrot s’impose sur le sprint et décroche la première victoire française de la saison de Coupe du monde",
+          "link": "https://www.lemonde.fr/sport/article/2026/11/29/biathlon-eric-perrot-s-impose-sur-le-sprint-et-decroche-la-premiere-victoire-francaise-de-la-saison-de-coupe-du-monde_6816349_3242.html",
+          "published": "Sun, 29 Nov 2026 15:24:13 +0100",
+          "image": "https://img.lemde.fr/2026/11/28/512/0/6144/3072/644/322/60/0/7009b27_ftp-1-jy4gmbiurqcg-afp-d8wd34x.jpg",
           "source": "Le Monde Sport"
         },
         {
-          "title": "Vicki Becho, l’ancienne espoir devenue l’une des principales forces offensives de l’équipe de France de football",
-          "link": "https://www.lemonde.fr/sport/article/2026/11/27/vicki-becho-l-ancienne-espoir-devenue-l-une-des-principales-forces-offensives-de-l-equipe-de-france-de-football_6815888_3242.html",
-          "published": "Fri, 27 Nov 2026 16:30:15 +0100",
-          "image": "https://img.lemde.fr/2026/11/26/469/0/5628/2814/644/322/60/0/f125009_upload-1-waap8ldybsvh-afp-20260605-matusewicz-polandvf260605-nptdi-v1-highres-polandvfrancefifawomens.jpg",
+          "title": "France - Afrique du Sud : Rassie Erasmus, maître du jeu avant le jeu et grand absent de la finale du Championnat des nations",
+          "link": "https://www.lemonde.fr/sport/article/2026/11/29/france-afrique-du-sud-rassie-erasmus-maitre-du-jeu-avant-le-jeu-et-grand-absent-de-la-finale-du-championnat-des-nations_6816337_3242.html",
+          "published": "Sun, 29 Nov 2026 13:00:06 +0100",
+          "image": "https://img.lemde.fr/2026/11/17/80/0/5616/2808/644/322/60/0/28a3c12_ftp-1-u7kwkokbra4e-edf193c5051c4447a51975d5790ada9e-0-eb208197f90a4aa79c17f8415f8928de.jpg",
           "source": "Le Monde Sport"
         },
         {

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T14:39:23Z",
+  "updated_at": "2026-11-29T14:40:07Z",
   "sources": [
     "Google Trends FR (recherches)",
     "Google News FR (une)",
@@ -10,124 +10,124 @@
   ],
   "words": [
     {
-      "word": "deux",
+      "word": "mort",
       "count": 9
     },
     {
-      "word": "présidentielle",
+      "word": "france",
       "count": 8
     },
     {
-      "word": "contre",
-      "count": 6
+      "word": "français",
+      "count": 8
     },
     {
-      "word": "france",
-      "count": 6
+      "word": "espagne",
+      "count": 7
     },
     {
       "word": "monde",
+      "count": 7
+    },
+    {
+      "word": "droite",
       "count": 6
+    },
+    {
+      "word": "eisenkot",
+      "count": 6
+    },
+    {
+      "word": "française",
+      "count": 6
+    },
+    {
+      "word": "israël",
+      "count": 6
+    },
+    {
+      "word": "ministre",
+      "count": 6
+    },
+    {
+      "word": "présidentielle",
+      "count": 6
+    },
+    {
+      "word": "élections",
+      "count": 6
+    },
+    {
+      "word": "ancien",
+      "count": 5
+    },
+    {
+      "word": "championnat",
+      "count": 5
+    },
+    {
+      "word": "direct",
+      "count": 5
+    },
+    {
+      "word": "législatives",
+      "count": 5
+    },
+    {
+      "word": "nations",
+      "count": 5
+    },
+    {
+      "word": "négociations",
+      "count": 5
     },
     {
       "word": "paris",
       "count": 5
     },
     {
-      "word": "employés",
+      "word": "procès",
+      "count": 5
+    },
+    {
+      "word": "robert",
+      "count": 5
+    },
+    {
+      "word": "sud",
+      "count": 5
+    },
+    {
+      "word": "affaire",
       "count": 4
     },
     {
-      "word": "espagne",
+      "word": "afrique",
       "count": 4
     },
     {
-      "word": "français",
+      "word": "beach",
       "count": 4
     },
     {
-      "word": "française",
+      "word": "boulin",
       "count": 4
     },
     {
-      "word": "frappe",
+      "word": "boys",
       "count": 4
     },
     {
-      "word": "gaza",
+      "word": "corps",
       "count": 4
     },
     {
-      "word": "grand",
+      "word": "david",
       "count": 4
     },
     {
-      "word": "israélienne",
+      "word": "deux",
       "count": 4
-    },
-    {
-      "word": "novembre",
-      "count": 4
-    },
-    {
-      "word": "recours",
-      "count": 4
-    },
-    {
-      "word": "russie",
-      "count": 4
-    },
-    {
-      "word": "série",
-      "count": 4
-    },
-    {
-      "word": "tués",
-      "count": 4
-    },
-    {
-      "word": "ukraine",
-      "count": 4
-    },
-    {
-      "word": "violences",
-      "count": 4
-    },
-    {
-      "word": "audrey",
-      "count": 3
-    },
-    {
-      "word": "banquet",
-      "count": 3
-    },
-    {
-      "word": "biarritz",
-      "count": 3
-    },
-    {
-      "word": "black",
-      "count": 3
-    },
-    {
-      "word": "canon",
-      "count": 3
-    },
-    {
-      "word": "cinq",
-      "count": 3
-    },
-    {
-      "word": "comtesse",
-      "count": 3
-    },
-    {
-      "word": "coupe",
-      "count": 3
-    },
-    {
-      "word": "cristo",
-      "count": 3
     }
   ]
 }
