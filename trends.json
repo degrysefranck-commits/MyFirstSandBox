@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T14:40:07Z",
+  "updated_at": "2026-11-30T17:36:49Z",
   "sources": [
     "Google Trends FR (recherches)",
     "Google News FR (une)",
@@ -10,19 +10,51 @@
   ],
   "words": [
     {
-      "word": "mort",
+      "word": "sarkozy",
+      "count": 13
+    },
+    {
+      "word": "nicolas",
+      "count": 11
+    },
+    {
+      "word": "droite",
       "count": 9
     },
     {
-      "word": "france",
+      "word": "libyen",
+      "count": 9
+    },
+    {
+      "word": "appel",
       "count": 8
     },
     {
-      "word": "français",
+      "word": "financement",
       "count": 8
+    },
+    {
+      "word": "prison",
+      "count": 8
+    },
+    {
+      "word": "présidentielle",
+      "count": 8
+    },
+    {
+      "word": "affaire",
+      "count": 7
+    },
+    {
+      "word": "cinq",
+      "count": 7
     },
     {
       "word": "espagne",
+      "count": 7
+    },
+    {
+      "word": "france",
       "count": 7
     },
     {
@@ -30,39 +62,15 @@
       "count": 7
     },
     {
-      "word": "droite",
+      "word": "ferme",
       "count": 6
     },
     {
-      "word": "eisenkot",
+      "word": "parti",
       "count": 6
     },
     {
-      "word": "française",
-      "count": 6
-    },
-    {
-      "word": "israël",
-      "count": 6
-    },
-    {
-      "word": "ministre",
-      "count": 6
-    },
-    {
-      "word": "présidentielle",
-      "count": 6
-    },
-    {
-      "word": "élections",
-      "count": 6
-    },
-    {
-      "word": "ancien",
-      "count": 5
-    },
-    {
-      "word": "championnat",
+      "word": "condamné",
       "count": 5
     },
     {
@@ -70,63 +78,55 @@
       "count": 5
     },
     {
-      "word": "législatives",
+      "word": "rugby",
       "count": 5
     },
     {
-      "word": "nations",
+      "word": "élections",
       "count": 5
     },
     {
-      "word": "négociations",
-      "count": 5
-    },
-    {
-      "word": "paris",
-      "count": 5
-    },
-    {
-      "word": "procès",
-      "count": 5
-    },
-    {
-      "word": "robert",
-      "count": 5
-    },
-    {
-      "word": "sud",
-      "count": 5
-    },
-    {
-      "word": "affaire",
+      "word": "championnat",
       "count": 4
     },
     {
-      "word": "afrique",
+      "word": "délai",
       "count": 4
     },
     {
-      "word": "beach",
+      "word": "eisenkot",
       "count": 4
     },
     {
-      "word": "boulin",
+      "word": "espagnoles",
       "count": 4
     },
     {
-      "word": "boys",
+      "word": "figaro",
       "count": 4
     },
     {
-      "word": "corps",
+      "word": "français",
       "count": 4
     },
     {
-      "word": "david",
+      "word": "gadi",
       "count": 4
     },
     {
-      "word": "deux",
+      "word": "gouvernement",
+      "count": 4
+    },
+    {
+      "word": "guerre",
+      "count": 4
+    },
+    {
+      "word": "israël",
+      "count": 4
+    },
+    {
+      "word": "jean",
       "count": 4
     }
   ]

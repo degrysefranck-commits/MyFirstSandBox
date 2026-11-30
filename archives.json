@@ -1,5 +1,291 @@
 {
   "days": {
+    "2026-11-30": {
+      "updated_at": "2026-11-30T17:36:48Z",
+      "themes": {
+        "art": {
+          "label": "🎨 Art",
+          "source": "https://www.beauxarts.com/feed/",
+          "sources": [
+            "Beaux Arts",
+            "Connaissance des Arts"
+          ],
+          "items": [
+            {
+              "title": "Pourquoi les femmes artistes sont-elles encore si peu présentes dans les musées ? Paris Musées et l’INHA ouvrent le débat",
+              "link": "https://www.connaissancedesarts.com/musees/pourquoi-les-femmes-artistes-sont-elles-encore-si-peu-presentes-dans-les-musees-paris-musees-et-linha-ouvrent-le-debat-11219049/",
+              "published": "Mon, 30 Nov 2026 16:21:32 +0000",
+              "image": "https://www.connaissancedesarts.com/wp-content/thumbnails/uploads/2026/10/cda26_exposition_prune_nourry_petit_palais_claudel-tt-width-653-height-817-fill-0-crop-0-bgcolor-eeeeee.jpg",
+              "source": "Connaissance des Arts"
+            },
+            {
+              "title": "Bientôt exposé à Caen, le trésor de Sutton Hoo raconté dans un film à voir sur Netflix",
+              "link": "https://www.beauxarts.com/vu/lincroyable-histoire-du-tresor-de-sutton-hoo-exhume-en-1939-chez-une-particuliere-dans-la-campagne-anglaise/",
+              "published": "Mon, 30 Nov 2026 16:00:36 +0000",
+              "image": "https://media.beauxarts.com/uploads/2026/09/dig_unit_02064_r_cc-1300x867.jpg",
+              "source": "Beaux Arts"
+            },
+            {
+              "title": "L’Émiratie Hoor Al-Qasimi nommée commissaire de la Biennale de Venise 2028",
+              "link": "https://www.beauxarts.com/grand-format/lemiratie-hoor-al-qasimi-nommee-commissaire-de-la-biennale-de-venise-2028/",
+              "published": "Mon, 30 Nov 2026 14:00:45 +0000",
+              "image": "https://media.beauxarts.com/uploads/2026/11/une2-hoor-al-qasimi-1300x975.jpg",
+              "source": "Beaux Arts"
+            }
+          ]
+        },
+        "auto": {
+          "label": "🚗 Auto",
+          "source": "https://www.autoplus.fr/rss",
+          "sources": [
+            "Auto Plus",
+            "Auto Moto"
+          ],
+          "items": [
+            {
+              "title": "RAM Rampage : Stellantis va commercialiser ce « petit » pick-up en Europe !",
+              "link": "https://www.autoplus.fr/actualite/ram-rampage-stellantis-va-commercialiser-ce-petit-pick-up-en-europe-1479375.html?utm_source=rss_feed&utm_medium=link&utm_campaign=unknown",
+              "published": "Mon, 30 Nov 2026 17:33:43 +0000",
+              "image": "https://sf1.autoplus.fr/wp-content/uploads/autoplus/2026/11/ram-rampage-rebel-dynamic-1-grande-2.jpeg",
+              "source": "Auto Plus"
+            },
+            {
+              "title": "Un Jeep Grand Cherokee Trackhawk défie une Chevrolet Corvette surpuissante dans une course de dragster",
+              "link": "https://www.autoplus.fr/actualite/insolite/un-jeep-grand-cherokee-trackhawk-defie-une-chevrolet-corvette-surpuissante-dans-une-course-de-dragster-1479335.html?utm_source=rss_feed&utm_medium=link&utm_campaign=unknown",
+              "published": "Mon, 30 Nov 2026 17:15:28 +0000",
+              "image": "https://www.youtube.com/watch?v=QtQgWRNEQUc",
+              "source": "Auto Plus"
+            },
+            {
+              "title": "Quotas sur les voitures, recharge électrique, Euro 7, les changements de décembre 2026 pour les automobilistes",
+              "link": "https://www.auto-moto.com/en-bref/changements-decembre-2026-87363",
+              "published": "Mon, 30 Nov 2026 17:02:00 +0100",
+              "image": "https://photos.auto-moto.com/32/2026/11/photo_article/87363/393630/1200-L-quotas-sur-les-voitures-recharge-lectrique-euro-7-les-changements-de-dcembre-2026-pour-les-automobilistes.jpg",
+              "source": "Auto Moto"
+            }
+          ]
+        },
+        "culture": {
+          "label": "🎭 Culture",
+          "source": "https://www.lemonde.fr/culture/rss_full.xml",
+          "sources": [
+            "Le Monde Culture",
+            "France 24 Culture"
+          ],
+          "items": [
+            {
+              "title": "« The New Yorker », catalyseur de l’humour visuel chic et sophistiqué",
+              "link": "https://www.lemonde.fr/culture/article/2026/11/30/the-new-yorker-catalyseur-de-l-humour-visuel-chic-et-sophistique_6816664_3246.html",
+              "published": "Mon, 30 Nov 2026 18:00:05 +0100",
+              "image": "https://img.lemde.fr/2026/11/27/1302/0/1508/754/644/322/60/0/da52d60_upload-1-ab64phsjvbad-capture-d-e-cran-2026-11-27-a-11-35-29.jpg",
+              "source": "Le Monde Culture"
+            },
+            {
+              "title": "« Fool Night », sur Netflix : un thriller dans un monde dystopique peuplé d’hybrides hommes-plantes",
+              "link": "https://www.lemonde.fr/culture/article/2026/11/30/fool-night-sur-netflix-un-thriller-dans-un-monde-dystopique-peuple-d-hybrides-hommes-plantes_6816655_3246.html",
+              "published": "Mon, 30 Nov 2026 17:30:06 +0100",
+              "image": "https://img.lemde.fr/2026/11/23/50/0/1600/800/644/322/60/0/3579d3f_upload-1-nhxggo9mqvvm-5b979a1ae33bacdf8b63eb32c50a3959.jpeg",
+              "source": "Le Monde Culture"
+            },
+            {
+              "title": "\"Ninho : le prix à payer\" : les révélations du rappeur dans un documentaire",
+              "link": "https://www.france24.com/fr/%C3%A9missions/%C3%A0-l-affiche/20261130-angie-et-thibaut-de-longeville-deux-rencontres-deux-parcours",
+              "published": "Mon, 30 Nov 2026 14:44:33 GMT",
+              "image": "https://s.france24.com/media/display/8d34b0a0-ecc6-11f1-bc2b-f3f429403790/w:1024/p:16x9/CULTURE30-11-2026-11-00-ING26-CLEAN-A-frame-129761.jpeg",
+              "source": "France 24 Culture"
+            }
+          ]
+        },
+        "high-tech": {
+          "label": "💻 High-tech",
+          "source": "https://www.numerama.com/feed/",
+          "sources": [
+            "Numerama",
+            "01net",
+            "Presse Citron"
+          ],
+          "items": [
+            {
+              "title": "Course à la Lune : Pourquoi Trump veut 2 milliards de dollars de plus pour la NASA face à la Chine",
+              "link": "https://www.01net.com/actualites/course-a-la-lune-pourquoi-trump-veut-2-milliards-de-dollars-de-plus-pour-la-nasa-face-a-la-chine.html",
+              "published": "Mon, 30 Nov 2026 17:11:31 +0000",
+              "image": "https://www.01net.com/app/uploads/2026/04/nasa-artemis-mission-lune-1344x896.jpg",
+              "source": "01net"
+            },
+            {
+              "title": "Word, Excel et PowerPoint en danger : Amazon vient d’annoncer ses propres alternatives aux logiciels de Microsoft",
+              "link": "https://www.presse-citron.net/word-excel-powerpoint-amazon-alternatives-logiciels-microsoft/",
+              "published": "Mon, 30 Nov 2026 17:00:28 +0000",
+              "image": "https://www.presse-citron.net/app/uploads/2026/11/Meet-AWS-Quick-the-AI-workspace-built-only-for-work-880x587.jpg",
+              "source": "Presse Citron"
+            },
+            {
+              "title": "Essai BMW i3 : la nouvelle Série 3 électrique vaut-elle ses 10 000 € de plus qu’une Tesla Model 3 ?",
+              "link": "https://www.numerama.com/vroom/2385537-essai-bmw-i3-la-nouvelle-serie-3-electrique-vaut-elle-ses-10-000-e-de-plus-quune-tesla-model-3.html",
+              "published": "Mon, 30 Nov 2026 17:00:00 +0000",
+              "image": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/11/essai-bmw-i3.jpg?resize=1200,675&key=bdce4d5f",
+              "source": "Numerama"
+            }
+          ]
+        },
+        "ia": {
+          "label": "🤖 IA",
+          "source": "https://www.actuia.com/feed/",
+          "sources": [
+            "ActuIA",
+            "Numerama IA",
+            "01net IA"
+          ],
+          "items": [
+            {
+              "title": "« La seule façon de garantir que tout le monde respecte les règles » : Dario Amodei déroule ses cinq principes pour imposer un rythme aux géants de l’IA",
+              "link": "https://www.numerama.com/tech/2388089-la-seule-facon-de-garantir-que-tout-le-monde-respecte-les-regles-dario-amodei-deroule-ses-cinq-principes-pour-imposer-un-rythme-aux-geants-de-lia.html",
+              "published": "Mon, 30 Nov 2026 16:35:28 +0000",
+              "image": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/11/sans-titre-33.png?resize=1200,675&key=2666a834",
+              "source": "Numerama IA"
+            },
+            {
+              "title": "Des labos d’IA assis sur une « bombe » cryptographique prête à exploser ?  21 cryptographes créent un collectif pour gérer la crise si elle arrive",
+              "link": "https://www.numerama.com/tech/2387585-des-labos-dia-assis-sur-une-bombe-cryptographique-prete-a-exploser-21-cryptographes-creent-un-collectif-pour-gerer-la-crise-si-elle-arrive.html",
+              "published": "Mon, 30 Nov 2026 16:08:40 +0000",
+              "image": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/05/claude-bombe.jpg?resize=1200,675&key=ab10aebb",
+              "source": "Numerama IA"
+            },
+            {
+              "title": "Et si votre télé tournait une série sur vous grâce à l’IA ? L’étonnant projet de Google",
+              "link": "https://www.01net.com/actualites/google-voulait-faire-de-vous-la-star-de-series-generees-par-ia-et-cest-encore-plus-dystopique-que-ca-en-a-lair.html",
+              "published": "Sun, 29 Nov 2026 11:08:36 +0000",
+              "image": "https://www.01net.com/app/uploads/2025/11/google-tv-telecommande-2.jpg",
+              "source": "01net IA"
+            }
+          ]
+        },
+        "monde": {
+          "label": "🌍 Monde",
+          "source": "https://www.france24.com/fr/monde/rss",
+          "sources": [
+            "France 24 Monde",
+            "Le Monde International"
+          ],
+          "items": [
+            {
+              "title": "« Thierry Herzog fait semblant de ne pas comprendre d’où sort ce téléphone qu’il vient d’extraire de sa poche » : le policier de l’affaire Sarkozy-Kadhafi raconte dix ans d’enquête dans un livre",
+              "link": "https://www.lemonde.fr/politique/article/2026/11/30/thierry-herzog-fait-semblant-de-ne-pas-comprendre-d-ou-sort-ce-telephone-qu-il-vient-d-extraire-de-sa-poche-le-policier-de-l-affaire-sarkozy-kadhafi-raconte-dix-ans-d-enquete-dans-un-livre_6816669_823448.html",
+              "published": "Mon, 30 Nov 2026 18:30:11 +0100",
+              "image": "https://img.lemde.fr/2026/11/16/160/0/1920/960/644/322/60/0/9becc77_upload-1-v3jcyv39h1yn-generated-1794839908856.jpg",
+              "source": "Le Monde International"
+            },
+            {
+              "title": "Rugby : le XV de France a puisé dans ses réserves de joueurs pour gagner le Championnat des nations",
+              "link": "https://www.france24.com/fr/sports/20261130-rugby-xv-france-puiser-reserves-joueurs-gagner-championnat-nations-galthie",
+              "published": "Mon, 30 Nov 2026 17:12:08 GMT",
+              "image": "https://s.france24.com/media/display/43ccd12c-ecda-11f1-a7ed-7f8fe5b7a3f8/w:1024/p:16x9/2026-11-29T180419Z-1063874903-UP1EMBT1E75RB-RTRMADP-3-RUGBY-UNION-NATIONSCHAMP-FRA-ZAF.jpg",
+              "source": "France 24 Monde"
+            },
+            {
+              "title": "A Djibouti, l’accueil des réfugiés yéménites mis à mal par la baisse drastique de l’aide internationale",
+              "link": "https://www.lemonde.fr/afrique/article/2026/11/30/a-djibouti-l-accueil-des-refugies-yemenites-mis-a-mal-par-la-baisse-drastique-de-l-aide-internationale_6816662_3212.html",
+              "published": "Mon, 30 Nov 2026 18:00:08 +0100",
+              "image": "https://img.lemde.fr/2026/11/30/102/0/1668/834/644/322/60/0/82df12f_upload-1-z5aw7uacolnh-ap26263651544936.jpg",
+              "source": "Le Monde International"
+            }
+          ]
+        },
+        "nature": {
+          "label": "🌿 Nature",
+          "source": "https://www.futura-sciences.com/rss/actualites.xml",
+          "sources": [
+            "Futura Sciences",
+            "SciencePost"
+          ],
+          "items": [
+            {
+              "title": "Broyeur 100 % céramique, pression 15 bars et écran tactile : la machine à café Philips Série 1200 tombe à 214,99 € chez Cdiscount !",
+              "link": "https://www.futura-sciences.com/conso/bons-plans/guides-petit-electromenager-broyeur-100-ceramique-pression-15-bars-ecran-tactile-machine-cafe-philips-serie-1200-tombe-21499-chez-cdiscount-12031/#xtor%3DRSS-8",
+              "published": "Mon, 30 Nov 2026 18:00:05 +0100",
+              "image": "https://cdn8.futura-sciences.com/buildsv6/images/wide1920/d/0/f/d0fdfeb6ff_50264147_machine-cafe-philips-serie-1200.jpg",
+              "source": "Futura Sciences"
+            },
+            {
+              "title": "Sous la dune du Pilat, l'érosion fait ressurgir les traces d'une activité humaine vieille de près de 3 000 ans",
+              "link": "https://www.futura-sciences.com/sciences/actualites/archeologie-sous-dune-pilat-erosion-fait-ressurgir-traces-activite-humaine-vieille-pres-3-000-ans-k8p9-139734/#xtor%3DRSS-8",
+              "published": "Mon, 30 Nov 2026 18:00:00 +0100",
+              "image": "https://cdn8.futura-sciences.com/buildsv6/images/wide1920/3/d/1/3d15ef6913_50264058_dunes-pilat-archeologie-age-fer.jpg",
+              "source": "Futura Sciences"
+            },
+            {
+              "title": "Envie de sucre après chaque repas : les raisons qui expliquent cette habitude et comment la limiter",
+              "link": "https://sciencepost.fr/envie-de-sucre-apres-chaque-repas-les-raisons-qui-expliquent-cette-habitude-et-comment-la-limiter/",
+              "published": "Mon, 30 Nov 2026 17:00:00 +0000",
+              "image": "https://sciencepost.fr/wp-content/uploads/2026/11/envie-de-sucre-apres-chaque-repas-les-raisons-qui-expliquent-cette-habitude-et-comment-la-limiter-fe-1795514738.jpg",
+              "source": "SciencePost"
+            }
+          ]
+        },
+        "sante": {
+          "label": "🏥 Santé",
+          "source": "https://www.sciencesetavenir.fr/sante/rss.xml",
+          "sources": [
+            "Sciences et Avenir",
+            "Santé Magazine"
+          ],
+          "items": [
+            {
+              "title": "Piqûres de tiques : bientôt un vaccin contre la maladie de Lyme ?",
+              "link": "https://www.santemagazine.fr/actualites/actualites-sante/maladie-de-lyme-1162272",
+              "published": "Mon, 30 Nov 2026 15:49:25 +0100",
+              "image": "https://i-sam.unimedias.fr/2026/11/30/maladie-de-lyme.jpeg?auto=format%2Ccompress&crop=faces&cs=tinysrgb&fit=max&ixlib=php-4.1.0&w=1500",
+              "source": "Santé Magazine"
+            },
+            {
+              "title": "Santé : le foie de boeuf est-il meilleur que la viande ?",
+              "link": "https://www.santemagazine.fr/alimentation/aliments-et-sante/viandes/sante-le-foie-de-boeuf-est-il-meilleur-que-la-viande-1162289",
+              "published": "Mon, 30 Nov 2026 15:18:56 +0100",
+              "image": "https://i-sam.unimedias.fr/2026/11/30/foie_de_boeuf.jpg?auto=format%2Ccompress&crop=faces&cs=tinysrgb&fit=max&ixlib=php-4.1.0&w=1500",
+              "source": "Santé Magazine"
+            },
+            {
+              "title": "Les adultes sont plus inventifs qu'ils ne le pensent",
+              "link": "https://www.sciencesetavenir.fr/sante/cerveau-et-psy/la-creativite-ne-decline-pas-avec-l-age-contrairement-aux-idees-recues_196260?xtor=RSS-16",
+              "published": "Mon, 30 Nov 2026 10:42:40 +0000",
+              "image": "https://www.sciencesetavenir.fr/assets/img/2026/11/19/cover-r4x3w1200-6aff0806d89ca-ar-1790701-tf-70235965-1-notext-jpg.jpg",
+              "source": "Sciences et Avenir"
+            }
+          ]
+        },
+        "sport": {
+          "label": "⚽ Sport",
+          "source": "https://www.lemonde.fr/sport/rss_full.xml",
+          "sources": [
+            "Le Monde Sport",
+            "France 24 Sport"
+          ],
+          "items": [
+            {
+              "title": "L’épopée victorieuse du XV de France au Championnat des nations : « La dernière fois, on est parti sans numéro 10, là sans buteur »",
+              "link": "https://www.lemonde.fr/sport/article/2026/11/30/l-epopee-victorieuse-du-xv-de-france-au-championnat-des-nations-la-derniere-fois-on-est-parti-sans-numero-10-la-sans-buteur_6816658_3242.html",
+              "published": "Mon, 30 Nov 2026 17:38:20 +0100",
+              "image": "https://img.lemde.fr/2026/11/29/391/0/4805/2402/644/322/60/0/0335717_ftp-1-lr2kgoddybck-2026-11-29t185214z-2064747204-up1embt1gf0vn-rtrmadp-3-rugby-union-nationschamp-fra-zaf.JPG",
+              "source": "Le Monde Sport"
+            },
+            {
+              "title": "OM-Levski Sofia : une enquête ouverte par le parquet bulgare pour tentatives de meurtre",
+              "link": "https://www.lemonde.fr/societe/article/2026/11/30/om-levski-sofia-une-enquete-ouverte-par-le-parquet-bulgare-pour-tentatives-de-meurtre_6816642_3224.html",
+              "published": "Mon, 30 Nov 2026 15:27:28 +0100",
+              "image": "https://img.lemde.fr/2026/11/30/301/0/3605/1802/644/322/60/0/02b966d_ftp-1-du7aweujid1w-afp-d92u8g3.jpg",
+              "source": "Le Monde Sport"
+            },
+            {
+              "title": "Première ligue féminine : tombeur du PSG, l'Olympique lyonnais sacré pour la 18e fois",
+              "link": "https://www.france24.com/fr/info-en-continu/20250516-premi%C3%A8re-ligue-f%C3%A9minine-vainqueur-du-psg-lyon-sacr%C3%A9-pour-la-18e-fois",
+              "published": "Fri, 16 May 2025 21:21:14 GMT",
+              "image": "https://s.france24.com/media/display/b1c71520-329b-11f0-9d00-005056a97e36/w:1024/p:16x9/9a7a369e319c11937c3612417f992c5273b80291.jpg",
+              "source": "France 24 Sport"
+            }
+          ]
+        }
+      }
+    },
     "2026-11-29": {
       "updated_at": "2026-11-29T14:40:05Z",
       "themes": {
