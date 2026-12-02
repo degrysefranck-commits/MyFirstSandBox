@@ -1,5 +1,291 @@
 {
   "days": {
+    "2026-12-02": {
+      "updated_at": "2026-12-02T00:35:43Z",
+      "themes": {
+        "art": {
+          "label": "🎨 Art",
+          "source": "https://www.beauxarts.com/feed/",
+          "sources": [
+            "Beaux Arts",
+            "Connaissance des Arts"
+          ],
+          "items": [
+            {
+              "title": "Secrets d’atelier : à Paris, Emmanuel Carlier perpétue l’art de l’archet, un métier « objectivement en danger »",
+              "link": "https://www.connaissancedesarts.com/metiers_art/secrets-datelier-a-paris-emmanuel-carlier-perpetue-lart-de-larchet-un-metier-objectivement-en-danger-11219075/",
+              "published": "Tue, 01 Dec 2026 18:30:41 +0000",
+              "image": "https://www.connaissancedesarts.com/wp-content/thumbnails/uploads/2026/12/cda26_secrets_atelier_emmanuel_carlier_archetier_cambre_baguette-tt-width-653-height-436-fill-0-crop-0-bgcolor-eeeeee.jpg",
+              "source": "Connaissance des Arts"
+            },
+            {
+              "title": "Jamais sorti du British Museum, le trésor du « Toutankhamon du Nord » débarque en Normandie en 2027",
+              "link": "https://www.connaissancedesarts.com/musees/british-museum/jamais-sorti-du-british-museum-le-tresor-du-toutankhamon-du-nord-debarque-en-normandie-en-2027-11219118/",
+              "published": "Tue, 01 Dec 2026 16:30:51 +0000",
+              "image": "https://www.connaissancedesarts.com/wp-content/thumbnails/uploads/2026/12/cda26_botticelli_dessin_exposition-tt-width-653-height-817-fill-0-crop-0-bgcolor-eeeeee.jpg",
+              "source": "Connaissance des Arts"
+            },
+            {
+              "title": "Expos, spectacles, illuminations, cadeaux… 10 sorties culturelles magiques à faire au mois de décembre",
+              "link": "https://www.beauxarts.com/lifestyle/expos-spectacles-illuminations-cadeaux-10-sorties-culturelles-magiques-a-faire-au-mois-de-decembre/",
+              "published": "Tue, 01 Dec 2026 16:00:34 +0000",
+              "image": "https://media.beauxarts.com/uploads/2026/12/uneakadilumina_-momentfactory-02-1300x975.jpg",
+              "source": "Beaux Arts"
+            }
+          ]
+        },
+        "auto": {
+          "label": "🚗 Auto",
+          "source": "https://www.autoplus.fr/rss",
+          "sources": [
+            "Auto Plus",
+            "Auto Moto"
+          ],
+          "items": [
+            {
+              "title": "Red Bull : Mekies et son annonce au sujet d’un pari qui pourrait changer 2027 pour l’écurie",
+              "link": "https://sports.auto-moto.com/f1/actualite/red-bull-mekies-et-son-annonce-au-sujet-dun-pari-qui-pourrait-changer-2027-pour-lecurie-43298",
+              "published": "Tue, 01 Dec 2026 22:05:00 +0100",
+              "image": "https://static.wui.fr/28/2026/12/photo_article/43298/393662/1200-L-red-bull-mekies-et-son-annonce-au-sujet-dun-pari-qui-pourrait-changer-2027-pour-lcurie.jpg",
+              "source": "Auto Moto"
+            },
+            {
+              "title": "McLaren : Piastri sort du silence sur les difficultés qui ont plombé sa saison",
+              "link": "https://sports.auto-moto.com/f1/actualite/mclaren-piastri-sort-du-silence-sur-les-difficultes-qui-ont-plombe-sa-saison-43284",
+              "published": "Tue, 01 Dec 2026 21:03:00 +0100",
+              "image": "https://static.wui.fr/28/2026/12/photo_article/43284/393660/1200-L-mclaren-piastri-sort-du-silence-sur-les-difficults-qui-ont-plomb-sa-saison.jpg",
+              "source": "Auto Moto"
+            },
+            {
+              "title": "Un couple remporte une Lamborghini après avoir fait le tour du monde avec, grâce à MrBeast",
+              "link": "https://www.autoplus.fr/actualite/insolite/un-couple-remporte-une-lamborghini-apres-avoir-fait-le-tour-du-monde-avec-grace-a-mrbeast-1479506.html?utm_source=rss_feed&utm_medium=link&utm_campaign=unknown",
+              "published": "Tue, 01 Dec 2026 19:15:22 +0000",
+              "image": "https://www.youtube.com/watch?v=6C-xmYnZ_Rc&time_continue=0&source_ve_path=NzY3NTg&embeds_referring_euri=https%3A%2F%2Fsupercarblondie.com%2F",
+              "source": "Auto Plus"
+            }
+          ]
+        },
+        "culture": {
+          "label": "🎭 Culture",
+          "source": "https://www.lemonde.fr/culture/rss_full.xml",
+          "sources": [
+            "Le Monde Culture",
+            "France 24 Culture"
+          ],
+          "items": [
+            {
+              "title": "Dans « Fatherland », le cinéaste Pawel Pawlikowski part sur les traces de Thomas Mann, pour un retour dans le passé sombre de l’Allemagne",
+              "link": "https://www.lemonde.fr/culture/article/2026/12/01/dans-fatherland-le-cineaste-pawel-pawlikowski-part-sur-les-traces-de-thomas-mann-pour-un-retour-dans-le-passe-sombre-de-l-allemagne_6817268_3246.html",
+              "published": "Tue, 01 Dec 2026 19:00:05 +0100",
+              "image": "https://img.lemde.fr/2026/11/26/593/0/3840/1920/644/322/60/0/0bc79c2_upload-1-p6hgqmc7e4ib-1949-dir-pawel-pawlikowski-photoby-agata-grzybowska-d032-436.jpg",
+              "source": "Le Monde Culture"
+            },
+            {
+              "title": "Michael Caine, icône oscarisée du cinéma britannique, est mort à l'âge de 93 ans",
+              "link": "https://www.france24.com/fr/culture/20261201-michael-caine-ic%C3%B4ne-oscaris%C3%A9e-cin%C3%A9ma-britannique-est-mort-93-ans",
+              "published": "Tue, 01 Dec 2026 17:55:22 GMT",
+              "image": "https://s.france24.com/media/display/e320b936-edad-11f1-a5d8-7f8fe5b7a3f8/w:1024/p:16x9/AP18295759923697.jpg",
+              "source": "France 24 Culture"
+            },
+            {
+              "title": "Michael Caine, acteur britannique doublement oscarisé, est mort, à l’âge de 93 ans",
+              "link": "https://www.lemonde.fr/disparitions/article/2026/12/01/michael-caine-acteur-britannique-doublement-oscarise-est-mort-a-l-age-de-93-ans_6817264_3382.html",
+              "published": "Tue, 01 Dec 2026 18:37:23 +0100",
+              "image": "https://img.lemde.fr/2025/12/10/192/55/2714/1357/644/322/60/0/9a7678a_upload-1-iblahqeswuuc-bbfe228-upload-1-c1gwnencqzlf-gettyimages-613512306.jpg",
+              "source": "Le Monde Culture"
+            }
+          ]
+        },
+        "high-tech": {
+          "label": "💻 High-tech",
+          "source": "https://www.numerama.com/feed/",
+          "sources": [
+            "Numerama",
+            "01net",
+            "Presse Citron"
+          ],
+          "items": [
+            {
+              "title": "Le prédateur le plus rapide du monde va se multiplier d’ici 2080 : le réchauffement climatique va étendre son terrain de chasse",
+              "link": "https://www.presse-citron.net/predateur-plus-rapide-monde-multiplier-2080-rechauffement-climatique-etendre-territoire/",
+              "published": "Tue, 01 Dec 2026 19:01:20 +0000",
+              "image": "https://www.presse-citron.net/app/uploads/2026/12/Faucon-pelerin-880x587.jpg",
+              "source": "Presse Citron"
+            },
+            {
+              "title": "Elle gagne 4 000 € par mois en prêtant sa voix à l’intelligence artificielle : voici comment ça marche",
+              "link": "https://www.presse-citron.net/elle-gagne-4-000-e-par-mois-en-pretant-sa-voix-a-lintelligence-artificielle-voici-comment-ca-marche/",
+              "published": "Tue, 01 Dec 2026 18:00:11 +0000",
+              "image": "https://www.presse-citron.net/app/uploads/2026/12/studio-enregistrement-voix-podcast-musique-2-880x587.jpg",
+              "source": "Presse Citron"
+            },
+            {
+              "title": "Le Canada piraté : les cyberattaques IA frappent désormais les gouvernements",
+              "link": "https://www.01net.com/actualites/le-canada-pirate-les-cyberattaques-ia-frappent-desormais-les-gouvernements.html",
+              "published": "Tue, 01 Dec 2026 18:00:03 +0000",
+              "image": "https://www.01net.com/app/uploads/2026/12/drapeau-canadien-1920x1280-1-1344x896.jpg",
+              "source": "01net"
+            }
+          ]
+        },
+        "ia": {
+          "label": "🤖 IA",
+          "source": "https://www.actuia.com/feed/",
+          "sources": [
+            "ActuIA",
+            "Numerama IA",
+            "01net IA"
+          ],
+          "items": [
+            {
+              "title": "Le frein voulu par Anthropic et OpenAI touche déjà leurs clients",
+              "link": "https://www.actuia.com/actualite/le-frein-voulu-par-anthropic-et-openai-touche-deja-leurs-clients/",
+              "published": "Tue, 01 Dec 2026 17:40:00 +0000",
+              "image": "https://www.actuia.com/storage/uploads/generated/11651-gsriqvpn-1200.jpg",
+              "source": "ActuIA"
+            },
+            {
+              "title": "SAP ne dit pas si du code a été modifié sur son GitHub ni s'il a atteint ses clients",
+              "link": "https://www.actuia.com/actualite/sap-ne-dit-pas-si-du-code-a-ete-modifie-sur-son-github-ni-sil-a-atteint-ses-clients/",
+              "published": "Tue, 01 Dec 2026 17:16:14 +0000",
+              "image": "https://www.actuia.com/storage/uploads/generated/11650-flkah4c6-1200.jpg",
+              "source": "ActuIA"
+            },
+            {
+              "title": "La désinformation n’a jamais coûté aussi cher et le coupable n’est pas surprenant",
+              "link": "https://www.01net.com/actualites/la-desinformation-na-jamais-coute-aussi-cher-et-le-coupable-nest-pas-surprenant.html",
+              "published": "Tue, 01 Dec 2026 13:01:39 +0000",
+              "image": "https://www.01net.com/app/uploads/2025/09/IA-illustration-intelligence-artificielle--1344x896.jpg",
+              "source": "01net IA"
+            }
+          ]
+        },
+        "monde": {
+          "label": "🌍 Monde",
+          "source": "https://www.france24.com/fr/monde/rss",
+          "sources": [
+            "France 24 Monde",
+            "Le Monde International"
+          ],
+          "items": [
+            {
+              "title": "Le Liban durcit sa position sur le Hezbollah, ses partisans bloquent des routes à Beyrouth",
+              "link": "https://www.france24.com/fr/moyen-orient/20261201-le-liban-durcit-sa-position-sur-le-hezbollah-ses-partisans-bloquent-les-routes-%C3%A0-beyrouth",
+              "published": "Tue, 01 Dec 2026 23:34:51 GMT",
+              "image": "https://s.france24.com/media/display/e792a8aa-eddd-11f1-b262-1991d4929b54/w:1024/p:16x9/2026-12-01T183737Z-789376519-RC26ZOACNSQS-RTRMADP-3-LEBANON-SECURITY-CABINET-HEZBOLLAH.jpg",
+              "source": "France 24 Monde"
+            },
+            {
+              "title": "Le milliardaire américain Warren Buffett, grand oracle de la finance, est mort",
+              "link": "https://www.france24.com/fr/am%C3%A9riques/20261201-fortune-etats-unis-milliardaire-americain-warren-buffett-mort-berkshire-hathaway",
+              "published": "Tue, 01 Dec 2026 23:25:26 GMT",
+              "image": "https://s.france24.com/media/display/51bcfc7c-eddd-11f1-9947-f3f429403790/w:1024/p:16x9/AP26320535823753.jpg",
+              "source": "France 24 Monde"
+            },
+            {
+              "title": "EN DIRECT, guerre en Ukraine : l’OTAN est « plus puissante » que la Russie, affirme Mark Rutte à l’adresse du Kremlin",
+              "link": "https://www.lemonde.fr/international/live/2026/12/01/en-direct-guerre-en-ukraine-l-otan-est-plus-puissante-que-la-russie-affirme-mark-rutte-dans-un-message-adresse-directement-au-kremlin_6816226_3210.html",
+              "published": "Tue, 01 Dec 2026 22:44:20 +0100",
+              "image": "https://img.lemde.fr/2026/12/01/642/0/7703/3851/644/322/60/0/1bdb2dc_ftp-1-2048f4pvlu3m-afp-d96f9cq.jpg",
+              "source": "Le Monde International"
+            }
+          ]
+        },
+        "nature": {
+          "label": "🌿 Nature",
+          "source": "https://www.futura-sciences.com/rss/actualites.xml",
+          "sources": [
+            "Futura Sciences",
+            "SciencePost"
+          ],
+          "items": [
+            {
+              "title": "En 2024, la Nasa lance une sonde vers un océan extraterrestre : deux ans plus tard, elle revient vers la Terre pour poursuivre son voyage",
+              "link": "https://www.futura-sciences.com/sciences/actualites/exploration-robotique-2024-nasa-lance-sonde-vers-ocean-extraterrestre-deux-ans-plus-tard-elle-revient-vers-terre-poursuivre-son-voyage-139778/#xtor%3DRSS-8",
+              "published": "Tue, 01 Dec 2026 21:16:36 +0100",
+              "image": "https://cdn8.futura-sciences.com/buildsv6/images/wide1920/a/c/5/ac5b6da1d8_50264170_europaclipper-survolterre-nasa-jpl.jpg",
+              "source": "Futura Sciences"
+            },
+            {
+              "title": "Des physiciens ont réussi à transmettre un message à travers un mur en utilisant la gravité : pourquoi c’est important",
+              "link": "https://www.futura-sciences.com/sciences/actualites/physique-physiciens-ont-reussi-transmettre-message-travers-mur-utilisant-gravite-cest-important-139744/#xtor%3DRSS-8",
+              "published": "Tue, 01 Dec 2026 20:03:57 +0100",
+              "image": "https://cdn8.futura-sciences.com/buildsv6/images/wide1920/1/7/8/1785ca8946_50264201_2-mur-message.jpg",
+              "source": "Futura Sciences"
+            },
+            {
+              "title": "Pourquoi votre nez coule dès que vous sortez dans le froid du matin, même sans être enrhumé ?",
+              "link": "https://sciencepost.fr/pourquoi-votre-nez-coule-des-que-vous-sortez-dans-le-froid-du-matin-meme-sans-etre-enrhume/",
+              "published": "Tue, 01 Dec 2026 17:00:00 +0000",
+              "image": "https://sciencepost.fr/wp-content/uploads/2026/11/pourquoi-votre-nez-coule-des-que-vous-sortez-dans-le-froid-du-matin-meme-sans-etre-enrhume-featured-1795526115.jpg",
+              "source": "SciencePost"
+            }
+          ]
+        },
+        "sante": {
+          "label": "🏥 Santé",
+          "source": "https://www.sciencesetavenir.fr/sante/rss.xml",
+          "sources": [
+            "Sciences et Avenir",
+            "Santé Magazine"
+          ],
+          "items": [
+            {
+              "title": "Le jus de cornichon contre les crampes : ça marche ?",
+              "link": "https://www.santemagazine.fr/beaute-forme/sport/le-jus-de-cornichon-contre-les-crampes-ca-marche-1162852",
+              "published": "Tue, 01 Dec 2026 12:48:29 +0100",
+              "image": "https://i-sam.unimedias.fr/2026/12/01/jus_de_cornichon_pour_soulager_crampe.jpg?auto=format%2Ccompress&crop=faces&cs=tinysrgb&fit=max&ixlib=php-4.1.0&w=1500",
+              "source": "Santé Magazine"
+            },
+            {
+              "title": "Quelle est l'efficacité des sirops pour la toux ?",
+              "link": "https://www.santemagazine.fr/sante/maladies/maladies-infectieuses/maladies-virales/rhume/quelle-est-lefficacite-des-sirops-pour-la-toux-1162835",
+              "published": "Tue, 01 Dec 2026 12:30:00 +0100",
+              "image": "https://i-sam.unimedias.fr/2026/12/01/santemag_sirop_toux_efficacite.jpg?auto=format%2Ccompress&crop=faces&cs=tinysrgb&fit=max&ixlib=php-4.1.0&w=1500",
+              "source": "Santé Magazine"
+            },
+            {
+              "title": "Essais nucléaires en polynésie : la longue et douloureuse bataille des victimes",
+              "link": "https://www.sciencesetavenir.fr/sante/essais-nucleaires-en-polynesie-les-victimes-attendent-une-reforme-de-leur-indemnisation_196624?xtor=RSS-16",
+              "published": "Tue, 01 Dec 2026 10:01:02 +0000",
+              "image": "https://www.sciencesetavenir.fr/assets/img/2026/12/01/cover-r4x3w1200-6b0e8f52ccc31-francenucleairemururoa.jpg",
+              "source": "Sciences et Avenir"
+            }
+          ]
+        },
+        "sport": {
+          "label": "⚽ Sport",
+          "source": "https://www.lemonde.fr/sport/rss_full.xml",
+          "sources": [
+            "Le Monde Sport",
+            "France 24 Sport"
+          ],
+          "items": [
+            {
+              "title": "« Qatargate » : les bureaux parisiens de Nicolas Sarkozy perquisitionnés en février",
+              "link": "https://www.lemonde.fr/societe/article/2026/12/01/qatargate-les-bureaux-parisiens-de-nicolas-sarkozy-perquisitionnes-en-fevrier_6817208_3224.html",
+              "published": "Tue, 01 Dec 2026 14:12:02 +0100",
+              "image": "https://img.lemde.fr/2026/12/01/0/0/3600/1800/644/322/60/0/1d858b7_upload-1-47qtdbafgzwp-afp-20121211-nic6164614-v1001-highres-qatarfrancesportspolitics.jpg",
+              "source": "Le Monde Sport"
+            },
+            {
+              "title": "Léon Marchand pulvérise son record du monde sur 200 m quatre nages et s’offre un premier titre mondial en petit bassin",
+              "link": "https://www.lemonde.fr/sport/article/2026/12/01/leon-marchand-pulverise-son-record-du-monde-sur-200-m-4-nages-et-s-offre-un-premier-titre-mondial-en-petit-bassin_6817196_3242.html",
+              "published": "Tue, 01 Dec 2026 13:13:27 +0100",
+              "image": "https://img.lemde.fr/2026/12/01/265/0/3184/1592/644/322/60/0/8e4c24e_ftp-1-1vow3p9igm1x-afp-d96f39y.jpg",
+              "source": "Le Monde Sport"
+            },
+            {
+              "title": "Première ligue féminine : tombeur du PSG, l'Olympique lyonnais sacré pour la 18e fois",
+              "link": "https://www.france24.com/fr/info-en-continu/20250516-premi%C3%A8re-ligue-f%C3%A9minine-vainqueur-du-psg-lyon-sacr%C3%A9-pour-la-18e-fois",
+              "published": "Fri, 16 May 2025 21:21:14 GMT",
+              "image": "https://s.france24.com/media/display/b1c71520-329b-11f0-9d00-005056a97e36/w:1024/p:16x9/9a7a369e319c11937c3612417f992c5273b80291.jpg",
+              "source": "France 24 Sport"
+            }
+          ]
+        }
+      }
+    },
     "2026-11-30": {
       "updated_at": "2026-11-30T17:36:48Z",
       "themes": {

@@ -1,133 +1,132 @@
 {
-  "updated_at": "2026-11-30T17:36:49Z",
+  "updated_at": "2026-12-02T00:35:44Z",
   "sources": [
     "Google Trends FR (recherches)",
     "Google News FR (une)",
     "France 24 (une)",
     "France Info (une)",
-    "Le Monde (une)",
-    "Wikipedia FR (top consultations)"
+    "Le Monde (une)"
   ],
   "words": [
     {
-      "word": "sarkozy",
-      "count": 13
-    },
-    {
-      "word": "nicolas",
-      "count": 11
-    },
-    {
-      "word": "droite",
-      "count": 9
-    },
-    {
-      "word": "libyen",
-      "count": 9
-    },
-    {
-      "word": "appel",
-      "count": 8
-    },
-    {
-      "word": "financement",
-      "count": 8
-    },
-    {
-      "word": "prison",
-      "count": 8
-    },
-    {
-      "word": "présidentielle",
-      "count": 8
-    },
-    {
-      "word": "affaire",
-      "count": 7
-    },
-    {
-      "word": "cinq",
-      "count": 7
-    },
-    {
-      "word": "espagne",
-      "count": 7
-    },
-    {
       "word": "france",
+      "count": 10
+    },
+    {
+      "word": "face",
+      "count": 9
+    },
+    {
+      "word": "décembre",
       "count": 7
     },
     {
       "word": "monde",
-      "count": 7
-    },
-    {
-      "word": "ferme",
       "count": 6
     },
     {
-      "word": "parti",
+      "word": "mort",
       "count": 6
     },
     {
-      "word": "condamné",
+      "word": "noël",
+      "count": 6
+    },
+    {
+      "word": "présidentielle",
+      "count": 6
+    },
+    {
+      "word": "appelle",
       "count": 5
-    },
-    {
-      "word": "direct",
-      "count": 5
-    },
-    {
-      "word": "rugby",
-      "count": 5
-    },
-    {
-      "word": "élections",
-      "count": 5
-    },
-    {
-      "word": "championnat",
-      "count": 4
-    },
-    {
-      "word": "délai",
-      "count": 4
-    },
-    {
-      "word": "eisenkot",
-      "count": 4
-    },
-    {
-      "word": "espagnoles",
-      "count": 4
     },
     {
       "word": "figaro",
-      "count": 4
-    },
-    {
-      "word": "français",
-      "count": 4
-    },
-    {
-      "word": "gadi",
-      "count": 4
-    },
-    {
-      "word": "gouvernement",
-      "count": 4
+      "count": 5
     },
     {
       "word": "guerre",
+      "count": 5
+    },
+    {
+      "word": "américain",
       "count": 4
     },
     {
-      "word": "israël",
+      "word": "buffett",
       "count": 4
     },
     {
-      "word": "jean",
+      "word": "europe",
       "count": 4
+    },
+    {
+      "word": "liban",
+      "count": 4
+    },
+    {
+      "word": "nvidia",
+      "count": 4
+    },
+    {
+      "word": "unis",
+      "count": 4
+    },
+    {
+      "word": "warren",
+      "count": 4
+    },
+    {
+      "word": "alerte",
+      "count": 3
+    },
+    {
+      "word": "angeles",
+      "count": 3
+    },
+    {
+      "word": "attaques",
+      "count": 3
+    },
+    {
+      "word": "budget",
+      "count": 3
+    },
+    {
+      "word": "caine",
+      "count": 3
+    },
+    {
+      "word": "change",
+      "count": 3
+    },
+    {
+      "word": "chine",
+      "count": 3
+    },
+    {
+      "word": "contre",
+      "count": 3
+    },
+    {
+      "word": "donald",
+      "count": 3
+    },
+    {
+      "word": "euros",
+      "count": 3
+    },
+    {
+      "word": "fin",
+      "count": 3
+    },
+    {
+      "word": "gaz",
+      "count": 3
+    },
+    {
+      "word": "grand",
+      "count": 3
     }
   ]
 }
