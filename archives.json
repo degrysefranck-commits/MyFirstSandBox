@@ -1,5 +1,291 @@
 {
   "days": {
+    "2026-12-03": {
+      "updated_at": "2026-12-03T05:47:19Z",
+      "themes": {
+        "art": {
+          "label": "🎨 Art",
+          "source": "https://www.beauxarts.com/feed/",
+          "sources": [
+            "Beaux Arts",
+            "Connaissance des Arts"
+          ],
+          "items": [
+            {
+              "title": "De Chambord à Chantilly, 8 châteaux se parent de leurs plus beaux atours pour Noël",
+              "link": "https://www.beauxarts.com/lifestyle/de-chambord-a-chantilly-8-chateaux-se-parent-de-leurs-plus-beaux-atours-pour-noel/",
+              "published": "Thu, 03 Dec 2026 05:00:13 +0000",
+              "image": "https://media.beauxarts.com/uploads/2026/12/unenoel-a-chambord-sophie-lloyd-33-1300x975.jpg",
+              "source": "Beaux Arts"
+            },
+            {
+              "title": "Cathédrale Notre-Dame de Paris : les vitraux contemporains de Claire Tabouret seront enfin dévoilés le lundi 7 décembre",
+              "link": "https://www.connaissancedesarts.com/monuments-patrimoine/notre-dame-paris/cathedrale-notre-dame-de-paris-les-vitraux-contemporains-de-claire-tabouret-seront-enfin-devoiles-le-lundi-7-decembre-11219147/",
+              "published": "Wed, 02 Dec 2026 18:00:50 +0000",
+              "image": "https://www.connaissancedesarts.com/wp-content/thumbnails/uploads/2024/12/cda24_claire_tabouret_notre_dame_paris_vitraux_2-tt-width-653-height-367-fill-0-crop-0-bgcolor-eeeeee.jpg",
+              "source": "Connaissance des Arts"
+            },
+            {
+              "title": "Comment regarder aujourd’hui les scènes d’agression sexuelle exposées dans les musées ? Un livre y répond par le détail",
+              "link": "https://www.beauxarts.com/vu/comment-regarder-aujourdhui-les-scenes-dagression-sexuelle-exposees-dans-les-musees-un-livre-y-repond-par-le-detail/",
+              "published": "Wed, 02 Dec 2026 16:00:54 +0000",
+              "image": "https://media.beauxarts.com/uploads/2026/12/une240106-mtlogy-louvre-102-1300x975.jpg",
+              "source": "Beaux Arts"
+            }
+          ]
+        },
+        "auto": {
+          "label": "🚗 Auto",
+          "source": "https://www.autoplus.fr/rss",
+          "sources": [
+            "Auto Plus",
+            "Auto Moto"
+          ],
+          "items": [
+            {
+              "title": "Au-delà de l'assurance, April Moto place l'engagement social au cœur de ses priorités",
+              "link": "https://www.autoplus.fr/actualite/au-dela-de-lassurance-april-moto-place-lengagement-social-au-coeur-de-ses-priorites-1479678.html?utm_source=rss_feed&utm_medium=link&utm_campaign=unknown",
+              "published": "Thu, 03 Dec 2026 05:34:55 +0000",
+              "image": "https://sf1.autoplus.fr/wp-content/uploads/autoplus/2026/12/le_spcialiste_de_lassurance_moto-6.jpeg",
+              "source": "Auto Plus"
+            },
+            {
+              "title": "Flashé en grand excès de vitesse à 250 km/h au volant d’une Golf GTI, son conducteur se pensait dans GTA 6",
+              "link": "https://www.auto-moto.com/insolite/flashe-en-grand-exces-de-vitesse-a-250-km-h-au-volant-dune-golf-gti-son-conducteur-se-pensait-dans-gta-vi-87578",
+              "published": "Thu, 03 Dec 2026 06:02:00 +0100",
+              "image": "https://photos.auto-moto.com/32/2026/12/photo_article/87578/393687/1200-L-flash-en-grand-excs-de-vitesse-250-km-h-au-volant-dune-golf-gti-son-conducteur-se-pensait-dans-gta-vi.jpg",
+              "source": "Auto Moto"
+            },
+            {
+              "title": "Gresini : Dani Holgado bluffe pour ses débuts et signe une performance remarquée à Valence",
+              "link": "https://sports.auto-moto.com/moto-gp/gresini-dani-holgado-bluffe-pour-ses-debuts-et-signe-une-performance-remarquee-a-valence-43398",
+              "published": "Thu, 03 Dec 2026 06:00:00 +0100",
+              "image": "https://static.wui.fr/28/2026/12/photo_article/43398/393689/1200-L-gresini-dani-holgado-bluffe-pour-ses-dbuts-et-signe-une-performance-remarque-valence.jpg",
+              "source": "Auto Moto"
+            }
+          ]
+        },
+        "culture": {
+          "label": "🎭 Culture",
+          "source": "https://www.lemonde.fr/culture/rss_full.xml",
+          "sources": [
+            "Le Monde Culture",
+            "France 24 Culture"
+          ],
+          "items": [
+            {
+              "title": "A Notre-Dame de Paris, en compagnie de Claire Tabouret, qui dévoile les secrets de ses vitraux : « On sent une vibration dans le verre »",
+              "link": "https://www.lemonde.fr/culture/article/2026/12/03/a-notre-dame-de-paris-en-compagnie-de-claire-tabouret-qui-devoile-les-secrets-de-ses-vitraux-on-sent-une-vibration-dans-le-verre_6817823_3246.html",
+              "published": "Thu, 03 Dec 2026 06:00:42 +0100",
+              "image": "https://img.lemde.fr/2026/12/02/0/0/3972/1986/644/322/60/0/746a051_upload-1-ppavewtoxblr-prom9005.JPG",
+              "source": "Le Monde Culture"
+            },
+            {
+              "title": "La mort du saxophoniste Maceo Parker, légende du funk au service de James Brown et de Prince",
+              "link": "https://www.lemonde.fr/disparitions/article/2026/12/03/la-mort-du-saxophoniste-maceo-parker-legende-du-funk-au-service-de-james-brown-et-de-prince_6817809_3382.html",
+              "published": "Thu, 03 Dec 2026 05:19:23 +0100",
+              "image": "https://img.lemde.fr/2026/12/02/594/0/5184/2592/644/322/60/0/72d749a_ftp-1-mjqup7yrermx-afp-d9af763.jpg",
+              "source": "Le Monde Culture"
+            },
+            {
+              "title": "\"Du fioul dans les artères\", de Pierre Le Gall : un amour gay sublimé dans le monde des routiers",
+              "link": "https://www.france24.com/fr/%C3%A9missions/%C3%A0-l-affiche/20261202-du-fioul-dans-les-art%C3%A8res-de-pierre-le-gall-un-amour-gay-sublim%C3%A9-dans-le-monde-des-routiers",
+              "published": "Wed, 02 Dec 2026 14:57:37 GMT",
+              "image": "https://s.france24.com/media/display/c5ff43c4-ee50-11f1-b263-f9cf020caef6/w:1024/p:16x9/CINE-A-L-AFFICHE-16-9-021226.jpg",
+              "source": "France 24 Culture"
+            }
+          ]
+        },
+        "high-tech": {
+          "label": "💻 High-tech",
+          "source": "https://www.numerama.com/feed/",
+          "sources": [
+            "Numerama",
+            "01net",
+            "Presse Citron"
+          ],
+          "items": [
+            {
+              "title": "La sonde Voyager 1 de la NASA est désormais à plus d’un jour-lumière de la Terre… mais elle fait face à une nouvelle panne",
+              "link": "https://www.presse-citron.net/sonde-voyager-nasa-desormais-plus-un-jour-lumiere-terre-fait-face-nouvelle-panne/",
+              "published": "Thu, 03 Dec 2026 05:31:48 +0000",
+              "image": "https://www.presse-citron.net/app/uploads/2026/11/Voyager-1-NASA-880x587.jpg",
+              "source": "Presse Citron"
+            },
+            {
+              "title": "BYD casse ses prix en Europe : coup de massue pour les constructeurs locaux",
+              "link": "https://www.01net.com/actualites/byd-casse-prix-jusqua-40-europe-coup-massue-pour-constructeurs-locaux.html",
+              "published": "Thu, 03 Dec 2026 05:30:00 +0000",
+              "image": "https://www.01net.com/app/uploads/2026/12/byd-seal-6-touring-1344x896.jpg",
+              "source": "01net"
+            },
+            {
+              "title": "Sur LCP, cette neuropsychologue nous explique qu’une réponse d’IA a « de fortes chances » d’être fausse : merci, mais on n’est plus en 2022",
+              "link": "https://www.numerama.com/tech/2390287-sur-lcp-cette-neuropsychologue-nous-explique-quune-reponse-dia-a-de-fortes-chances-detre-fausse-merci-mais-on-nest-plus-en-2022.html",
+              "published": "Wed, 02 Dec 2026 20:20:38 +0000",
+              "image": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/1-4.png?resize=1200,675&key=d3d895b7",
+              "source": "Numerama"
+            }
+          ]
+        },
+        "ia": {
+          "label": "🤖 IA",
+          "source": "https://www.actuia.com/feed/",
+          "sources": [
+            "ActuIA",
+            "Numerama IA",
+            "01net IA"
+          ],
+          "items": [
+            {
+              "title": "Les industriels européens sont invités à financer la conception de leurs propres puces d'IA",
+              "link": "https://www.actuia.com/actualite/les-industriels-europeens-sont-invites-a-financer-la-conception-de-leurs-propres-puces-dia/",
+              "published": "Thu, 03 Dec 2026 03:54:39 +0000",
+              "image": "https://www.actuia.com/storage/uploads/generated/11657-phwoffwp-1200.jpg",
+              "source": "ActuIA"
+            },
+            {
+              "title": "Sur LCP, cette neuropsychologue nous explique qu’une réponse d’IA a « de fortes chances » d’être fausse : merci, mais on n’est plus en 2022",
+              "link": "https://www.numerama.com/tech/2390287-sur-lcp-cette-neuropsychologue-nous-explique-quune-reponse-dia-a-de-fortes-chances-detre-fausse-merci-mais-on-nest-plus-en-2022.html",
+              "published": "Wed, 02 Dec 2026 20:20:38 +0000",
+              "image": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/1-4.png?resize=1200,675&key=d3d895b7",
+              "source": "Numerama IA"
+            },
+            {
+              "title": "« Ce qui paraît détestable aujourd’hui sera banal dans dix ans » : Tacit dévoile un casque pour parler à ses agents IA sans être entendu",
+              "link": "https://www.numerama.com/tech/2390277-ce-qui-parait-detestable-aujourdhui-sera-banal-dans-dix-ans-tacit-devoile-un-casque-pour-parler-a-ses-agents-ia-sans-etre-entendu.html",
+              "published": "Wed, 02 Dec 2026 16:53:58 +0000",
+              "image": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/sans-titre-38.png?resize=1200,675&key=723ea2be",
+              "source": "Numerama IA"
+            }
+          ]
+        },
+        "monde": {
+          "label": "🌍 Monde",
+          "source": "https://www.france24.com/fr/monde/rss",
+          "sources": [
+            "France 24 Monde",
+            "Le Monde International"
+          ],
+          "items": [
+            {
+              "title": "« Ça risque d’être la plus grande épidémie d’Ebola jamais observée » : des modélisations alertent sur une contagion régionale en Afrique",
+              "link": "https://www.lemonde.fr/planete/article/2026/12/03/ca-risque-d-etre-la-plus-grande-epidemie-d-ebola-jamais-observee-des-modelisations-alertent-sur-une-contagion-regionale-en-afrique_6817824_3244.html",
+              "published": "Thu, 03 Dec 2026 06:00:48 +0100",
+              "image": "https://img.lemde.fr/2026/11/30/580/0/6960/3480/644/322/60/0/20788d9_ftp-1-ow4pwamrtkrp-afp-d93e79n.jpg",
+              "source": "Le Monde International"
+            },
+            {
+              "title": "Comment les futurs data centers en France risquent d’accaparer l’eau et l’électricité",
+              "link": "https://www.lemonde.fr/les-decodeurs/article/2026/12/03/comment-les-futurs-data-centers-en-france-risquent-d-accaparer-electricite-et-eau_6817826_4355770.html",
+              "published": "Thu, 03 Dec 2026 06:00:42 +0100",
+              "image": "https://img.lemde.fr/2026/11/27/250/0/3000/1500/644/322/60/0/98a940a_upload-1-1a6106onasas-frame-1962.jpg",
+              "source": "Le Monde International"
+            },
+            {
+              "title": "Moyen-Orient en direct : Houthis et Saoudiens s'accusent de nouvelles frappes sur leurs capitales",
+              "link": "https://www.france24.com/fr/moyen-orient/20261203-en-direct-moyen-orient-arabie-saoudite-intercepte-missile-houthi-yemen-iran-israel-liban",
+              "published": "Thu, 03 Dec 2026 03:18:56 GMT",
+              "image": "https://s.france24.com/media/display/9b08c240-c7f8-11f1-84e5-638c1c1f5fd6/w:1024/p:16x9/AP26287636645499.jpg",
+              "source": "France 24 Monde"
+            }
+          ]
+        },
+        "nature": {
+          "label": "🌿 Nature",
+          "source": "https://www.futura-sciences.com/rss/actualites.xml",
+          "sources": [
+            "Futura Sciences",
+            "SciencePost"
+          ],
+          "items": [
+            {
+              "title": "En Chine, des roches de 3,95 milliards d’années livrent un indice rare sur les débuts de la Terre",
+              "link": "https://sciencepost.fr/en-chine-des-roches-de-395-milliards-dannees-livrent-un-indice-rare-sur-les-debuts-de-la-terre/",
+              "published": "Thu, 03 Dec 2026 04:30:00 +0000",
+              "image": "https://sciencepost.fr/wp-content/uploads/2026/11/en-chine-des-roches-de-395-milliards-dannees-livrent-un-indice-rare-sur-les-debuts-de-la-terre-featu-1795077206.png",
+              "source": "SciencePost"
+            },
+            {
+              "title": "En 2020, des chercheurs cachent une expérience scientifique dans un jeu vidéo : six ans plus tard, ils identifient des bactéries liées aux inflammations de l’intestin !",
+              "link": "https://www.futura-sciences.com/sante/actualites/microbiotes-2020-chercheurs-cachent-experience-scientifique-jeu-video-six-ans-plus-tard-ils-identifient-bacteries-liees-inflammations-intestin-139821/#xtor%3DRSS-8",
+              "published": "Thu, 03 Dec 2026 05:08:08 +0100",
+              "image": "https://cdn8.futura-sciences.com/buildsv6/images/wide1920/7/a/e/7ae943d19e_50264224_2-gamer.jpg",
+              "source": "Futura Sciences"
+            },
+            {
+              "title": "Ils veulent construire des flottes de satellites avec du bois : quatre échantillons viennent de quitter la Terre pour un test décisif",
+              "link": "https://www.futura-sciences.com/sciences/actualites/astronautique-ils-veulent-construire-flottes-satellites-bois-quatre-echantillons-viennent-quitter-terre-test-decisif-139815/#xtor%3DRSS-8",
+              "published": "Wed, 02 Dec 2026 21:23:58 +0100",
+              "image": "https://cdn8.futura-sciences.com/buildsv6/images/wide1920/6/8/0/680d3eb307_50264220_arbosat-imageia-grok.jpg",
+              "source": "Futura Sciences"
+            }
+          ]
+        },
+        "sante": {
+          "label": "🏥 Santé",
+          "source": "https://www.sciencesetavenir.fr/sante/rss.xml",
+          "sources": [
+            "Sciences et Avenir",
+            "Santé Magazine"
+          ],
+          "items": [
+            {
+              "title": "Covid long : ce qui se passe vraiment dans le cerveau, selon une nouvelle étude",
+              "link": "https://www.santemagazine.fr/actualites/actualites-sante/covid-long-une-etude-americaine-revele-des-traces-physiques-dans-le-cerveau-1163007",
+              "published": "Wed, 02 Dec 2026 17:22:00 +0100",
+              "image": "https://i-sam.unimedias.fr/2026/12/02/cerveau.jpeg?auto=format%2Ccompress&crop=faces&cs=tinysrgb&fit=max&ixlib=php-4.1.0&w=1500",
+              "source": "Santé Magazine"
+            },
+            {
+              "title": "Décès d’Alain Carpentier, le chirurgien français pionnier du cœur artificiel Carmat",
+              "link": "https://www.santemagazine.fr/actualites/actualites-sante/deces-dalain-carpentier-le-chirurgien-francais-pionnier-du-coeur-artificiel-carmat-1162875",
+              "published": "Wed, 02 Dec 2026 12:26:00 +0100",
+              "image": "https://i-sam.unimedias.fr/2026/12/02/carpentier.jpg?auto=format%2Ccompress&crop=faces&cs=tinysrgb&fit=max&ixlib=php-4.1.0&w=1500",
+              "source": "Santé Magazine"
+            },
+            {
+              "title": "Voici pourquoi un simple rhume peut déclencher une crise d’asthme",
+              "link": "https://www.sciencesetavenir.fr/sante/voici-pourquoi-un-simple-rhume-peut-declencher-une-crise-d-asthme_196637?xtor=RSS-16",
+              "published": "Wed, 02 Dec 2026 10:33:16 +0000",
+              "image": "https://www.sciencesetavenir.fr/assets/img/2026/12/01/cover-r4x3w1200-6b0efe9d1fd2d-afp-20210313-hl-rmilani-1395320-v3-highres-frapariswinterillustration.jpg",
+              "source": "Sciences et Avenir"
+            }
+          ]
+        },
+        "sport": {
+          "label": "⚽ Sport",
+          "source": "https://www.lemonde.fr/sport/rss_full.xml",
+          "sources": [
+            "Le Monde Sport",
+            "France 24 Sport"
+          ],
+          "items": [
+            {
+              "title": "Dans l’essai « Une flamme en hiver », l’alpiniste de l’extrême Charles Dubouloz raconte sa vie de trompe-la-mort",
+              "link": "https://www.lemonde.fr/idees/article/2026/12/02/dans-l-essai-une-flamme-en-hiver-l-alpiniste-de-l-extreme-charles-dubouloz-raconte-sa-vie-de-trompe-la-mort_6817593_3232.html",
+              "published": "Wed, 02 Dec 2026 19:00:09 +0100",
+              "image": "https://img.lemde.fr/2026/11/09/160/0/1920/960/644/322/60/0/4c91f4a_upload-1-6cor8acxrtdg-dubouloz-1.jpg",
+              "source": "Le Monde Sport"
+            },
+            {
+              "title": "JO d’hiver 2030 : une piste de ski des Hautes-Alpes retirée de la carte pour des raisons environnementales",
+              "link": "https://www.lemonde.fr/planete/article/2026/12/02/jo-d-hiver-2030-une-piste-de-ski-des-hautes-alpes-retiree-de-la-carte-pour-des-raisons-environnementales_6817581_3244.html",
+              "published": "Wed, 02 Dec 2026 17:35:58 +0100",
+              "image": "https://img.lemde.fr/2026/12/02/684/0/8192/4096/644/322/60/0/7b219a1_upload-1-vbbl3mo5wtgk-maxnewsworldsix202629.jpg",
+              "source": "Le Monde Sport"
+            },
+            {
+              "title": "Première ligue féminine : tombeur du PSG, l'Olympique lyonnais sacré pour la 18e fois",
+              "link": "https://www.france24.com/fr/info-en-continu/20250516-premi%C3%A8re-ligue-f%C3%A9minine-vainqueur-du-psg-lyon-sacr%C3%A9-pour-la-18e-fois",
+              "published": "Fri, 16 May 2025 21:21:14 GMT",
+              "image": "https://s.france24.com/media/display/b1c71520-329b-11f0-9d00-005056a97e36/w:1024/p:16x9/9a7a369e319c11937c3612417f992c5273b80291.jpg",
+              "source": "France 24 Sport"
+            }
+          ]
+        }
+      }
+    },
     "2026-12-02": {
       "updated_at": "2026-12-02T00:35:43Z",
       "themes": {
