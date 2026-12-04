@@ -1,5 +1,290 @@
 {
   "days": {
+    "2026-12-04": {
+      "updated_at": "2026-12-04T06:29:09Z",
+      "themes": {
+        "art": {
+          "label": "🎨 Art",
+          "source": "https://www.beauxarts.com/feed/",
+          "sources": [
+            "Beaux Arts",
+            "Connaissance des Arts"
+          ],
+          "items": [
+            {
+              "title": "19/20 : pourquoi l’exposition « Bruxelles 1900 » au Petit Palais est un coup de maître",
+              "link": "https://www.connaissancedesarts.com/arts-expositions/paris/19-20-pourquoi-lexposition-bruxelles-1900-au-petit-palais-est-un-coup-de-maitre-11219162/",
+              "published": "Fri, 04 Dec 2026 06:00:56 +0000",
+              "image": "https://www.connaissancedesarts.com/wp-content/thumbnails/uploads/2026/12/cda26_exposition_bruxelles_1900_critique_10-tt-width-653-height-436-fill-0-crop-0-bgcolor-eeeeee.jpg",
+              "source": "Connaissance des Arts"
+            },
+            {
+              "title": "« Une sculpture brisée est parfois plus puissante qu’intacte » : à Florence, une expo sur la beauté des fragments",
+              "link": "https://www.beauxarts.com/expos/une-sculpture-brisee-est-parfois-plus-puissante-quintacte-a-florence-une-expo-sur-la-beaute-des-fragments/",
+              "published": "Fri, 04 Dec 2026 06:00:31 +0000",
+              "image": "https://media.beauxarts.com/uploads/2026/12/une02dsb09872-photoelabialkowskaoknostudio-1300x975.jpg",
+              "source": "Beaux Arts"
+            },
+            {
+              "title": "Le musée d’Orsay acquiert un tableau de Caillebotte classé Trésor national « absolument inédit dans l’histoire de la peinture »",
+              "link": "https://www.connaissancedesarts.com/musees/musee-orsay/le-musee-dorsay-acquiert-un-tableau-de-caillebotte-classe-tresor-national-absolument-inedit-dans-lhistoire-de-la-peinture-11219195/",
+              "published": "Thu, 03 Dec 2026 20:00:26 +0000",
+              "image": "https://www.connaissancedesarts.com/wp-content/thumbnails/uploads/2026/12/cda26_caillebotte_boulevard-vu-d-en-haut-tt-width-653-height-784-fill-0-crop-0-bgcolor-eeeeee.jpg",
+              "source": "Connaissance des Arts"
+            }
+          ]
+        },
+        "auto": {
+          "label": "🚗 Auto",
+          "source": "https://www.autoplus.fr/rss",
+          "sources": [
+            "Auto Plus",
+            "Auto Moto"
+          ],
+          "items": [
+            {
+              "title": "Nouvelle Porsche 718 Boxster (2027) : notre illustration exclusive révèle son design définitif",
+              "link": "https://www.auto-moto.com/roadster/nouvelle-porsche-718-boxster-2027-notre-illustration-exclusive-revele-son-design-definitif-87511",
+              "published": "Fri, 04 Dec 2026 07:02:00 +0100",
+              "image": "https://photos.auto-moto.com/32/2026/12/photo_article/87511/393671/1200-L-nouvelle-porsche-718-boxster-2027-notre-illustration-exclusive-rvle-son-design-dfinitif.jpg",
+              "source": "Auto Moto"
+            },
+            {
+              "title": "Napoléon III reprend la route dans cette ville : sa calèche de voyage entre au musée !",
+              "link": "https://www.auto-moto.com/insolite/napoleon-iii-reprend-la-route-dans-cette-ville-sa-caleche-de-voyage-entre-au-musee-87694",
+              "published": "Fri, 04 Dec 2026 06:02:00 +0100",
+              "image": "https://photos.auto-moto.com/32/2026/12/photo_article/87694/393708/1200-L-napolon-iii-reprend-la-route-dans-cette-ville-sa-calche-de-voyage-entre-au-muse.jpg",
+              "source": "Auto Moto"
+            },
+            {
+              "title": "Le diesel n’a pas disparu de l’occasion, mais il ne se vend plus comme avant",
+              "link": "https://www.autoplus.fr/actualite/le-diesel-na-pas-disparu-de-loccasion-mais-il-ne-se-vend-plus-comme-avant-1479778.html?utm_source=rss_feed&utm_medium=link&utm_campaign=unknown",
+              "published": "Thu, 03 Dec 2026 18:00:12 +0000",
+              "image": "https://sf1.autoplus.fr/wp-content/uploads/autoplus/2026/07/shutterstock_2733275357-1.jpg",
+              "source": "Auto Plus"
+            }
+          ]
+        },
+        "culture": {
+          "label": "🎭 Culture",
+          "source": "https://www.lemonde.fr/culture/rss_full.xml",
+          "sources": [
+            "Le Monde Culture"
+          ],
+          "items": [
+            {
+              "title": "A la recherche de « Monsieur 027 », le figurant aux 660 films",
+              "link": "https://www.lemonde.fr/m-le-mag/article/2026/12/04/a-la-recherche-de-monsieur-027-le-figurant-aux-660-films_6818185_4500055.html",
+              "published": "Fri, 04 Dec 2026 06:00:32 +0100",
+              "image": "https://img.lemde.fr/2026/12/01/178/0/1500/750/644/322/60/0/bbe5edf_ftp-1-xx4jq68ktdkd-453745-3556870.jpg",
+              "source": "Le Monde Culture"
+            },
+            {
+              "title": "« André Malraux, un ministre de la culture médiocre mais d’une brûlante actualité à cinq mois de la présidentielle »",
+              "link": "https://www.lemonde.fr/idees/article/2026/12/04/andre-malraux-un-ministre-de-la-culture-mediocre-mais-d-une-brulante-actualite-a-cinq-mois-de-la-presidentielle_6818177_3232.html",
+              "published": "Fri, 04 Dec 2026 05:40:04 +0100",
+              "image": "https://img.lemde.fr/2026/12/03/689/0/2563/1281/644/322/60/0/99ba08f_upload-1-qlocp5jduaha-afp-20070704-arp1863505-v3-highres-biomalrauxpolitique.jpg",
+              "source": "Le Monde Culture"
+            },
+            {
+              "title": "Notre sélection de cinq films en streaming, d’une satire hollywoodienne à une comédie littéraire",
+              "link": "https://www.lemonde.fr/cinema/article/2026/12/04/notre-selection-de-cinq-films-en-streaming-d-une-satire-hollywoodienne-a-une-comedie-litteraire_6818134_3476.html",
+              "published": "Fri, 04 Dec 2026 04:30:07 +0100",
+              "image": "https://img.lemde.fr/2026/12/03/126/0/1512/756/644/322/60/0/4b81cbf_upload-1-nviz8ocx0z5r-abcca195a46ed063c6df366cd332788e.jpg",
+              "source": "Le Monde Culture"
+            }
+          ]
+        },
+        "high-tech": {
+          "label": "💻 High-tech",
+          "source": "https://www.numerama.com/feed/",
+          "sources": [
+            "Numerama",
+            "01net",
+            "Presse Citron"
+          ],
+          "items": [
+            {
+              "title": "« Une guerre dans l’espace » : la Chine teste une nouvelle arme spatiale",
+              "link": "https://www.01net.com/actualites/une-guerre-dans-lespace-la-chine-teste-une-nouvelle-arme-spatiale.html",
+              "published": "Fri, 04 Dec 2026 06:06:32 +0000",
+              "image": "https://www.01net.com/app/uploads/2026/12/Canva1920_128010-1344x896.jpeg",
+              "source": "01net"
+            },
+            {
+              "title": "Tous les utilisateurs de Facebook et d’Instagram doivent le savoir : l’UE accuse Meta de ne pas vous protéger des arnaques diffusées via ses publicités",
+              "link": "https://www.presse-citron.net/facebook-instagram-ue-accuse-meta-arnaques-publicites/",
+              "published": "Fri, 04 Dec 2026 06:00:08 +0000",
+              "image": "https://www.presse-citron.net/app/uploads/2026/07/facebook-tiktok-880x587.jpg",
+              "source": "Presse Citron"
+            },
+            {
+              "title": "Malgré 2 milliards de dollars investis, Ford arrête les Explorer et Capri et ferme son usine historique de Cologne",
+              "link": "https://www.01net.com/actualites/malgre-2-milliards-dollars-investis-ford-arrete-explorer-capri-ferme-usine-historique-cologne.html",
+              "published": "Fri, 04 Dec 2026 05:35:00 +0000",
+              "image": "https://www.01net.com/app/uploads/2026/12/ford-capri-2-1344x896.jpg",
+              "source": "01net"
+            }
+          ]
+        },
+        "ia": {
+          "label": "🤖 IA",
+          "source": "https://www.actuia.com/feed/",
+          "sources": [
+            "ActuIA",
+            "Numerama IA",
+            "01net IA"
+          ],
+          "items": [
+            {
+              "title": "« Vagueposting » et chute du bitcoin : comment le patron de Cloudflare est devenu l’ennemi public numéro un sur X",
+              "link": "https://www.numerama.com/cyberguerre/2391479-vagueposting-et-chute-du-bitcoin-comment-le-patron-de-cloudflare-est-devenu-lennemi-public-numero-un-sur-x.html",
+              "published": "Thu, 03 Dec 2026 16:47:23 +0000",
+              "image": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/banque-populaire-4.png?resize=1200,675&key=286dd0b0",
+              "source": "Numerama IA"
+            },
+            {
+              "title": "Le chiffrement en ébullition : la NSA sonne l’alarme, et en 24 heures Cloudflare, WireGuard et Solana avancent leur calendrier d’urgence",
+              "link": "https://www.numerama.com/tech/2391309-le-chiffrement-en-ebullition-la-nsa-sonne-lalarme-et-en-24-heures-cloudflare-wireguard-et-solana-avancent-leur-calendrier-durgence.html",
+              "published": "Thu, 03 Dec 2026 16:13:28 +0000",
+              "image": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/chiffrement.jpg?resize=1200,675&key=3f53acd3",
+              "source": "Numerama IA"
+            },
+            {
+              "title": "Gemini veut ressusciter les bulles de conversation sur Android",
+              "link": "https://www.01net.com/actualites/gemini-veut-ressusciter-les-bulles-de-conversation-sur-android.html",
+              "published": "Thu, 03 Dec 2026 13:00:12 +0000",
+              "image": "https://www.01net.com/app/uploads/2026/12/Canva1920_12808-1344x896.jpg",
+              "source": "01net IA"
+            }
+          ]
+        },
+        "monde": {
+          "label": "🌍 Monde",
+          "source": "https://www.france24.com/fr/monde/rss",
+          "sources": [
+            "France 24 Monde",
+            "Le Monde International"
+          ],
+          "items": [
+            {
+              "title": "EN DIRECT, guerre en Ukraine : Moscou dit croire à « l’authenticité » du document, qualifié de « faux grossier » par Paris, à l’origine de la convocation par le Kremlin des ambassadeurs français et britannique",
+              "link": "https://www.lemonde.fr/international/live/2026/12/04/en-direct-guerre-en-ukraine-moscou-dit-croire-a-l-authenticite-du-document-qualifie-de-faux-grossier-par-paris-a-l-origine-de-la-convocation-par-moscou-des-ambassadeurs-francais-et-britannique_6816226_3210.html",
+              "published": "Fri, 04 Dec 2026 07:01:12 +0100",
+              "image": "https://img.lemde.fr/2026/11/30/488/0/7275/3637/644/322/60/0/943a319_ftp-1-qy3z4acslamc-2026-11-30t130823z-241029891-rc2byoadv9ra-rtrmadp-3-russia-dailylife.JPG",
+              "source": "Le Monde International"
+            },
+            {
+              "title": "Allemagne : « L’AfD expose un programme éducatif et culturel explicitement basé sur un discours nazi de 1933 »",
+              "link": "https://www.lemonde.fr/idees/article/2026/12/04/allemagne-l-afd-expose-un-programme-educatif-et-culturel-explicitement-base-sur-un-discours-nazi-de-1933_6818189_3232.html",
+              "published": "Fri, 04 Dec 2026 06:30:03 +0100",
+              "image": "https://img.lemde.fr/2026/11/20/125/0/1500/750/644/322/60/0/7556f68_upload-1-kiluawmwaaki-frame-1551.jpg",
+              "source": "Le Monde International"
+            },
+            {
+              "title": "Edmundo Gonzalez Urrutia, ex-candidat de l'opposition au Venezuela, est de retour d'exil",
+              "link": "https://www.france24.com/fr/am%C3%A9riques/20261204-venezuela-edmundo-gonzalez-urrutia-ex-candidat-opposition-de-retour-d-exil",
+              "published": "Fri, 04 Dec 2026 03:24:36 GMT",
+              "image": "https://s.france24.com/media/display/9b2d3246-ed7a-11f0-90b0-005056a97e36/w:1024/p:16x9/AP25029696674356.jpg",
+              "source": "France 24 Monde"
+            }
+          ]
+        },
+        "nature": {
+          "label": "🌿 Nature",
+          "source": "https://www.futura-sciences.com/rss/actualites.xml",
+          "sources": [
+            "Futura Sciences",
+            "SciencePost"
+          ],
+          "items": [
+            {
+              "title": "Acide hyaluronique : cet ingrédient star des crèmes aurait un effet inattendu quand on le boit",
+              "link": "https://www.futura-sciences.com/sante/actualites/beaute-acide-hyaluronique-cet-ingredient-star-cremes-aurait-effet-inattendu-on-boit-139743/#xtor%3DRSS-8",
+              "published": "Fri, 04 Dec 2026 05:32:17 +0100",
+              "image": "https://cdn8.futura-sciences.com/buildsv6/images/wide1920/6/7/a/67a7db662c_50264087_acide-hyaluronique.jpg",
+              "source": "Futura Sciences"
+            },
+            {
+              "title": "Forest City, la ville gagnée sur la mer face à Singapour : prévue pour 700 000 habitants, elle n’en revendique qu’environ 20 000 et mise désormais sur la finance",
+              "link": "https://sciencepost.fr/forest-city-la-ville-gagnee-sur-la-mer-face-a-singapour-prevue-pour-700-000-habitants-elle-n-en-revendique-qu-environ-20-000-et-mise-desormais-sur-la-finance/",
+              "published": "Fri, 04 Dec 2026 03:30:00 +0000",
+              "image": "https://sciencepost.fr/wp-content/uploads/2026/11/quatre-iles-artificielles-baties-pour-700-000-habitants-en-malaisie-combien-y-vivent-vraiment-featur-1795077959.png",
+              "source": "SciencePost"
+            },
+            {
+              "title": "Nous cherchons comment construire des habitats sur la Lune, mais celle-ci pourrait déjà disposer d’immenses abris naturels",
+              "link": "https://www.futura-sciences.com/sciences/actualites/lune-nous-cherchons-construire-habitats-lune-mais-celle-ci-pourrait-deja-disposer-immenses-abris-naturels-139866/#xtor%3DRSS-8",
+              "published": "Thu, 03 Dec 2026 21:18:47 +0100",
+              "image": "https://cdn8.futura-sciences.com/buildsv6/images/largeoriginal/8/2/c/82c1681a9e_50264274_mare-tranquillitatis-tunnel-lave-lune.jpg",
+              "source": "Futura Sciences"
+            }
+          ]
+        },
+        "sante": {
+          "label": "🏥 Santé",
+          "source": "https://www.sciencesetavenir.fr/sante/rss.xml",
+          "sources": [
+            "Sciences et Avenir",
+            "Santé Magazine"
+          ],
+          "items": [
+            {
+              "title": "Gouttes pour les yeux : à quelle fréquence les utiliser ?",
+              "link": "https://www.santemagazine.fr/sante/maladies/maladies-de-l-oeil/gouttes-pour-les-yeux-a-quelle-frequence-les-utiliser-1163054",
+              "published": "Thu, 03 Dec 2026 20:00:00 +0100",
+              "image": "https://i-sam.unimedias.fr/2026/12/03/santemag_gouttes_yeux_frequence.jpg?auto=format%2Ccompress&crop=faces&cs=tinysrgb&fit=max&ixlib=php-4.1.0&w=1500",
+              "source": "Santé Magazine"
+            },
+            {
+              "title": "Obésité infantile : les médicaments anti-obésité bientôt accessibles dès l'âge de 6 ans ?",
+              "link": "https://www.santemagazine.fr/actualites/actualites-traitement/obesite-infantile-les-nouveaux-medicaments-coupe-faim-sont-ils-vraiment-adaptes-aux-plus-jeunes-1162861",
+              "published": "Thu, 03 Dec 2026 17:32:00 +0100",
+              "image": "https://i-sam.unimedias.fr/2026/12/01/obesiteinfantile.jpeg?auto=format%2Ccompress&crop=faces&cs=tinysrgb&fit=max&ixlib=php-4.1.0&w=1500",
+              "source": "Santé Magazine"
+            },
+            {
+              "title": "Cancer du sein : l'Assemblée appelée à reconnaître le rôle des expositions professionnelles",
+              "link": "https://www.sciencesetavenir.fr/sante/cancer-du-sein-l-assemblee-s-apprete-a-examiner-une-resolution-pour-reconnaitre-l-origine-professionnelle_196666?xtor=RSS-16",
+              "published": "Thu, 03 Dec 2026 11:20:54 +0000",
+              "image": "https://www.sciencesetavenir.fr/assets/img/2026/12/03/cover-r4x3w1200-6b11367b834e6-institut-curie.jpg",
+              "source": "Sciences et Avenir"
+            }
+          ]
+        },
+        "sport": {
+          "label": "⚽ Sport",
+          "source": "https://www.lemonde.fr/sport/rss_full.xml",
+          "sources": [
+            "Le Monde Sport",
+            "France 24 Sport"
+          ],
+          "items": [
+            {
+              "title": "Léon Marchand enchaîne avec un nouveau titre mondial et le record du monde au 200 m papillon en petit bassin",
+              "link": "https://www.lemonde.fr/sport/article/2026/12/03/leon-marchand-enchaine-avec-un-nouveau-titre-mondial-et-le-record-du-monde-sur-200-m-papillon-en-petit-bassin_6817875_3242.html",
+              "published": "Thu, 03 Dec 2026 13:03:15 +0100",
+              "image": "https://img.lemde.fr/2026/12/03/408/0/4845/2422/644/322/60/0/01e302c_ftp-1-0kxucmkg7hqe-afp-d9c73nq.jpg",
+              "source": "Le Monde Sport"
+            },
+            {
+              "title": "Dans l’essai « Une flamme en hiver », l’alpiniste de l’extrême Charles Dubouloz raconte sa vie de trompe-la-mort",
+              "link": "https://www.lemonde.fr/idees/article/2026/12/02/dans-l-essai-une-flamme-en-hiver-l-alpiniste-de-l-extreme-charles-dubouloz-raconte-sa-vie-de-trompe-la-mort_6817593_3232.html",
+              "published": "Wed, 02 Dec 2026 19:00:09 +0100",
+              "image": "https://img.lemde.fr/2026/11/09/160/0/1920/960/644/322/60/0/4c91f4a_upload-1-6cor8acxrtdg-dubouloz-1.jpg",
+              "source": "Le Monde Sport"
+            },
+            {
+              "title": "Première ligue féminine : tombeur du PSG, l'Olympique lyonnais sacré pour la 18e fois",
+              "link": "https://www.france24.com/fr/info-en-continu/20250516-premi%C3%A8re-ligue-f%C3%A9minine-vainqueur-du-psg-lyon-sacr%C3%A9-pour-la-18e-fois",
+              "published": "Fri, 16 May 2025 21:21:14 GMT",
+              "image": "https://s.france24.com/media/display/b1c71520-329b-11f0-9d00-005056a97e36/w:1024/p:16x9/9a7a369e319c11937c3612417f992c5273b80291.jpg",
+              "source": "France 24 Sport"
+            }
+          ]
+        }
+      }
+    },
     "2026-12-03": {
       "updated_at": "2026-12-03T05:47:19Z",
       "themes": {

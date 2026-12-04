@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T05:47:19Z",
+  "updated_at": "2026-12-04T06:29:09Z",
   "themes": {
     "art": {
       "label": "🎨 Art",
@@ -10,25 +10,25 @@
       ],
       "items": [
         {
-          "title": "De Chambord à Chantilly, 8 châteaux se parent de leurs plus beaux atours pour Noël",
-          "link": "https://www.beauxarts.com/lifestyle/de-chambord-a-chantilly-8-chateaux-se-parent-de-leurs-plus-beaux-atours-pour-noel/",
-          "published": "Thu, 03 Dec 2026 05:00:13 +0000",
-          "image": "https://media.beauxarts.com/uploads/2026/12/unenoel-a-chambord-sophie-lloyd-33-1300x975.jpg",
-          "source": "Beaux Arts"
-        },
-        {
-          "title": "Cathédrale Notre-Dame de Paris : les vitraux contemporains de Claire Tabouret seront enfin dévoilés le lundi 7 décembre",
-          "link": "https://www.connaissancedesarts.com/monuments-patrimoine/notre-dame-paris/cathedrale-notre-dame-de-paris-les-vitraux-contemporains-de-claire-tabouret-seront-enfin-devoiles-le-lundi-7-decembre-11219147/",
-          "published": "Wed, 02 Dec 2026 18:00:50 +0000",
-          "image": "https://www.connaissancedesarts.com/wp-content/thumbnails/uploads/2024/12/cda24_claire_tabouret_notre_dame_paris_vitraux_2-tt-width-653-height-367-fill-0-crop-0-bgcolor-eeeeee.jpg",
+          "title": "19/20 : pourquoi l’exposition « Bruxelles 1900 » au Petit Palais est un coup de maître",
+          "link": "https://www.connaissancedesarts.com/arts-expositions/paris/19-20-pourquoi-lexposition-bruxelles-1900-au-petit-palais-est-un-coup-de-maitre-11219162/",
+          "published": "Fri, 04 Dec 2026 06:00:56 +0000",
+          "image": "https://www.connaissancedesarts.com/wp-content/thumbnails/uploads/2026/12/cda26_exposition_bruxelles_1900_critique_10-tt-width-653-height-436-fill-0-crop-0-bgcolor-eeeeee.jpg",
           "source": "Connaissance des Arts"
         },
         {
-          "title": "Comment regarder aujourd’hui les scènes d’agression sexuelle exposées dans les musées ? Un livre y répond par le détail",
-          "link": "https://www.beauxarts.com/vu/comment-regarder-aujourdhui-les-scenes-dagression-sexuelle-exposees-dans-les-musees-un-livre-y-repond-par-le-detail/",
-          "published": "Wed, 02 Dec 2026 16:00:54 +0000",
-          "image": "https://media.beauxarts.com/uploads/2026/12/une240106-mtlogy-louvre-102-1300x975.jpg",
+          "title": "« Une sculpture brisée est parfois plus puissante qu’intacte » : à Florence, une expo sur la beauté des fragments",
+          "link": "https://www.beauxarts.com/expos/une-sculpture-brisee-est-parfois-plus-puissante-quintacte-a-florence-une-expo-sur-la-beaute-des-fragments/",
+          "published": "Fri, 04 Dec 2026 06:00:31 +0000",
+          "image": "https://media.beauxarts.com/uploads/2026/12/une02dsb09872-photoelabialkowskaoknostudio-1300x975.jpg",
           "source": "Beaux Arts"
+        },
+        {
+          "title": "Le musée d’Orsay acquiert un tableau de Caillebotte classé Trésor national « absolument inédit dans l’histoire de la peinture »",
+          "link": "https://www.connaissancedesarts.com/musees/musee-orsay/le-musee-dorsay-acquiert-un-tableau-de-caillebotte-classe-tresor-national-absolument-inedit-dans-lhistoire-de-la-peinture-11219195/",
+          "published": "Thu, 03 Dec 2026 20:00:26 +0000",
+          "image": "https://www.connaissancedesarts.com/wp-content/thumbnails/uploads/2026/12/cda26_caillebotte_boulevard-vu-d-en-haut-tt-width-653-height-784-fill-0-crop-0-bgcolor-eeeeee.jpg",
+          "source": "Connaissance des Arts"
         }
       ]
     },
@@ -41,25 +41,25 @@
       ],
       "items": [
         {
-          "title": "Au-delà de l'assurance, April Moto place l'engagement social au cœur de ses priorités",
-          "link": "https://www.autoplus.fr/actualite/au-dela-de-lassurance-april-moto-place-lengagement-social-au-coeur-de-ses-priorites-1479678.html?utm_source=rss_feed&utm_medium=link&utm_campaign=unknown",
-          "published": "Thu, 03 Dec 2026 05:34:55 +0000",
-          "image": "https://sf1.autoplus.fr/wp-content/uploads/autoplus/2026/12/le_spcialiste_de_lassurance_moto-6.jpeg",
+          "title": "Nouvelle Porsche 718 Boxster (2027) : notre illustration exclusive révèle son design définitif",
+          "link": "https://www.auto-moto.com/roadster/nouvelle-porsche-718-boxster-2027-notre-illustration-exclusive-revele-son-design-definitif-87511",
+          "published": "Fri, 04 Dec 2026 07:02:00 +0100",
+          "image": "https://photos.auto-moto.com/32/2026/12/photo_article/87511/393671/1200-L-nouvelle-porsche-718-boxster-2027-notre-illustration-exclusive-rvle-son-design-dfinitif.jpg",
+          "source": "Auto Moto"
+        },
+        {
+          "title": "Napoléon III reprend la route dans cette ville : sa calèche de voyage entre au musée !",
+          "link": "https://www.auto-moto.com/insolite/napoleon-iii-reprend-la-route-dans-cette-ville-sa-caleche-de-voyage-entre-au-musee-87694",
+          "published": "Fri, 04 Dec 2026 06:02:00 +0100",
+          "image": "https://photos.auto-moto.com/32/2026/12/photo_article/87694/393708/1200-L-napolon-iii-reprend-la-route-dans-cette-ville-sa-calche-de-voyage-entre-au-muse.jpg",
+          "source": "Auto Moto"
+        },
+        {
+          "title": "Le diesel n’a pas disparu de l’occasion, mais il ne se vend plus comme avant",
+          "link": "https://www.autoplus.fr/actualite/le-diesel-na-pas-disparu-de-loccasion-mais-il-ne-se-vend-plus-comme-avant-1479778.html?utm_source=rss_feed&utm_medium=link&utm_campaign=unknown",
+          "published": "Thu, 03 Dec 2026 18:00:12 +0000",
+          "image": "https://sf1.autoplus.fr/wp-content/uploads/autoplus/2026/07/shutterstock_2733275357-1.jpg",
           "source": "Auto Plus"
-        },
-        {
-          "title": "Flashé en grand excès de vitesse à 250 km/h au volant d’une Golf GTI, son conducteur se pensait dans GTA 6",
-          "link": "https://www.auto-moto.com/insolite/flashe-en-grand-exces-de-vitesse-a-250-km-h-au-volant-dune-golf-gti-son-conducteur-se-pensait-dans-gta-vi-87578",
-          "published": "Thu, 03 Dec 2026 06:02:00 +0100",
-          "image": "https://photos.auto-moto.com/32/2026/12/photo_article/87578/393687/1200-L-flash-en-grand-excs-de-vitesse-250-km-h-au-volant-dune-golf-gti-son-conducteur-se-pensait-dans-gta-vi.jpg",
-          "source": "Auto Moto"
-        },
-        {
-          "title": "Gresini : Dani Holgado bluffe pour ses débuts et signe une performance remarquée à Valence",
-          "link": "https://sports.auto-moto.com/moto-gp/gresini-dani-holgado-bluffe-pour-ses-debuts-et-signe-une-performance-remarquee-a-valence-43398",
-          "published": "Thu, 03 Dec 2026 06:00:00 +0100",
-          "image": "https://static.wui.fr/28/2026/12/photo_article/43398/393689/1200-L-gresini-dani-holgado-bluffe-pour-ses-dbuts-et-signe-une-performance-remarque-valence.jpg",
-          "source": "Auto Moto"
         }
       ]
     },
@@ -67,30 +67,29 @@
       "label": "🎭 Culture",
       "source": "https://www.lemonde.fr/culture/rss_full.xml",
       "sources": [
-        "Le Monde Culture",
-        "France 24 Culture"
+        "Le Monde Culture"
       ],
       "items": [
         {
-          "title": "A Notre-Dame de Paris, en compagnie de Claire Tabouret, qui dévoile les secrets de ses vitraux : « On sent une vibration dans le verre »",
-          "link": "https://www.lemonde.fr/culture/article/2026/12/03/a-notre-dame-de-paris-en-compagnie-de-claire-tabouret-qui-devoile-les-secrets-de-ses-vitraux-on-sent-une-vibration-dans-le-verre_6817823_3246.html",
-          "published": "Thu, 03 Dec 2026 06:00:42 +0100",
-          "image": "https://img.lemde.fr/2026/12/02/0/0/3972/1986/644/322/60/0/746a051_upload-1-ppavewtoxblr-prom9005.JPG",
+          "title": "A la recherche de « Monsieur 027 », le figurant aux 660 films",
+          "link": "https://www.lemonde.fr/m-le-mag/article/2026/12/04/a-la-recherche-de-monsieur-027-le-figurant-aux-660-films_6818185_4500055.html",
+          "published": "Fri, 04 Dec 2026 06:00:32 +0100",
+          "image": "https://img.lemde.fr/2026/12/01/178/0/1500/750/644/322/60/0/bbe5edf_ftp-1-xx4jq68ktdkd-453745-3556870.jpg",
           "source": "Le Monde Culture"
         },
         {
-          "title": "La mort du saxophoniste Maceo Parker, légende du funk au service de James Brown et de Prince",
-          "link": "https://www.lemonde.fr/disparitions/article/2026/12/03/la-mort-du-saxophoniste-maceo-parker-legende-du-funk-au-service-de-james-brown-et-de-prince_6817809_3382.html",
-          "published": "Thu, 03 Dec 2026 05:19:23 +0100",
-          "image": "https://img.lemde.fr/2026/12/02/594/0/5184/2592/644/322/60/0/72d749a_ftp-1-mjqup7yrermx-afp-d9af763.jpg",
+          "title": "« André Malraux, un ministre de la culture médiocre mais d’une brûlante actualité à cinq mois de la présidentielle »",
+          "link": "https://www.lemonde.fr/idees/article/2026/12/04/andre-malraux-un-ministre-de-la-culture-mediocre-mais-d-une-brulante-actualite-a-cinq-mois-de-la-presidentielle_6818177_3232.html",
+          "published": "Fri, 04 Dec 2026 05:40:04 +0100",
+          "image": "https://img.lemde.fr/2026/12/03/689/0/2563/1281/644/322/60/0/99ba08f_upload-1-qlocp5jduaha-afp-20070704-arp1863505-v3-highres-biomalrauxpolitique.jpg",
           "source": "Le Monde Culture"
         },
         {
-          "title": "\"Du fioul dans les artères\", de Pierre Le Gall : un amour gay sublimé dans le monde des routiers",
-          "link": "https://www.france24.com/fr/%C3%A9missions/%C3%A0-l-affiche/20261202-du-fioul-dans-les-art%C3%A8res-de-pierre-le-gall-un-amour-gay-sublim%C3%A9-dans-le-monde-des-routiers",
-          "published": "Wed, 02 Dec 2026 14:57:37 GMT",
-          "image": "https://s.france24.com/media/display/c5ff43c4-ee50-11f1-b263-f9cf020caef6/w:1024/p:16x9/CINE-A-L-AFFICHE-16-9-021226.jpg",
-          "source": "France 24 Culture"
+          "title": "Notre sélection de cinq films en streaming, d’une satire hollywoodienne à une comédie littéraire",
+          "link": "https://www.lemonde.fr/cinema/article/2026/12/04/notre-selection-de-cinq-films-en-streaming-d-une-satire-hollywoodienne-a-une-comedie-litteraire_6818134_3476.html",
+          "published": "Fri, 04 Dec 2026 04:30:07 +0100",
+          "image": "https://img.lemde.fr/2026/12/03/126/0/1512/756/644/322/60/0/4b81cbf_upload-1-nviz8ocx0z5r-abcca195a46ed063c6df366cd332788e.jpg",
+          "source": "Le Monde Culture"
         }
       ]
     },
@@ -104,25 +103,25 @@
       ],
       "items": [
         {
-          "title": "La sonde Voyager 1 de la NASA est désormais à plus d’un jour-lumière de la Terre… mais elle fait face à une nouvelle panne",
-          "link": "https://www.presse-citron.net/sonde-voyager-nasa-desormais-plus-un-jour-lumiere-terre-fait-face-nouvelle-panne/",
-          "published": "Thu, 03 Dec 2026 05:31:48 +0000",
-          "image": "https://www.presse-citron.net/app/uploads/2026/11/Voyager-1-NASA-880x587.jpg",
-          "source": "Presse Citron"
-        },
-        {
-          "title": "BYD casse ses prix en Europe : coup de massue pour les constructeurs locaux",
-          "link": "https://www.01net.com/actualites/byd-casse-prix-jusqua-40-europe-coup-massue-pour-constructeurs-locaux.html",
-          "published": "Thu, 03 Dec 2026 05:30:00 +0000",
-          "image": "https://www.01net.com/app/uploads/2026/12/byd-seal-6-touring-1344x896.jpg",
+          "title": "« Une guerre dans l’espace » : la Chine teste une nouvelle arme spatiale",
+          "link": "https://www.01net.com/actualites/une-guerre-dans-lespace-la-chine-teste-une-nouvelle-arme-spatiale.html",
+          "published": "Fri, 04 Dec 2026 06:06:32 +0000",
+          "image": "https://www.01net.com/app/uploads/2026/12/Canva1920_128010-1344x896.jpeg",
           "source": "01net"
         },
         {
-          "title": "Sur LCP, cette neuropsychologue nous explique qu’une réponse d’IA a « de fortes chances » d’être fausse : merci, mais on n’est plus en 2022",
-          "link": "https://www.numerama.com/tech/2390287-sur-lcp-cette-neuropsychologue-nous-explique-quune-reponse-dia-a-de-fortes-chances-detre-fausse-merci-mais-on-nest-plus-en-2022.html",
-          "published": "Wed, 02 Dec 2026 20:20:38 +0000",
-          "image": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/1-4.png?resize=1200,675&key=d3d895b7",
-          "source": "Numerama"
+          "title": "Tous les utilisateurs de Facebook et d’Instagram doivent le savoir : l’UE accuse Meta de ne pas vous protéger des arnaques diffusées via ses publicités",
+          "link": "https://www.presse-citron.net/facebook-instagram-ue-accuse-meta-arnaques-publicites/",
+          "published": "Fri, 04 Dec 2026 06:00:08 +0000",
+          "image": "https://www.presse-citron.net/app/uploads/2026/07/facebook-tiktok-880x587.jpg",
+          "source": "Presse Citron"
+        },
+        {
+          "title": "Malgré 2 milliards de dollars investis, Ford arrête les Explorer et Capri et ferme son usine historique de Cologne",
+          "link": "https://www.01net.com/actualites/malgre-2-milliards-dollars-investis-ford-arrete-explorer-capri-ferme-usine-historique-cologne.html",
+          "published": "Fri, 04 Dec 2026 05:35:00 +0000",
+          "image": "https://www.01net.com/app/uploads/2026/12/ford-capri-2-1344x896.jpg",
+          "source": "01net"
         }
       ]
     },
@@ -136,25 +135,25 @@
       ],
       "items": [
         {
-          "title": "Les industriels européens sont invités à financer la conception de leurs propres puces d'IA",
-          "link": "https://www.actuia.com/actualite/les-industriels-europeens-sont-invites-a-financer-la-conception-de-leurs-propres-puces-dia/",
-          "published": "Thu, 03 Dec 2026 03:54:39 +0000",
-          "image": "https://www.actuia.com/storage/uploads/generated/11657-phwoffwp-1200.jpg",
-          "source": "ActuIA"
-        },
-        {
-          "title": "Sur LCP, cette neuropsychologue nous explique qu’une réponse d’IA a « de fortes chances » d’être fausse : merci, mais on n’est plus en 2022",
-          "link": "https://www.numerama.com/tech/2390287-sur-lcp-cette-neuropsychologue-nous-explique-quune-reponse-dia-a-de-fortes-chances-detre-fausse-merci-mais-on-nest-plus-en-2022.html",
-          "published": "Wed, 02 Dec 2026 20:20:38 +0000",
-          "image": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/1-4.png?resize=1200,675&key=d3d895b7",
+          "title": "« Vagueposting » et chute du bitcoin : comment le patron de Cloudflare est devenu l’ennemi public numéro un sur X",
+          "link": "https://www.numerama.com/cyberguerre/2391479-vagueposting-et-chute-du-bitcoin-comment-le-patron-de-cloudflare-est-devenu-lennemi-public-numero-un-sur-x.html",
+          "published": "Thu, 03 Dec 2026 16:47:23 +0000",
+          "image": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/banque-populaire-4.png?resize=1200,675&key=286dd0b0",
           "source": "Numerama IA"
         },
         {
-          "title": "« Ce qui paraît détestable aujourd’hui sera banal dans dix ans » : Tacit dévoile un casque pour parler à ses agents IA sans être entendu",
-          "link": "https://www.numerama.com/tech/2390277-ce-qui-parait-detestable-aujourdhui-sera-banal-dans-dix-ans-tacit-devoile-un-casque-pour-parler-a-ses-agents-ia-sans-etre-entendu.html",
-          "published": "Wed, 02 Dec 2026 16:53:58 +0000",
-          "image": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/sans-titre-38.png?resize=1200,675&key=723ea2be",
+          "title": "Le chiffrement en ébullition : la NSA sonne l’alarme, et en 24 heures Cloudflare, WireGuard et Solana avancent leur calendrier d’urgence",
+          "link": "https://www.numerama.com/tech/2391309-le-chiffrement-en-ebullition-la-nsa-sonne-lalarme-et-en-24-heures-cloudflare-wireguard-et-solana-avancent-leur-calendrier-durgence.html",
+          "published": "Thu, 03 Dec 2026 16:13:28 +0000",
+          "image": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/chiffrement.jpg?resize=1200,675&key=3f53acd3",
           "source": "Numerama IA"
+        },
+        {
+          "title": "Gemini veut ressusciter les bulles de conversation sur Android",
+          "link": "https://www.01net.com/actualites/gemini-veut-ressusciter-les-bulles-de-conversation-sur-android.html",
+          "published": "Thu, 03 Dec 2026 13:00:12 +0000",
+          "image": "https://www.01net.com/app/uploads/2026/12/Canva1920_12808-1344x896.jpg",
+          "source": "01net IA"
         }
       ]
     },
@@ -167,24 +166,24 @@
       ],
       "items": [
         {
-          "title": "« Ça risque d’être la plus grande épidémie d’Ebola jamais observée » : des modélisations alertent sur une contagion régionale en Afrique",
-          "link": "https://www.lemonde.fr/planete/article/2026/12/03/ca-risque-d-etre-la-plus-grande-epidemie-d-ebola-jamais-observee-des-modelisations-alertent-sur-une-contagion-regionale-en-afrique_6817824_3244.html",
-          "published": "Thu, 03 Dec 2026 06:00:48 +0100",
-          "image": "https://img.lemde.fr/2026/11/30/580/0/6960/3480/644/322/60/0/20788d9_ftp-1-ow4pwamrtkrp-afp-d93e79n.jpg",
+          "title": "EN DIRECT, guerre en Ukraine : Moscou dit croire à « l’authenticité » du document, qualifié de « faux grossier » par Paris, à l’origine de la convocation par le Kremlin des ambassadeurs français et britannique",
+          "link": "https://www.lemonde.fr/international/live/2026/12/04/en-direct-guerre-en-ukraine-moscou-dit-croire-a-l-authenticite-du-document-qualifie-de-faux-grossier-par-paris-a-l-origine-de-la-convocation-par-moscou-des-ambassadeurs-francais-et-britannique_6816226_3210.html",
+          "published": "Fri, 04 Dec 2026 07:01:12 +0100",
+          "image": "https://img.lemde.fr/2026/11/30/488/0/7275/3637/644/322/60/0/943a319_ftp-1-qy3z4acslamc-2026-11-30t130823z-241029891-rc2byoadv9ra-rtrmadp-3-russia-dailylife.JPG",
           "source": "Le Monde International"
         },
         {
-          "title": "Comment les futurs data centers en France risquent d’accaparer l’eau et l’électricité",
-          "link": "https://www.lemonde.fr/les-decodeurs/article/2026/12/03/comment-les-futurs-data-centers-en-france-risquent-d-accaparer-electricite-et-eau_6817826_4355770.html",
-          "published": "Thu, 03 Dec 2026 06:00:42 +0100",
-          "image": "https://img.lemde.fr/2026/11/27/250/0/3000/1500/644/322/60/0/98a940a_upload-1-1a6106onasas-frame-1962.jpg",
+          "title": "Allemagne : « L’AfD expose un programme éducatif et culturel explicitement basé sur un discours nazi de 1933 »",
+          "link": "https://www.lemonde.fr/idees/article/2026/12/04/allemagne-l-afd-expose-un-programme-educatif-et-culturel-explicitement-base-sur-un-discours-nazi-de-1933_6818189_3232.html",
+          "published": "Fri, 04 Dec 2026 06:30:03 +0100",
+          "image": "https://img.lemde.fr/2026/11/20/125/0/1500/750/644/322/60/0/7556f68_upload-1-kiluawmwaaki-frame-1551.jpg",
           "source": "Le Monde International"
         },
         {
-          "title": "Moyen-Orient en direct : Houthis et Saoudiens s'accusent de nouvelles frappes sur leurs capitales",
-          "link": "https://www.france24.com/fr/moyen-orient/20261203-en-direct-moyen-orient-arabie-saoudite-intercepte-missile-houthi-yemen-iran-israel-liban",
-          "published": "Thu, 03 Dec 2026 03:18:56 GMT",
-          "image": "https://s.france24.com/media/display/9b08c240-c7f8-11f1-84e5-638c1c1f5fd6/w:1024/p:16x9/AP26287636645499.jpg",
+          "title": "Edmundo Gonzalez Urrutia, ex-candidat de l'opposition au Venezuela, est de retour d'exil",
+          "link": "https://www.france24.com/fr/am%C3%A9riques/20261204-venezuela-edmundo-gonzalez-urrutia-ex-candidat-opposition-de-retour-d-exil",
+          "published": "Fri, 04 Dec 2026 03:24:36 GMT",
+          "image": "https://s.france24.com/media/display/9b2d3246-ed7a-11f0-90b0-005056a97e36/w:1024/p:16x9/AP25029696674356.jpg",
           "source": "France 24 Monde"
         }
       ]
@@ -198,24 +197,24 @@
       ],
       "items": [
         {
-          "title": "En Chine, des roches de 3,95 milliards d’années livrent un indice rare sur les débuts de la Terre",
-          "link": "https://sciencepost.fr/en-chine-des-roches-de-395-milliards-dannees-livrent-un-indice-rare-sur-les-debuts-de-la-terre/",
-          "published": "Thu, 03 Dec 2026 04:30:00 +0000",
-          "image": "https://sciencepost.fr/wp-content/uploads/2026/11/en-chine-des-roches-de-395-milliards-dannees-livrent-un-indice-rare-sur-les-debuts-de-la-terre-featu-1795077206.png",
-          "source": "SciencePost"
-        },
-        {
-          "title": "En 2020, des chercheurs cachent une expérience scientifique dans un jeu vidéo : six ans plus tard, ils identifient des bactéries liées aux inflammations de l’intestin !",
-          "link": "https://www.futura-sciences.com/sante/actualites/microbiotes-2020-chercheurs-cachent-experience-scientifique-jeu-video-six-ans-plus-tard-ils-identifient-bacteries-liees-inflammations-intestin-139821/#xtor%3DRSS-8",
-          "published": "Thu, 03 Dec 2026 05:08:08 +0100",
-          "image": "https://cdn8.futura-sciences.com/buildsv6/images/wide1920/7/a/e/7ae943d19e_50264224_2-gamer.jpg",
+          "title": "Acide hyaluronique : cet ingrédient star des crèmes aurait un effet inattendu quand on le boit",
+          "link": "https://www.futura-sciences.com/sante/actualites/beaute-acide-hyaluronique-cet-ingredient-star-cremes-aurait-effet-inattendu-on-boit-139743/#xtor%3DRSS-8",
+          "published": "Fri, 04 Dec 2026 05:32:17 +0100",
+          "image": "https://cdn8.futura-sciences.com/buildsv6/images/wide1920/6/7/a/67a7db662c_50264087_acide-hyaluronique.jpg",
           "source": "Futura Sciences"
         },
         {
-          "title": "Ils veulent construire des flottes de satellites avec du bois : quatre échantillons viennent de quitter la Terre pour un test décisif",
-          "link": "https://www.futura-sciences.com/sciences/actualites/astronautique-ils-veulent-construire-flottes-satellites-bois-quatre-echantillons-viennent-quitter-terre-test-decisif-139815/#xtor%3DRSS-8",
-          "published": "Wed, 02 Dec 2026 21:23:58 +0100",
-          "image": "https://cdn8.futura-sciences.com/buildsv6/images/wide1920/6/8/0/680d3eb307_50264220_arbosat-imageia-grok.jpg",
+          "title": "Forest City, la ville gagnée sur la mer face à Singapour : prévue pour 700 000 habitants, elle n’en revendique qu’environ 20 000 et mise désormais sur la finance",
+          "link": "https://sciencepost.fr/forest-city-la-ville-gagnee-sur-la-mer-face-a-singapour-prevue-pour-700-000-habitants-elle-n-en-revendique-qu-environ-20-000-et-mise-desormais-sur-la-finance/",
+          "published": "Fri, 04 Dec 2026 03:30:00 +0000",
+          "image": "https://sciencepost.fr/wp-content/uploads/2026/11/quatre-iles-artificielles-baties-pour-700-000-habitants-en-malaisie-combien-y-vivent-vraiment-featur-1795077959.png",
+          "source": "SciencePost"
+        },
+        {
+          "title": "Nous cherchons comment construire des habitats sur la Lune, mais celle-ci pourrait déjà disposer d’immenses abris naturels",
+          "link": "https://www.futura-sciences.com/sciences/actualites/lune-nous-cherchons-construire-habitats-lune-mais-celle-ci-pourrait-deja-disposer-immenses-abris-naturels-139866/#xtor%3DRSS-8",
+          "published": "Thu, 03 Dec 2026 21:18:47 +0100",
+          "image": "https://cdn8.futura-sciences.com/buildsv6/images/largeoriginal/8/2/c/82c1681a9e_50264274_mare-tranquillitatis-tunnel-lave-lune.jpg",
           "source": "Futura Sciences"
         }
       ]
@@ -229,24 +228,24 @@
       ],
       "items": [
         {
-          "title": "Covid long : ce qui se passe vraiment dans le cerveau, selon une nouvelle étude",
-          "link": "https://www.santemagazine.fr/actualites/actualites-sante/covid-long-une-etude-americaine-revele-des-traces-physiques-dans-le-cerveau-1163007",
-          "published": "Wed, 02 Dec 2026 17:22:00 +0100",
-          "image": "https://i-sam.unimedias.fr/2026/12/02/cerveau.jpeg?auto=format%2Ccompress&crop=faces&cs=tinysrgb&fit=max&ixlib=php-4.1.0&w=1500",
+          "title": "Gouttes pour les yeux : à quelle fréquence les utiliser ?",
+          "link": "https://www.santemagazine.fr/sante/maladies/maladies-de-l-oeil/gouttes-pour-les-yeux-a-quelle-frequence-les-utiliser-1163054",
+          "published": "Thu, 03 Dec 2026 20:00:00 +0100",
+          "image": "https://i-sam.unimedias.fr/2026/12/03/santemag_gouttes_yeux_frequence.jpg?auto=format%2Ccompress&crop=faces&cs=tinysrgb&fit=max&ixlib=php-4.1.0&w=1500",
           "source": "Santé Magazine"
         },
         {
-          "title": "Décès d’Alain Carpentier, le chirurgien français pionnier du cœur artificiel Carmat",
-          "link": "https://www.santemagazine.fr/actualites/actualites-sante/deces-dalain-carpentier-le-chirurgien-francais-pionnier-du-coeur-artificiel-carmat-1162875",
-          "published": "Wed, 02 Dec 2026 12:26:00 +0100",
-          "image": "https://i-sam.unimedias.fr/2026/12/02/carpentier.jpg?auto=format%2Ccompress&crop=faces&cs=tinysrgb&fit=max&ixlib=php-4.1.0&w=1500",
+          "title": "Obésité infantile : les médicaments anti-obésité bientôt accessibles dès l'âge de 6 ans ?",
+          "link": "https://www.santemagazine.fr/actualites/actualites-traitement/obesite-infantile-les-nouveaux-medicaments-coupe-faim-sont-ils-vraiment-adaptes-aux-plus-jeunes-1162861",
+          "published": "Thu, 03 Dec 2026 17:32:00 +0100",
+          "image": "https://i-sam.unimedias.fr/2026/12/01/obesiteinfantile.jpeg?auto=format%2Ccompress&crop=faces&cs=tinysrgb&fit=max&ixlib=php-4.1.0&w=1500",
           "source": "Santé Magazine"
         },
         {
-          "title": "Voici pourquoi un simple rhume peut déclencher une crise d’asthme",
-          "link": "https://www.sciencesetavenir.fr/sante/voici-pourquoi-un-simple-rhume-peut-declencher-une-crise-d-asthme_196637?xtor=RSS-16",
-          "published": "Wed, 02 Dec 2026 10:33:16 +0000",
-          "image": "https://www.sciencesetavenir.fr/assets/img/2026/12/01/cover-r4x3w1200-6b0efe9d1fd2d-afp-20210313-hl-rmilani-1395320-v3-highres-frapariswinterillustration.jpg",
+          "title": "Cancer du sein : l'Assemblée appelée à reconnaître le rôle des expositions professionnelles",
+          "link": "https://www.sciencesetavenir.fr/sante/cancer-du-sein-l-assemblee-s-apprete-a-examiner-une-resolution-pour-reconnaitre-l-origine-professionnelle_196666?xtor=RSS-16",
+          "published": "Thu, 03 Dec 2026 11:20:54 +0000",
+          "image": "https://www.sciencesetavenir.fr/assets/img/2026/12/03/cover-r4x3w1200-6b11367b834e6-institut-curie.jpg",
           "source": "Sciences et Avenir"
         }
       ]
@@ -260,17 +259,17 @@
       ],
       "items": [
         {
+          "title": "Léon Marchand enchaîne avec un nouveau titre mondial et le record du monde au 200 m papillon en petit bassin",
+          "link": "https://www.lemonde.fr/sport/article/2026/12/03/leon-marchand-enchaine-avec-un-nouveau-titre-mondial-et-le-record-du-monde-sur-200-m-papillon-en-petit-bassin_6817875_3242.html",
+          "published": "Thu, 03 Dec 2026 13:03:15 +0100",
+          "image": "https://img.lemde.fr/2026/12/03/408/0/4845/2422/644/322/60/0/01e302c_ftp-1-0kxucmkg7hqe-afp-d9c73nq.jpg",
+          "source": "Le Monde Sport"
+        },
+        {
           "title": "Dans l’essai « Une flamme en hiver », l’alpiniste de l’extrême Charles Dubouloz raconte sa vie de trompe-la-mort",
           "link": "https://www.lemonde.fr/idees/article/2026/12/02/dans-l-essai-une-flamme-en-hiver-l-alpiniste-de-l-extreme-charles-dubouloz-raconte-sa-vie-de-trompe-la-mort_6817593_3232.html",
           "published": "Wed, 02 Dec 2026 19:00:09 +0100",
           "image": "https://img.lemde.fr/2026/11/09/160/0/1920/960/644/322/60/0/4c91f4a_upload-1-6cor8acxrtdg-dubouloz-1.jpg",
-          "source": "Le Monde Sport"
-        },
-        {
-          "title": "JO d’hiver 2030 : une piste de ski des Hautes-Alpes retirée de la carte pour des raisons environnementales",
-          "link": "https://www.lemonde.fr/planete/article/2026/12/02/jo-d-hiver-2030-une-piste-de-ski-des-hautes-alpes-retiree-de-la-carte-pour-des-raisons-environnementales_6817581_3244.html",
-          "published": "Wed, 02 Dec 2026 17:35:58 +0100",
-          "image": "https://img.lemde.fr/2026/12/02/684/0/8192/4096/644/322/60/0/7b219a1_upload-1-vbbl3mo5wtgk-maxnewsworldsix202629.jpg",
           "source": "Le Monde Sport"
         },
         {

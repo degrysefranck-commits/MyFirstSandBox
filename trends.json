@@ -1,7 +1,8 @@
 {
-  "updated_at": "2026-12-03T05:47:29Z",
+  "updated_at": "2026-12-04T06:29:10Z",
   "sources": [
     "Google Trends FR (recherches)",
+    "Google News FR (une)",
     "France 24 (une)",
     "France Info (une)",
     "Le Monde (une)",
@@ -10,34 +11,74 @@
   "words": [
     {
       "word": "présidentielle",
-      "count": 10
+      "count": 11
     },
     {
       "word": "france",
-      "count": 8
+      "count": 9
     },
     {
-      "word": "nouvelle",
+      "word": "français",
+      "count": 7
+    },
+    {
+      "word": "guerre",
+      "count": 6
+    },
+    {
+      "word": "paris",
+      "count": 6
+    },
+    {
+      "word": "attentat",
       "count": 5
     },
     {
-      "word": "buffett",
+      "word": "contre",
+      "count": 5
+    },
+    {
+      "word": "deux",
+      "count": 5
+    },
+    {
+      "word": "nvidia",
+      "count": 5
+    },
+    {
+      "word": "ont",
+      "count": 5
+    },
+    {
+      "word": "trappes",
+      "count": 5
+    },
+    {
+      "word": "ukraine",
+      "count": 5
+    },
+    {
+      "word": "affaire",
       "count": 4
     },
     {
-      "word": "david",
+      "word": "beau",
       "count": 4
     },
     {
-      "word": "emmanuel",
+      "word": "hommage",
       "count": 4
     },
     {
-      "word": "gouvernement",
+      "word": "huang",
       "count": 4
     },
     {
-      "word": "israël",
+      "word": "jensen",
+      "count": 4
+    },
+    {
+      "word": "kiev",
       "count": 4
     },
     {
@@ -45,88 +86,48 @@
       "count": 4
     },
     {
-      "word": "macron",
-      "count": 4
-    },
-    {
       "word": "marine",
       "count": 4
     },
     {
-      "word": "africain",
+      "word": "monde",
+      "count": 4
+    },
+    {
+      "word": "moscou",
+      "count": 4
+    },
+    {
+      "word": "politique",
+      "count": 4
+    },
+    {
+      "word": "père",
+      "count": 4
+    },
+    {
+      "word": "russie",
+      "count": 4
+    },
+    {
+      "word": "verrière",
+      "count": 4
+    },
+    {
+      "word": "victimes",
+      "count": 4
+    },
+    {
+      "word": "ambassadeurs",
       "count": 3
     },
     {
-      "word": "année",
+      "word": "américains",
       "count": 3
     },
     {
-      "word": "awards",
+      "word": "appel",
       "count": 3
-    },
-    {
-      "word": "caf",
-      "count": 3
-    },
-    {
-      "word": "campagne",
-      "count": 3
-    },
-    {
-      "word": "comment",
-      "count": 3
-    },
-    {
-      "word": "eau",
-      "count": 3
-    },
-    {
-      "word": "fin",
-      "count": 3
-    },
-    {
-      "word": "hakimi",
-      "count": 3
-    },
-    {
-      "word": "huang",
-      "count": 3
-    },
-    {
-      "word": "riner",
-      "count": 3
-    },
-    {
-      "word": "teddy",
-      "count": 3
-    },
-    {
-      "word": "unis",
-      "count": 3
-    },
-    {
-      "word": "achraf",
-      "count": 2
-    },
-    {
-      "word": "adopte",
-      "count": 2
-    },
-    {
-      "word": "affaire",
-      "count": 2
-    },
-    {
-      "word": "allemande",
-      "count": 2
-    },
-    {
-      "word": "andrée",
-      "count": 2
-    },
-    {
-      "word": "annonce",
-      "count": 2
     }
   ]
 }
