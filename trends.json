@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T06:29:10Z",
+  "updated_at": "2026-12-05T14:49:08Z",
   "sources": [
     "Google Trends FR (recherches)",
     "Google News FR (une)",
@@ -10,123 +10,123 @@
   ],
   "words": [
     {
-      "word": "présidentielle",
+      "word": "france",
       "count": 11
     },
     {
-      "word": "france",
-      "count": 9
+      "word": "monde",
+      "count": 11
+    },
+    {
+      "word": "direct",
+      "count": 7
     },
     {
       "word": "français",
-      "count": 7
+      "count": 6
     },
     {
       "word": "guerre",
       "count": 6
     },
     {
-      "word": "paris",
+      "word": "mort",
       "count": 6
     },
     {
-      "word": "attentat",
+      "word": "présidentielle",
+      "count": 6
+    },
+    {
+      "word": "détroit",
       "count": 5
     },
     {
-      "word": "contre",
+      "word": "léon",
       "count": 5
     },
     {
-      "word": "deux",
+      "word": "marchand",
       "count": 5
     },
     {
-      "word": "nvidia",
+      "word": "ormuz",
       "count": 5
     },
     {
-      "word": "ont",
+      "word": "près",
       "count": 5
     },
     {
-      "word": "trappes",
+      "word": "russes",
       "count": 5
     },
     {
-      "word": "ukraine",
-      "count": 5
-    },
-    {
-      "word": "affaire",
+      "word": "américain",
       "count": 4
     },
     {
-      "word": "beau",
+      "word": "canon",
       "count": 4
     },
     {
-      "word": "hommage",
+      "word": "claude",
       "count": 4
     },
     {
-      "word": "huang",
+      "word": "figaro",
       "count": 4
     },
     {
-      "word": "jensen",
+      "word": "jean",
       "count": 4
     },
     {
-      "word": "kiev",
+      "word": "minutes",
       "count": 4
     },
     {
-      "word": "lisnard",
+      "word": "mélenchon",
       "count": 4
     },
     {
-      "word": "marine",
+      "word": "pays",
       "count": 4
     },
     {
-      "word": "monde",
+      "word": "pilote",
       "count": 4
     },
     {
-      "word": "moscou",
+      "word": "sud",
       "count": 4
     },
     {
-      "word": "politique",
+      "word": "trois",
       "count": 4
     },
     {
-      "word": "père",
+      "word": "trump",
       "count": 4
     },
     {
-      "word": "russie",
-      "count": 4
-    },
-    {
-      "word": "verrière",
-      "count": 4
-    },
-    {
-      "word": "victimes",
-      "count": 4
-    },
-    {
-      "word": "ambassadeurs",
+      "word": "alain",
       "count": 3
     },
     {
-      "word": "américains",
+      "word": "baisser",
       "count": 3
     },
     {
-      "word": "appel",
+      "word": "blessés",
+      "count": 3
+    },
+    {
+      "word": "chef",
+      "count": 3
+    },
+    {
+      "word": "clichy",
       "count": 3
     }
   ]

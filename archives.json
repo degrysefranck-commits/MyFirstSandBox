@@ -1,5 +1,290 @@
 {
   "days": {
+    "2026-12-05": {
+      "updated_at": "2026-12-05T14:49:07Z",
+      "themes": {
+        "art": {
+          "label": "🎨 Art",
+          "source": "https://www.beauxarts.com/feed/",
+          "sources": [
+            "Beaux Arts",
+            "Connaissance des Arts"
+          ],
+          "items": [
+            {
+              "title": "Paris : de La Fontaine à Matisse, 4 trésors à découvrir au Salon du Livre rare le week-end du 5 et 6 décembre 2026",
+              "link": "https://www.connaissancedesarts.com/marche-art/salons-foires/paris-de-la-fontaine-a-matisse-4-tresors-a-decouvrir-au-salon-du-livre-rare-le-week-end-du-5-et-6-decembre-2026-11219248/",
+              "published": "Sat, 05 Dec 2026 09:00:16 +0000",
+              "image": "https://www.connaissancedesarts.com/wp-content/thumbnails/uploads/2026/12/cda26_abecedaire_louis_xiv-tt-width-653-height-513-fill-0-crop-0-bgcolor-eeeeee.jpg",
+              "source": "Connaissance des Arts"
+            },
+            {
+              "title": "Le parapluie « Brigg » : indémodable, anglais et star de comédies musicales",
+              "link": "https://www.beauxarts.com/lifestyle/le-parapluie-brigg-indemodable-anglais-et-star-de-comedies-musicales/",
+              "published": "Sat, 05 Dec 2026 06:00:54 +0000",
+              "image": "https://media.beauxarts.com/uploads/2026/12/uneb-whangee-mens-french-navy-open-1300x975.jpg",
+              "source": "Beaux Arts"
+            },
+            {
+              "title": "À Noël, 15 succulentes bûches inspirées par l’art, le patrimoine et la joaillerie",
+              "link": "https://www.beauxarts.com/lifestyle/a-noel-15-succulentes-buches-inspirees-par-lart-le-patrimoine-et-la-joaillerie/",
+              "published": "Sat, 05 Dec 2026 06:00:11 +0000",
+              "image": "https://media.beauxarts.com/uploads/2026/12/une20260727-gedporsay-by-thetravelbuds_studio-9-recupere-1300x975.jpg",
+              "source": "Beaux Arts"
+            }
+          ]
+        },
+        "auto": {
+          "label": "🚗 Auto",
+          "source": "https://www.autoplus.fr/rss",
+          "sources": [
+            "Auto Moto"
+          ],
+          "items": [
+            {
+              "title": "MotoGP : Fabio Quartararo confronté à une mauvaise surprise après le Grand Prix de Valence",
+              "link": "https://sports.auto-moto.com/moto-gp/motogp-fabio-quartararo-confronte-a-une-mauvaise-surprise-apres-le-grand-prix-de-valence-43671",
+              "published": "Sat, 05 Dec 2026 15:05:00 +0100",
+              "image": "https://static.wui.fr/28/2026/12/photo_article/43671/393747/1200-L-motogp-fabio-quartararo-confront-une-mauvaise-surprise-aprs-le-grand-prix-de-valence.jpg",
+              "source": "Auto Moto"
+            },
+            {
+              "title": "Formule 1 : Hamilton interpelle les milliardaires, Elon Musk lui répond",
+              "link": "https://sports.auto-moto.com/f1/actualite/formule-1-hamilton-interpelle-les-milliardaires-elon-musk-lui-repond-43665",
+              "published": "Sat, 05 Dec 2026 15:05:00 +0100",
+              "image": "https://static.wui.fr/28/2026/12/photo_article/43665/393746/1200-L-formule-1-hamilton-interpelle-les-milliardaires-elon-musk-lui-rpond.jpg",
+              "source": "Auto Moto"
+            },
+            {
+              "title": "Ferrari : pourquoi la Scuderia a retiré une pièce maîtresse de sa SF-26 lors des EL1 à Abou Dhabi",
+              "link": "https://sports.auto-moto.com/f1/actualite/ferrari-pourquoi-la-scuderia-a-retire-une-piece-maitresse-de-sa-sf-26-lors-des-el1-a-abou-dhabi-43660",
+              "published": "Sat, 05 Dec 2026 14:03:00 +0100",
+              "image": "https://static.wui.fr/28/2026/12/photo_article/43660/393745/1200-L-ferrari-pourquoi-la-scuderia-a-retir-une-pice-matresse-de-sa-sf-26-lors-des-el1-abou-dhabi.jpg",
+              "source": "Auto Moto"
+            }
+          ]
+        },
+        "culture": {
+          "label": "🎭 Culture",
+          "source": "https://www.lemonde.fr/culture/rss_full.xml",
+          "sources": [
+            "Le Monde Culture",
+            "France 24 Culture"
+          ],
+          "items": [
+            {
+              "title": "Pawel Pawlikowski, réalisateur de « Fatherland » et explorateur de mondes enfuis",
+              "link": "https://www.lemonde.fr/culture/article/2026/12/05/pawel-pawlikowski-realisateur-de-fatherland-et-explorateur-de-mondes-enfuis_6818559_3246.html",
+              "published": "Sat, 05 Dec 2026 14:00:17 +0100",
+              "image": "https://img.lemde.fr/2026/11/27/284/0/3840/1920/644/322/60/0/31d29b9_upload-1-yecvx4e9vn34-1949-dir-pawel-pawlikowski-photoby-agata-grzybowska-d01-894.jpg",
+              "source": "Le Monde Culture"
+            },
+            {
+              "title": "Le chef d’orchestre français Alain Lombard est mort à l’âge de 86 ans",
+              "link": "https://www.lemonde.fr/disparitions/article/2026/12/05/le-chef-d-orchestre-francais-alain-lombard-est-mort-a-l-age-de-86-ans_6818552_3382.html",
+              "published": "Sat, 05 Dec 2026 12:42:51 +0100",
+              "image": "https://img.lemde.fr/2026/12/05/392/0/1648/824/644/322/60/0/3ef0a31_upload-1-5apodsq2ixlj-afp-20041116-par117221-v1002-highres-musiqueconcertsoutienlombard.jpg",
+              "source": "Le Monde Culture"
+            },
+            {
+              "title": "\"Les Rochambelles\" : au théâtre, ces héroïnes de la Libération sorties de l'oubli",
+              "link": "https://www.france24.com/fr/%C3%A9missions/%C3%A0-l-affiche/20261205-les-rochambelles-au-th%C3%A9%C3%A2tre-ces-h%C3%A9ro%C3%AFnes-de-la-lib%C3%A9ration-sorties-de-l-oubli",
+              "published": "Sat, 05 Dec 2026 09:19:44 GMT",
+              "image": "https://s.france24.com/media/display/3fe43dec-efe7-11f1-b94d-3d6b480227b1/w:1024/p:16x9/FRA-NEWS-04-12-2026-11-59-ING10-CLEAN-N2-frame-30728.jpeg",
+              "source": "France 24 Culture"
+            }
+          ]
+        },
+        "high-tech": {
+          "label": "💻 High-tech",
+          "source": "https://www.numerama.com/feed/",
+          "sources": [
+            "Numerama",
+            "01net",
+            "Presse Citron"
+          ],
+          "items": [
+            {
+              "title": "Piraté par un logiciel espion ? Changer de mot de passe ne suffit pas, voici le geste qui compte",
+              "link": "https://www.01net.com/actualites/pirate-par-un-logiciel-espion-changer-de-mot-de-passe-ne-suffit-pas-voici-le-geste-qui-compte.html",
+              "published": "Sat, 05 Dec 2026 14:32:23 +0000",
+              "image": "https://www.01net.com/app/uploads/2026/12/ecran-connexion-mot-passe-instagram-1344x896.jpg",
+              "source": "01net"
+            },
+            {
+              "title": "Avec l’IA, votre argent va se mettre à parler : qui garantira la justesse de ses données ?",
+              "link": "https://www.numerama.com/tech/2388561-avec-lia-votre-argent-va-se-mettre-a-parler-qui-garantira-la-justesse-de-ses-donnees.html",
+              "published": "Sat, 05 Dec 2026 14:03:00 +0000",
+              "image": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/image-une-tribune-panoply-copie.jpg?resize=1200,675&key=dae1fab7",
+              "source": "Numerama"
+            },
+            {
+              "title": "Les IA chinoises ne sont déjà plus qu’à quelques mois des Américains, et DeepSeek lève le pied",
+              "link": "https://www.01net.com/actualites/les-ia-chinoises-ne-sont-deja-plus-qua-quelques-mois-des-americains-et-deepseek-leve-le-pied.html",
+              "published": "Sat, 05 Dec 2026 13:03:21 +0000",
+              "image": "https://www.01net.com/app/uploads/2026/12/Canva1920_128013-1344x896.jpeg",
+              "source": "01net"
+            }
+          ]
+        },
+        "ia": {
+          "label": "🤖 IA",
+          "source": "https://www.actuia.com/feed/",
+          "sources": [
+            "ActuIA",
+            "Numerama IA",
+            "01net IA"
+          ],
+          "items": [
+            {
+              "title": "Avec l’IA, votre argent va se mettre à parler : qui garantira la justesse de ses données ?",
+              "link": "https://www.numerama.com/tech/2388561-avec-lia-votre-argent-va-se-mettre-a-parler-qui-garantira-la-justesse-de-ses-donnees.html",
+              "published": "Sat, 05 Dec 2026 14:03:00 +0000",
+              "image": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/image-une-tribune-panoply-copie.jpg?resize=1200,675&key=dae1fab7",
+              "source": "Numerama IA"
+            },
+            {
+              "title": "Les IA chinoises ne sont déjà plus qu’à quelques mois des Américains, et DeepSeek lève le pied",
+              "link": "https://www.01net.com/actualites/les-ia-chinoises-ne-sont-deja-plus-qua-quelques-mois-des-americains-et-deepseek-leve-le-pied.html",
+              "published": "Sat, 05 Dec 2026 13:03:21 +0000",
+              "image": "https://www.01net.com/app/uploads/2026/12/Canva1920_128013-1344x896.jpeg",
+              "source": "01net IA"
+            },
+            {
+              "title": "Face à Nvidia, la France et les Pays-Bas dégainent leur serveur d’IA souverain",
+              "link": "https://www.01net.com/actualites/face-a-nvidia-la-france-et-les-pays-bas-degainent-leur-serveur-dia-souverain.html",
+              "published": "Sat, 05 Dec 2026 10:07:06 +0000",
+              "image": "https://www.01net.com/app/uploads/2026/05/Canva-1920x1440-38-1344x896.jpeg",
+              "source": "01net IA"
+            }
+          ]
+        },
+        "monde": {
+          "label": "🌍 Monde",
+          "source": "https://www.france24.com/fr/monde/rss",
+          "sources": [
+            "France 24 Monde",
+            "Le Monde International"
+          ],
+          "items": [
+            {
+              "title": "« La coopération scientifique et la compréhension mutuelle entre la France et l’Allemagne ne sont pas des suppléments d’âme »",
+              "link": "https://www.lemonde.fr/idees/article/2026/12/05/la-cooperation-scientifique-et-la-comprehension-mutuelle-entre-la-france-et-l-allemagne-ne-sont-pas-des-supplements-d-ame_6818566_3232.html",
+              "published": "Sat, 05 Dec 2026 15:30:06 +0100",
+              "image": "https://img.lemde.fr/2026/11/20/125/0/1500/750/644/322/60/0/7556f68_upload-1-kiluawmwaaki-frame-1551.jpg",
+              "source": "Le Monde International"
+            },
+            {
+              "title": "EN DIRECT, guerre en Ukraine : le nombre de visas de touristes délivrés par la France aux ressortissants russes va baisser de 50 % en 2027 par rapport à 2025",
+              "link": "https://www.lemonde.fr/international/live/2026/12/05/en-direct-guerre-en-ukraine-le-nombre-de-visas-de-touristes-delivres-par-la-france-aux-ressortissants-russes-va-baisser-de-50-en-2027-par-rapport-a-2025_6816226_3210.html",
+              "published": "Sat, 05 Dec 2026 14:43:53 +0100",
+              "image": "https://img.lemde.fr/2026/12/05/717/0/7653/3826/644/322/60/0/30b555d_ftp-1-w1ov1yvosa1o-afp-d9ke2y3.jpg",
+              "source": "Le Monde International"
+            },
+            {
+              "title": "Dany Laferrière : \"Le premier pays d'un écrivain est sa bibliothèque\"",
+              "link": "https://www.france24.com/fr/%C3%A9missions/avec-judith/20261205-dany-laferri%C3%A8re-le-premier-pays-d-un-%C3%A9crivain-est-sa-biblioth%C3%A8que",
+              "published": "Sat, 05 Dec 2026 13:11:10 GMT",
+              "image": "https://s.france24.com/media/display/d14669c0-f00c-11f1-8237-39135063a4e7/w:1024/p:16x9/Dany-vign.jpg",
+              "source": "France 24 Monde"
+            }
+          ]
+        },
+        "nature": {
+          "label": "🌿 Nature",
+          "source": "https://www.futura-sciences.com/rss/actualites.xml",
+          "sources": [
+            "Futura Sciences",
+            "SciencePost"
+          ],
+          "items": [
+            {
+              "title": "Un laser qui surgit d'un nuage en direction de l'espace : le phénomène qui a fait le buzz cette semaine !",
+              "link": "https://www.futura-sciences.com/planete/actualites/meteo-laser-surgit-nuage-direction-espace-phenomene-fait-buzz-cette-semaine-139922/#xtor%3DRSS-8",
+              "published": "Sat, 05 Dec 2026 15:07:44 +0100",
+              "image": "https://cdn8.futura-sciences.com/buildsv6/images/wide1920/c/f/1/cf1bcc4a91_50207641_012021-mt-blue-jet-feat.jpg",
+              "source": "Futura Sciences"
+            },
+            {
+              "title": "En 1944, les Américains introduisent 29 rennes sur une île : ils seront 6 000 avant que tout s’effondre",
+              "link": "https://www.futura-sciences.com/planete/actualites/ile-1944-americains-introduisent-29-rennes-ile-ils-seront-6-000-avant-tout-effondre-139895/#xtor%3DRSS-8",
+              "published": "Sat, 05 Dec 2026 14:07:08 +0100",
+              "image": "https://cdn8.futura-sciences.com/buildsv6/images/wide1920/9/e/f/9efda2d051_50264308_rennes-stmatthew.jpg",
+              "source": "Futura Sciences"
+            },
+            {
+              "title": "Sur ces figurines d’argile de 15 000 ans, des empreintes digitales trahissent des mains différentes",
+              "link": "https://sciencepost.fr/sur-ces-figurines-dargile-de-15-000-ans-des-empreintes-digitales-trahissent-des-mains-differentes/",
+              "published": "Sat, 05 Dec 2026 11:29:00 +0000",
+              "image": "https://sciencepost.fr/wp-content/uploads/2026/11/sur-ces-figurines-dargile-de-15-000-ans-des-empreintes-digitales-trahissent-des-mains-differentes-fe-1795166373.png",
+              "source": "SciencePost"
+            }
+          ]
+        },
+        "sante": {
+          "label": "🏥 Santé",
+          "source": "https://www.sciencesetavenir.fr/sante/rss.xml",
+          "sources": [
+            "Sciences et Avenir",
+            "Santé Magazine"
+          ],
+          "items": [
+            {
+              "title": "La cannelle agit-elle vraiment sur la glycémie ?",
+              "link": "https://www.santemagazine.fr/alimentation/aliments-et-sante/aides-culinaires/la-cannelle-agit-elle-vraiment-sur-la-glycemie-1163105",
+              "published": "Sat, 05 Dec 2026 12:13:49 +0100",
+              "image": "https://i-sam.unimedias.fr/2026/12/05/cannelle_et_glycemie.jpg?auto=format%2Ccompress&crop=faces&cs=tinysrgb&fit=max&ixlib=php-4.1.0&w=1500",
+              "source": "Santé Magazine"
+            },
+            {
+              "title": "Santé mentale, l’invisible fardeau de nos aînés",
+              "link": "https://www.sciencesetavenir.fr/sante/sante-mentale-l-invisible-fardeau-de-nos-aines_196284?xtor=RSS-16",
+              "published": "Sat, 05 Dec 2026 09:00:00 +0000",
+              "image": "https://www.sciencesetavenir.fr/assets/img/2026/11/19/cover-r4x3w1200-6aff081d0e6f4-ar-1790907-tf-70236107-1-notext-jpg.jpg",
+              "source": "Sciences et Avenir"
+            },
+            {
+              "title": "Qu’est ce que la méthode 3-2-8, une routine sportive populaire sur les réseaux sociaux ?",
+              "link": "https://www.santemagazine.fr/beaute-forme/sport/activites-physiques-forme/quest-ce-que-la-methode-3-2-8-une-routine-sportive-populaire-sur-les-reseaux-sociaux-1162846",
+              "published": "Sat, 05 Dec 2026 08:00:00 +0100",
+              "image": "https://i-sam.unimedias.fr/2026/12/04/pilates.jpeg?auto=format%2Ccompress&crop=faces&cs=tinysrgb&fit=max&ixlib=php-4.1.0&w=1500",
+              "source": "Santé Magazine"
+            }
+          ]
+        },
+        "sport": {
+          "label": "⚽ Sport",
+          "source": "https://www.lemonde.fr/sport/rss_full.xml",
+          "sources": [
+            "Le Monde Sport",
+            "France 24 Sport"
+          ],
+          "items": [
+            {
+              "title": "Julia Simon et Eric Perrot remportent la poursuite d’Hochfilzen : carton plein pour les Bleus du biathlon",
+              "link": "https://www.lemonde.fr/sport/article/2026/12/05/biathlon-julia-simon-remporte-la-poursuite-d-hochfilzen-oceane-michelon-prend-la-tete-du-classement-general_6818561_3242.html",
+              "published": "Sat, 05 Dec 2026 14:05:41 +0100",
+              "image": "https://img.lemde.fr/2026/12/05/509/0/6090/3045/644/322/60/0/3d39c31_ftp-1-q7v8y8zsfd3z-afp-d9km8bh.jpg",
+              "source": "Le Monde Sport"
+            },
+            {
+              "title": "Mondiaux de natation : Léon Marchand s’impose sur 400 m 4 nages et signe un quatrième record du monde en quatre courses",
+              "link": "https://www.lemonde.fr/sport/article/2026/12/05/mondiaux-de-natation-leon-marchand-s-impose-sur-400-m-4-nages-et-signe-un-quatrieme-record-du-monde-en-quatre-courses_6818556_3242.html",
+              "published": "Sat, 05 Dec 2026 13:34:24 +0100",
+              "image": "https://img.lemde.fr/2026/12/05/138/0/6946/3473/644/322/60/0/830cc69_ftp-1-duyrisbmqchs-afp-d9ka7y2.jpg",
+              "source": "Le Monde Sport"
+            },
+            {
+              "title": "Première ligue féminine : tombeur du PSG, l'Olympique lyonnais sacré pour la 18e fois",
+              "link": "https://www.france24.com/fr/info-en-continu/20250516-premi%C3%A8re-ligue-f%C3%A9minine-vainqueur-du-psg-lyon-sacr%C3%A9-pour-la-18e-fois",
+              "published": "Fri, 16 May 2025 21:21:14 GMT",
+              "image": "https://s.france24.com/media/display/b1c71520-329b-11f0-9d00-005056a97e36/w:1024/p:16x9/9a7a369e319c11937c3612417f992c5273b80291.jpg",
+              "source": "France 24 Sport"
+            }
+          ]
+        }
+      }
+    },
     "2026-12-04": {
       "updated_at": "2026-12-04T06:29:09Z",
       "themes": {
