@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T14:49:08Z",
+  "updated_at": "2026-12-06T14:47:19Z",
   "sources": [
     "Google Trends FR (recherches)",
     "Google News FR (une)",
@@ -10,124 +10,124 @@
   ],
   "words": [
     {
-      "word": "france",
-      "count": 11
-    },
-    {
-      "word": "monde",
-      "count": 11
-    },
-    {
-      "word": "direct",
-      "count": 7
-    },
-    {
-      "word": "français",
-      "count": 6
-    },
-    {
-      "word": "guerre",
-      "count": 6
-    },
-    {
       "word": "mort",
-      "count": 6
+      "count": 8
     },
     {
       "word": "présidentielle",
-      "count": 6
+      "count": 8
     },
     {
-      "word": "détroit",
-      "count": 5
-    },
-    {
-      "word": "léon",
-      "count": 5
+      "word": "raphaël",
+      "count": 8
     },
     {
       "word": "marchand",
-      "count": 5
+      "count": 7
     },
     {
-      "word": "ormuz",
-      "count": 5
-    },
-    {
-      "word": "près",
-      "count": 5
-    },
-    {
-      "word": "russes",
-      "count": 5
-    },
-    {
-      "word": "américain",
-      "count": 4
-    },
-    {
-      "word": "canon",
-      "count": 4
-    },
-    {
-      "word": "claude",
-      "count": 4
-    },
-    {
-      "word": "figaro",
-      "count": 4
+      "word": "paris",
+      "count": 7
     },
     {
       "word": "jean",
+      "count": 6
+    },
+    {
+      "word": "léon",
+      "count": 6
+    },
+    {
+      "word": "malik",
+      "count": 6
+    },
+    {
+      "word": "france",
+      "count": 5
+    },
+    {
+      "word": "gouvernement",
+      "count": 5
+    },
+    {
+      "word": "mondiaux",
+      "count": 5
+    },
+    {
+      "word": "oussekine",
+      "count": 5
+    },
+    {
+      "word": "pen",
+      "count": 5
+    },
+    {
+      "word": "premier",
+      "count": 5
+    },
+    {
+      "word": "appelle",
       "count": 4
     },
     {
-      "word": "minutes",
+      "word": "arnault",
       "count": 4
     },
     {
-      "word": "mélenchon",
+      "word": "bfm",
       "count": 4
     },
     {
-      "word": "pays",
+      "word": "campagne",
       "count": 4
     },
     {
-      "word": "pilote",
+      "word": "droite",
       "count": 4
     },
     {
-      "word": "sud",
+      "word": "face",
       "count": 4
     },
     {
-      "word": "trois",
+      "word": "français",
       "count": 4
     },
     {
-      "word": "trump",
+      "word": "fête",
       "count": 4
     },
     {
-      "word": "alain",
-      "count": 3
+      "word": "glucksmann",
+      "count": 4
     },
     {
-      "word": "baisser",
-      "count": 3
+      "word": "marine",
+      "count": 4
     },
     {
-      "word": "blessés",
-      "count": 3
+      "word": "meeting",
+      "count": 4
     },
     {
-      "word": "chef",
-      "count": 3
+      "word": "monde",
+      "count": 4
     },
     {
-      "word": "clichy",
-      "count": 3
+      "word": "natation",
+      "count": 4
+    },
+    {
+      "word": "philippe",
+      "count": 4
+    },
+    {
+      "word": "relais",
+      "count": 4
+    },
+    {
+      "word": "rome",
+      "count": 4
     }
   ]
 }

@@ -1,5 +1,289 @@
 {
   "days": {
+    "2026-12-06": {
+      "updated_at": "2026-12-06T14:47:18Z",
+      "themes": {
+        "art": {
+          "label": "🎨 Art",
+          "source": "https://www.beauxarts.com/feed/",
+          "sources": [
+            "Beaux Arts",
+            "Connaissance des Arts"
+          ],
+          "items": [
+            {
+              "title": "Haida Manga au musée du quai Branly à Paris : quand l’art autochtone du Canada rencontre le manga japonais",
+              "link": "https://www.connaissancedesarts.com/arts-expositions/paris/haida-manga-au-musee-du-quai-branly-a-paris-quand-lart-autochtone-du-canada-rencontre-le-manga-japonais-11216335/",
+              "published": "Sun, 06 Dec 2026 12:32:56 +0000",
+              "image": "https://www.connaissancedesarts.com/wp-content/thumbnails/uploads/2026/09/cdasetp26_pn-artiste_1-tt-width-653-height-433-fill-0-crop-0-bgcolor-eeeeee.jpg",
+              "source": "Connaissance des Arts"
+            },
+            {
+              "title": "Van Eyck, Nan Goldin, Ana Mendieta… À Londres, ces 10 expositions incontournables à ne pas manquer cet hiver",
+              "link": "https://www.beauxarts.com/expos/van-eyck-nan-goldin-ana-mendieta-a-londres-ces-10-expositions-incontournables-a-ne-pas-manquer-cet-hiver/",
+              "published": "Sun, 06 Dec 2026 09:00:44 +0000",
+              "image": "https://media.beauxarts.com/uploads/2026/12/une10.-juergen-teller-young-pink-kate-london-1998-c-juergen-teller-all-rights-reserved-2-1300x975.jpg",
+              "source": "Beaux Arts"
+            },
+            {
+              "title": "En Crète, une collection d’art qui transforme des hôtels en lieu de création vivant",
+              "link": "https://www.beauxarts.com/grand-format/en-crete-une-collection-dart-qui-transforme-des-hotels-en-lieu-de-creation-vivant/",
+              "published": "Sun, 06 Dec 2026 09:00:22 +0000",
+              "image": "https://media.beauxarts.com/uploads/2026/12/unecopy-of-danae-stratou-virtuous-spiral-1300x975.jpg",
+              "source": "Beaux Arts"
+            }
+          ]
+        },
+        "auto": {
+          "label": "🚗 Auto",
+          "source": "https://www.autoplus.fr/rss",
+          "sources": [
+            "Auto Moto"
+          ],
+          "items": [
+            {
+              "title": "Grand Prix d'Abou Dhabi : Hadjar perd sa pole, Antonelli en tête, le départ de la dernière course de la saison en vidéo",
+              "link": "https://sports.auto-moto.com/f1/2023/grand-prix-d-abou-dhabi/grand-prix-dabou-dhabi-hadjar-perd-sa-pole-antonelli-en-tete-le-depart-de-la-derniere-course-de-la-saison-en-video-43769",
+              "published": "Sun, 06 Dec 2026 14:09:00 +0100",
+              "image": "https://static.wui.fr/28/2026/12/photo_article/43769/393772/1200-L-grand-prix-d-abou-dhabi-hadjar-perd-sa-pole-antonelli-en-tte-le-dpart-de-la-dernire-course-de-la-saison-en-vido.jpg",
+              "source": "Auto Moto"
+            },
+            {
+              "title": "FIM : Jorge Viegas largement réélu président, voici son nouveau défi",
+              "link": "https://sports.auto-moto.com/moto-gp/fim-jorge-viegas-largement-reelu-president-voici-son-nouveau-defi-43755",
+              "published": "Sun, 06 Dec 2026 13:11:00 +0100",
+              "image": "https://static.wui.fr/28/2026/12/photo_article/43755/393769/1200-L-fim-jorge-viegas-largement-rlu-prsident-voici-son-nouveau-dfi.jpg",
+              "source": "Auto Moto"
+            },
+            {
+              "title": "McLaren : l'arrivée de Lambiase se précise, Stella détaille ses futures missions",
+              "link": "https://sports.auto-moto.com/f1/actualite/mclaren-larrivee-de-lambiase-se-precise-stella-detaille-ses-futures-missions-43747",
+              "published": "Sun, 06 Dec 2026 13:02:00 +0100",
+              "image": "https://static.wui.fr/28/2026/12/photo_article/43747/393767/1200-L-mclaren-l-arrive-de-lambiase-se-prcise-stella-dtaille-ses-futures-missions.jpg",
+              "source": "Auto Moto"
+            }
+          ]
+        },
+        "culture": {
+          "label": "🎭 Culture",
+          "source": "https://www.lemonde.fr/culture/rss_full.xml",
+          "sources": [
+            "Le Monde Culture",
+            "France 24 Culture"
+          ],
+          "items": [
+            {
+              "title": "La Monte Young, compositeur américain pionnier du minimalisme, est mort",
+              "link": "https://www.lemonde.fr/disparitions/article/2026/12/06/la-monte-young-compositeur-americain-pionnier-du-minimalisme-est-mort_6818821_3382.html",
+              "published": "Sun, 06 Dec 2026 14:51:37 +0100",
+              "image": "https://img.lemde.fr/2026/01/08/321/0/4476/2238/644/322/60/0/9aca3de_upload-1-p75vytsxco1k-bridgeman-7387148.JPG",
+              "source": "Le Monde Culture"
+            },
+            {
+              "title": "Aux Transmusicales de Rennes, les traditions bretonnes, basques et marocaines s’offrent une nouvelle jeunesse",
+              "link": "https://www.lemonde.fr/culture/article/2026/12/06/aux-transmusicales-de-rennes-les-traditions-bretonnes-basques-et-marocaines-s-offrent-une-nouvelle-jeunesse_6818815_3246.html",
+              "published": "Sun, 06 Dec 2026 14:01:44 +0100",
+              "image": "https://img.lemde.fr/2026/12/06/13/0/1024/512/644/322/60/0/73d996b_upload-1-rnmd6w17cgkf-55691280399-c37c4e90d3-b.jpg",
+              "source": "Le Monde Culture"
+            },
+            {
+              "title": "\"Les Rochambelles\" : au théâtre, ces héroïnes de la Libération sorties de l'oubli",
+              "link": "https://www.france24.com/fr/%C3%A9missions/%C3%A0-l-affiche/20261205-les-rochambelles-au-th%C3%A9%C3%A2tre-ces-h%C3%A9ro%C3%AFnes-de-la-lib%C3%A9ration-sorties-de-l-oubli",
+              "published": "Sat, 05 Dec 2026 09:19:44 GMT",
+              "image": "https://s.france24.com/media/display/3fe43dec-efe7-11f1-b94d-3d6b480227b1/w:1024/p:16x9/FRA-NEWS-04-12-2026-11-59-ING10-CLEAN-N2-frame-30728.jpeg",
+              "source": "France 24 Culture"
+            }
+          ]
+        },
+        "high-tech": {
+          "label": "💻 High-tech",
+          "source": "https://www.numerama.com/feed/",
+          "sources": [
+            "Numerama",
+            "01net",
+            "Presse Citron"
+          ],
+          "items": [
+            {
+              "title": "Disney+ : les meilleurs films de Noël sur la plateforme avec des classiques, mais pas que",
+              "link": "https://www.numerama.com/pop-culture/2391343-disney-les-meilleurs-film-de-noel-sur-la-plateforme-avec-des-classiques-mais-pas-que.html",
+              "published": "Sun, 06 Dec 2026 14:30:00 +0000",
+              "image": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/capture-decran-2026-12-03-a-163829.png?resize=1200,675&key=67759c62",
+              "source": "Numerama"
+            },
+            {
+              "title": "Le Parlement prépare le « Livret D », un placement défiscalisé à 3,5 % où l’épargne des Français pourrait financer la dette",
+              "link": "https://www.presse-citron.net/le-parlement-prepare-le-livret-d-un-placement-defiscalise-a-35-ou-lepargne-des-francais-pourrait-financer-la-dette/",
+              "published": "Sun, 06 Dec 2026 14:18:13 +0000",
+              "image": "https://www.presse-citron.net/app/uploads/2026/10/assemblee-nationale-loi-france-880x587.jpg",
+              "source": "Presse Citron"
+            },
+            {
+              "title": "Apple dévoile les 11 meilleures applications de 2026 sur iPhone, iPad, Mac, Apple TV et Vision Pro",
+              "link": "https://www.01net.com/actualites/apple-devoile-11-meilleures-applications-de-2026-voici-les-11-gagnants.html",
+              "published": "Sun, 06 Dec 2026 14:12:28 +0000",
+              "image": "https://www.01net.com/app/uploads/2026/08/App-Store-1344x896.jpg",
+              "source": "01net"
+            }
+          ]
+        },
+        "ia": {
+          "label": "🤖 IA",
+          "source": "https://www.actuia.com/feed/",
+          "sources": [
+            "ActuIA",
+            "Numerama IA",
+            "01net IA"
+          ],
+          "items": [
+            {
+              "title": "Elle fait tourner des IA géantes sans faire exploser la facture, c’est quoi une mixture of experts ?",
+              "link": "https://www.numerama.com/tech/2392041-elle-fait-tourner-des-ia-geantes-sans-faire-exploser-la-facture-cest-quoi-une-mixture-of-experts.html",
+              "published": "Sun, 06 Dec 2026 13:01:00 +0000",
+              "image": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/banque-populaire-6.png?resize=1200,675&key=66733f3f",
+              "source": "Numerama IA"
+            },
+            {
+              "title": "Le niveau d’un enfant de 4 ans : ce pionnier de l’IA tacle les modèles actuels",
+              "link": "https://www.01net.com/actualites/le-niveau-dun-enfant-de-4-ans-ce-pionnier-de-lia-tacle-les-modeles-actuels.html",
+              "published": "Sun, 06 Dec 2026 09:01:36 +0000",
+              "image": "https://www.01net.com/app/uploads/2025/11/yann-lecun-1344x896.jpg",
+              "source": "01net IA"
+            },
+            {
+              "title": "Avec l’IA, votre argent va se mettre à parler : qui garantira la justesse de ses données ?",
+              "link": "https://www.numerama.com/tech/2388561-avec-lia-votre-argent-va-se-mettre-a-parler-qui-garantira-la-justesse-de-ses-donnees.html",
+              "published": "Sat, 05 Dec 2026 14:03:00 +0000",
+              "image": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/image-une-tribune-panoply-copie.jpg?resize=1200,675&key=dae1fab7",
+              "source": "Numerama IA"
+            }
+          ]
+        },
+        "monde": {
+          "label": "🌍 Monde",
+          "source": "https://www.france24.com/fr/monde/rss",
+          "sources": [
+            "France 24 Monde",
+            "Le Monde International"
+          ],
+          "items": [
+            {
+              "title": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky appelle les Etats-Unis à accentuer la pression sur Vladimir Poutine",
+              "link": "https://www.lemonde.fr/international/live/2026/12/06/en-direct-guerre-en-ukraine-volodymyr-zelensky-appelle-les-etats-unis-a-accentuer-la-pression-sur-vladimir-poutine_6818765_3210.html",
+              "published": "Sun, 06 Dec 2026 15:25:12 +0100",
+              "image": "https://img.lemde.fr/2026/12/06/19/0/3000/1500/644/322/60/0/527c86e_ftp-1-4rmff40ecxm9-afp-d9mj7nr.jpg",
+              "source": "Le Monde International"
+            },
+            {
+              "title": "Mondiaux en petit bassin : Léon Marchand termine en beauté, le relais français en bronze",
+              "link": "https://www.france24.com/fr/sports/20261206-mondiaux-natation-petit-bassin-l%C3%A9on-marchand-termine-beaut%C3%A9-relais-fran%C3%A7ais-bronze",
+              "published": "Sun, 06 Dec 2026 14:18:27 GMT",
+              "image": "https://s.france24.com/media/display/af9c371c-f17b-11f1-bd83-39135063a4e7/w:1024/p:16x9/AP26339694259288.jpg",
+              "source": "France 24 Monde"
+            },
+            {
+              "title": "L'Europe n'a pas l'intention de réaliser le blocus de Kaliningrad, assure Barrot en Lituanie",
+              "link": "https://www.france24.com/fr/europe/20261206-europe-pas-intention-r%C3%A9aliser-blocus-kaliningrad-assure-barrot-lituanie-france",
+              "published": "Sun, 06 Dec 2026 14:03:04 GMT",
+              "image": "https://s.france24.com/media/display/30c9f624-f179-11f1-9c51-6f4f4903fd92/w:1024/p:16x9/AFP-20261206-D9MT2PG-v1-HighRes-LithuaniaFranceDiplomacyPolitics.jpg",
+              "source": "France 24 Monde"
+            }
+          ]
+        },
+        "nature": {
+          "label": "🌿 Nature",
+          "source": "https://www.futura-sciences.com/rss/actualites.xml",
+          "sources": [
+            "Futura Sciences",
+            "SciencePost"
+          ],
+          "items": [
+            {
+              "title": "En 1967, des satellites américains chargés de surveiller les essais nucléaires détectent des explosions qui viennent de l’espace lointain",
+              "link": "https://www.futura-sciences.com/sciences/actualites/satellite-1967-satellites-americains-charges-surveiller-essais-nucleaires-detectent-explosions-viennent-espace-lointain-139916/#xtor%3DRSS-8",
+              "published": "Sun, 06 Dec 2026 15:03:51 +0100",
+              "image": "https://cdn8.futura-sciences.com/buildsv6/images/wide1920/0/7/4/074793a29e_87183_sursaut-gamma-eso.jpg",
+              "source": "Futura Sciences"
+            },
+            {
+              "title": "Ces cités que l’on croyait perdues : Thônis-Héracléion, la cité égyptienne retrouvée sous la mer",
+              "link": "https://www.futura-sciences.com/sciences/actualites/archeologie-ces-cites-on-croyait-perdues-thonis-heracleion-cite-egyptienne-retrouvee-sous-mer-137584/#xtor%3DRSS-8",
+              "published": "Sun, 06 Dec 2026 14:03:31 +0100",
+              "image": "https://cdn8.futura-sciences.com/buildsv6/images/wide1920/2/0/2/202eb32bb5_50260481_stele-heracleion-christoph-gerigk-fs.jpg",
+              "source": "Futura Sciences"
+            },
+            {
+              "title": "PaQS, l’ordinateur à lumière de Paderborn, s’attaque à des calculs qui peuvent coûter des milliers d’années à un supercalculateur",
+              "link": "https://sciencepost.fr/paqs-l-ordinateur-a-lumiere-de-paderborn-qu-un-supercalculateur-mettrait-des-milliers-d-annees-a-imiter-selon-ses-concepteurs/",
+              "published": "Sun, 06 Dec 2026 05:52:00 +0000",
+              "image": "https://sciencepost.fr/wp-content/uploads/2026/11/pourquoi-un-supercalculateur-mettrait-des-milliers-dannees-a-imiter-cet-ordinateur-a-lumiere-feature-1795166112.png",
+              "source": "SciencePost"
+            }
+          ]
+        },
+        "sante": {
+          "label": "🏥 Santé",
+          "source": "https://www.sciencesetavenir.fr/sante/rss.xml",
+          "sources": [
+            "Sciences et Avenir",
+            "Santé Magazine"
+          ],
+          "items": [
+            {
+              "title": "Je n’ai plus d’érections matinales : dois-je m’inquiéter ?",
+              "link": "https://www.santemagazine.fr/psycho-sexo/troubles-sexuels/ne-plus-avoir-derection-matinale-cest-normal-1162079",
+              "published": "Sun, 06 Dec 2026 08:00:00 +0100",
+              "image": "https://i-sam.unimedias.fr/2026/11/24/ne-plus-avoir-d-erection-le-matin-c-est-normal-ou-inquietant.jpg?auto=format%2Ccompress&crop=faces&cs=tinysrgb&fit=max&ixlib=php-4.1.0&w=1500",
+              "source": "Santé Magazine"
+            },
+            {
+              "title": "La cannelle agit-elle vraiment sur la glycémie ?",
+              "link": "https://www.santemagazine.fr/alimentation/aliments-et-sante/aides-culinaires/la-cannelle-agit-elle-vraiment-sur-la-glycemie-1163105",
+              "published": "Sat, 05 Dec 2026 12:13:49 +0100",
+              "image": "https://i-sam.unimedias.fr/2026/12/05/cannelle_et_glycemie.jpg?auto=format%2Ccompress&crop=faces&cs=tinysrgb&fit=max&ixlib=php-4.1.0&w=1500",
+              "source": "Santé Magazine"
+            },
+            {
+              "title": "Santé mentale, l’invisible fardeau de nos aînés",
+              "link": "https://www.sciencesetavenir.fr/sante/sante-mentale-l-invisible-fardeau-de-nos-aines_196284?xtor=RSS-16",
+              "published": "Sat, 05 Dec 2026 09:00:00 +0000",
+              "image": "https://www.sciencesetavenir.fr/assets/img/2026/11/19/cover-r4x3w1200-6aff081d0e6f4-ar-1790907-tf-70236107-1-notext-jpg.jpg",
+              "source": "Sciences et Avenir"
+            }
+          ]
+        },
+        "sport": {
+          "label": "⚽ Sport",
+          "source": "https://www.lemonde.fr/sport/rss_full.xml",
+          "sources": [
+            "Le Monde Sport"
+          ],
+          "items": [
+            {
+              "title": "Robert Nouzaret, figure de Montpellier, ancien joueur et entraîneur, est mort",
+              "link": "https://www.lemonde.fr/disparitions/article/2026/12/06/football-figure-de-montpellier-l-ancien-joueur-et-entraineur-robert-nouzaret-est-mort_6818823_3382.html",
+              "published": "Sun, 06 Dec 2026 14:58:39 +0100",
+              "image": "https://img.lemde.fr/2026/12/06/211/0/2048/1024/644/322/60/0/f5601d6_upload-1-uwbgibqql4ge-afp-20010520-app2001052050525-v1-highres-footscbtoulouse.jpg",
+              "source": "Le Monde Sport"
+            },
+            {
+              "title": "Une dernière médaille pour Léon Marchand, en bronze sur le relais 4 x 100 m 4 nages, aux Mondiaux de natation",
+              "link": "https://www.lemonde.fr/sport/article/2026/12/06/une-derniere-medaille-pour-leon-marchand-en-bronze-sur-le-relais-4-x-100-m-quatre-nages-aux-mondiaux-de-natation_6818813_3242.html",
+              "published": "Sun, 06 Dec 2026 13:49:04 +0100",
+              "image": "https://img.lemde.fr/2026/12/06/108/0/3811/1905/644/322/60/0/fe9372a_ftp-1-qnvswbuakdif-afp-d9m97zq.jpg",
+              "source": "Le Monde Sport"
+            },
+            {
+              "title": "Biathlon : les Bleues s’imposent tout en maîtrise dans le premier relais de la saison à Hochfilzen",
+              "link": "https://www.lemonde.fr/sport/article/2026/12/06/biathlon-les-bleues-s-imposent-tout-en-maitrise-dans-le-premier-relais-de-la-saison-a-hochfilzen_6818809_3242.html",
+              "published": "Sun, 06 Dec 2026 13:16:08 +0100",
+              "image": "https://img.lemde.fr/2026/12/06/476/0/5708/2854/644/322/60/0/d0f4102_ftp-1-lds6dctbzn2l-400b356e76d845a3801590cc5090f184-0-96417e1a91e344aba1eac6f5ef08b418.jpg",
+              "source": "Le Monde Sport"
+            }
+          ]
+        }
+      }
+    },
     "2026-12-05": {
       "updated_at": "2026-12-05T14:49:07Z",
       "themes": {
