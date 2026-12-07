@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T14:47:19Z",
+  "updated_at": "2026-12-07T17:43:23Z",
   "sources": [
     "Google Trends FR (recherches)",
     "Google News FR (une)",
@@ -10,39 +10,35 @@
   ],
   "words": [
     {
-      "word": "mort",
+      "word": "france",
+      "count": 9
+    },
+    {
+      "word": "pierre",
       "count": 8
     },
     {
-      "word": "présidentielle",
-      "count": 8
-    },
-    {
-      "word": "raphaël",
-      "count": 8
-    },
-    {
-      "word": "marchand",
+      "word": "lecornu",
       "count": 7
     },
     {
-      "word": "paris",
+      "word": "sébastien",
       "count": 7
+    },
+    {
+      "word": "dame",
+      "count": 6
     },
     {
       "word": "jean",
       "count": 6
     },
     {
-      "word": "léon",
+      "word": "présidentielle",
       "count": 6
     },
     {
-      "word": "malik",
-      "count": 6
-    },
-    {
-      "word": "france",
+      "word": "bolloré",
       "count": 5
     },
     {
@@ -50,84 +46,88 @@
       "count": 5
     },
     {
-      "word": "mondiaux",
+      "word": "macron",
       "count": 5
-    },
-    {
-      "word": "oussekine",
-      "count": 5
-    },
-    {
-      "word": "pen",
-      "count": 5
-    },
-    {
-      "word": "premier",
-      "count": 5
-    },
-    {
-      "word": "appelle",
-      "count": 4
-    },
-    {
-      "word": "arnault",
-      "count": 4
-    },
-    {
-      "word": "bfm",
-      "count": 4
-    },
-    {
-      "word": "campagne",
-      "count": 4
-    },
-    {
-      "word": "droite",
-      "count": 4
-    },
-    {
-      "word": "face",
-      "count": 4
-    },
-    {
-      "word": "français",
-      "count": 4
-    },
-    {
-      "word": "fête",
-      "count": 4
-    },
-    {
-      "word": "glucksmann",
-      "count": 4
-    },
-    {
-      "word": "marine",
-      "count": 4
-    },
-    {
-      "word": "meeting",
-      "count": 4
     },
     {
       "word": "monde",
+      "count": 5
+    },
+    {
+      "word": "mort",
+      "count": 5
+    },
+    {
+      "word": "nouvelle",
+      "count": 5
+    },
+    {
+      "word": "procès",
+      "count": 5
+    },
+    {
+      "word": "vincent",
+      "count": 5
+    },
+    {
+      "word": "vitraux",
+      "count": 5
+    },
+    {
+      "word": "affaire",
       "count": 4
     },
     {
-      "word": "natation",
+      "word": "corruption",
       "count": 4
     },
     {
-      "word": "philippe",
+      "word": "direct",
       "count": 4
     },
     {
-      "word": "relais",
+      "word": "eisenkot",
       "count": 4
     },
     {
-      "word": "rome",
+      "word": "emmanuel",
       "count": 4
+    },
+    {
+      "word": "faut",
+      "count": 4
+    },
+    {
+      "word": "gadi",
+      "count": 4
+    },
+    {
+      "word": "giflé",
+      "count": 4
+    },
+    {
+      "word": "guerre",
+      "count": 4
+    },
+    {
+      "word": "nouveau",
+      "count": 4
+    },
+    {
+      "word": "recherches",
+      "count": 4
+    },
+    {
+      "word": "série",
+      "count": 4
+    },
+    {
+      "word": "appel",
+      "count": 3
+    },
+    {
+      "word": "avatar",
+      "count": 3
     }
   ]
 }
