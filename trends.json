@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T17:43:23Z",
+  "updated_at": "2026-12-08T17:20:06Z",
   "sources": [
     "Google Trends FR (recherches)",
     "Google News FR (une)",
@@ -14,71 +14,59 @@
       "count": 9
     },
     {
-      "word": "pierre",
-      "count": 8
-    },
-    {
-      "word": "lecornu",
-      "count": 7
-    },
-    {
-      "word": "sébastien",
-      "count": 7
-    },
-    {
-      "word": "dame",
-      "count": 6
-    },
-    {
-      "word": "jean",
-      "count": 6
-    },
-    {
-      "word": "présidentielle",
-      "count": 6
-    },
-    {
-      "word": "bolloré",
-      "count": 5
+      "word": "mort",
+      "count": 9
     },
     {
       "word": "gouvernement",
-      "count": 5
+      "count": 7
     },
     {
-      "word": "macron",
-      "count": 5
+      "word": "budget",
+      "count": 6
     },
     {
       "word": "monde",
+      "count": 6
+    },
+    {
+      "word": "deux",
       "count": 5
     },
     {
-      "word": "mort",
+      "word": "dévoile",
       "count": 5
     },
     {
-      "word": "nouvelle",
+      "word": "jean",
       "count": 5
     },
     {
-      "word": "procès",
+      "word": "lecornu",
       "count": 5
     },
     {
-      "word": "vincent",
+      "word": "première",
       "count": 5
     },
     {
-      "word": "vitraux",
-      "count": 5
-    },
-    {
-      "word": "affaire",
+      "word": "américain",
       "count": 4
     },
     {
-      "word": "corruption",
+      "word": "anhalt",
+      "count": 4
+    },
+    {
+      "word": "annonce",
+      "count": 4
+    },
+    {
+      "word": "bolloré",
+      "count": 4
+    },
+    {
+      "word": "censure",
       "count": 4
     },
     {
@@ -86,48 +74,60 @@
       "count": 4
     },
     {
-      "word": "eisenkot",
+      "word": "engage",
       "count": 4
     },
     {
-      "word": "emmanuel",
+      "word": "haute",
       "count": 4
     },
     {
-      "word": "faut",
+      "word": "marine",
       "count": 4
     },
     {
-      "word": "gadi",
+      "word": "michel",
       "count": 4
     },
     {
-      "word": "giflé",
+      "word": "millions",
       "count": 4
     },
     {
-      "word": "guerre",
+      "word": "mussolini",
       "count": 4
     },
     {
-      "word": "nouveau",
+      "word": "neige",
       "count": 4
     },
     {
-      "word": "recherches",
+      "word": "orange",
       "count": 4
     },
     {
-      "word": "série",
+      "word": "partie",
       "count": 4
     },
     {
-      "word": "appel",
-      "count": 3
+      "word": "présidentielle",
+      "count": 4
     },
     {
-      "word": "avatar",
-      "count": 3
+      "word": "responsabilité",
+      "count": 4
+    },
+    {
+      "word": "saxe",
+      "count": 4
+    },
+    {
+      "word": "syrie",
+      "count": 4
+    },
+    {
+      "word": "sénat",
+      "count": 4
     }
   ]
 }
