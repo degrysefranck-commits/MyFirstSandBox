@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T17:20:06Z",
+  "updated_at": "2026-12-09T19:32:13Z",
   "sources": [
     "Google Trends FR (recherches)",
     "Google News FR (une)",
@@ -11,58 +11,42 @@
   "words": [
     {
       "word": "france",
-      "count": 9
+      "count": 11
     },
     {
-      "word": "mort",
-      "count": 9
-    },
-    {
-      "word": "gouvernement",
+      "word": "présidentielle",
       "count": 7
     },
     {
-      "word": "budget",
+      "word": "annonce",
       "count": 6
+    },
+    {
+      "word": "gouvernement",
+      "count": 6
+    },
+    {
+      "word": "ministre",
+      "count": 6
+    },
+    {
+      "word": "actes",
+      "count": 5
+    },
+    {
+      "word": "direct",
+      "count": 5
+    },
+    {
+      "word": "face",
+      "count": 5
     },
     {
       "word": "monde",
-      "count": 6
-    },
-    {
-      "word": "deux",
       "count": 5
     },
     {
-      "word": "dévoile",
-      "count": 5
-    },
-    {
-      "word": "jean",
-      "count": 5
-    },
-    {
-      "word": "lecornu",
-      "count": 5
-    },
-    {
-      "word": "première",
-      "count": 5
-    },
-    {
-      "word": "américain",
-      "count": 4
-    },
-    {
-      "word": "anhalt",
-      "count": 4
-    },
-    {
-      "word": "annonce",
-      "count": 4
-    },
-    {
-      "word": "bolloré",
+      "word": "budget",
       "count": 4
     },
     {
@@ -70,64 +54,80 @@
       "count": 4
     },
     {
-      "word": "direct",
+      "word": "dates",
       "count": 4
     },
     {
-      "word": "engage",
+      "word": "david",
       "count": 4
+    },
+    {
+      "word": "décès",
+      "count": 4
+    },
+    {
+      "word": "eisenkot",
+      "count": 4
+    },
+    {
+      "word": "euros",
+      "count": 4
+    },
+    {
+      "word": "israël",
+      "count": 4
+    },
+    {
+      "word": "lisnard",
+      "count": 4
+    },
+    {
+      "word": "macron",
+      "count": 4
+    },
+    {
+      "word": "noël",
+      "count": 4
+    },
+    {
+      "word": "pays",
+      "count": 4
+    },
+    {
+      "word": "sexuels",
+      "count": 4
+    },
+    {
+      "word": "union",
+      "count": 4
+    },
+    {
+      "word": "andrew",
+      "count": 3
+    },
+    {
+      "word": "coût",
+      "count": 3
+    },
+    {
+      "word": "droite",
+      "count": 3
+    },
+    {
+      "word": "emmanuel",
+      "count": 3
+    },
+    {
+      "word": "européenne",
+      "count": 3
+    },
+    {
+      "word": "extrême",
+      "count": 3
     },
     {
       "word": "haute",
-      "count": 4
-    },
-    {
-      "word": "marine",
-      "count": 4
-    },
-    {
-      "word": "michel",
-      "count": 4
-    },
-    {
-      "word": "millions",
-      "count": 4
-    },
-    {
-      "word": "mussolini",
-      "count": 4
-    },
-    {
-      "word": "neige",
-      "count": 4
-    },
-    {
-      "word": "orange",
-      "count": 4
-    },
-    {
-      "word": "partie",
-      "count": 4
-    },
-    {
-      "word": "présidentielle",
-      "count": 4
-    },
-    {
-      "word": "responsabilité",
-      "count": 4
-    },
-    {
-      "word": "saxe",
-      "count": 4
-    },
-    {
-      "word": "syrie",
-      "count": 4
-    },
-    {
-      "word": "sénat",
-      "count": 4
+      "count": 3
     }
   ]
 }

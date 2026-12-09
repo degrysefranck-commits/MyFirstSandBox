@@ -1,5 +1,291 @@
 {
   "days": {
+    "2026-12-09": {
+      "updated_at": "2026-12-09T19:32:12Z",
+      "themes": {
+        "art": {
+          "label": "🎨 Art",
+          "source": "https://www.beauxarts.com/feed/",
+          "sources": [
+            "Beaux Arts",
+            "Connaissance des Arts"
+          ],
+          "items": [
+            {
+              "title": "La Sainte-Chapelle de Paris lance un appel aux dons de 500 000 euros pour ses précieux vitraux",
+              "link": "https://www.connaissancedesarts.com/monuments-patrimoine/la-sainte-chapelle-de-paris-lance-un-appel-aux-dons-de-500-000-euros-pour-ses-precieux-vitraux-11219380/",
+              "published": "Wed, 09 Dec 2026 17:30:42 +0000",
+              "image": "https://www.connaissancedesarts.com/wp-content/thumbnails/uploads/2026/12/cda26_sainte_chapelle_travaux_vitraux-tt-width-653-height-435-fill-0-crop-0-bgcolor-eeeeee.jpg",
+              "source": "Connaissance des Arts"
+            },
+            {
+              "title": "Mary Cassatt, Anselm Kiefer, Vuillard… 12 beaux livres à offrir à Noël",
+              "link": "https://www.beauxarts.com/lifestyle/mary-cassatt-anselm-kiefer-vuillard-12-beaux-livres-a-offrir-a-noel/",
+              "published": "Wed, 09 Dec 2026 17:14:17 +0000",
+              "image": "https://media.beauxarts.com/uploads/2026/12/webmerian_cl_int_slipcase004-x_09602.jpg",
+              "source": "Beaux Arts"
+            },
+            {
+              "title": "7 000 objets et des trésors cachés : à Paris, le Musée des Arts Forains fait revivre la magie de la Belle Époque",
+              "link": "https://www.connaissancedesarts.com/musees/7-000-objets-et-des-tresors-caches-a-paris-le-musee-des-arts-forains-fait-revivre-la-magie-de-la-belle-epoque-11219334/",
+              "published": "Wed, 09 Dec 2026 15:10:17 +0000",
+              "image": "https://www.connaissancedesarts.com/wp-content/thumbnails/uploads/2026/12/cda26_pavillons_de_bercy_festival_merveilleux_entre_musee-tt-width-653-height-436-fill-0-crop-0-bgcolor-eeeeee.jpg",
+              "source": "Connaissance des Arts"
+            }
+          ]
+        },
+        "auto": {
+          "label": "🚗 Auto",
+          "source": "https://www.autoplus.fr/rss",
+          "sources": [
+            "Auto Plus",
+            "Auto Moto"
+          ],
+          "items": [
+            {
+              "title": "Brabus dévoile un Mercedes Classe G rouge profond au look spectaculaire",
+              "link": "https://www.autoplus.fr/actualite/insolite/brabus-devoile-un-mercedes-classe-g-rouge-profond-au-look-spectaculaire-1480570.html?utm_source=rss_feed&utm_medium=link&utm_campaign=unknown",
+              "published": "Wed, 09 Dec 2026 19:15:03 +0000",
+              "image": "https://sf1.autoplus.fr/wp-content/uploads/autoplus/2026/12/captura-de-pantalla-2026-12-09-a-las-17.07.10.png",
+              "source": "Auto Plus"
+            },
+            {
+              "title": "Alaska : les règles surprenantes à respecter pour louer une voiture et emprunter la Dalton Highway",
+              "link": "https://www.autoplus.fr/actualite/insolite/alaska-les-regles-surprenantes-a-respecter-pour-louer-une-voiture-et-emprunter-la-dalton-highway-1480569.html?utm_source=rss_feed&utm_medium=link&utm_campaign=unknown",
+              "published": "Wed, 09 Dec 2026 18:45:05 +0000",
+              "image": "https://sf1.autoplus.fr/wp-content/uploads/autoplus/2026/12/captura-de-pantalla-2026-12-09-a-las-17.06.58.png",
+              "source": "Auto Plus"
+            },
+            {
+              "title": "F1 : Liam Lawson va retrouver la Nouvelle-Zélande et son public pour une course très spéciale en 2027",
+              "link": "https://sports.auto-moto.com/f1/actualite/f1-liam-lawson-va-retrouver-la-nouvelle-zelande-et-son-public-pour-une-course-tres-speciale-en-2027-44022",
+              "published": "Wed, 09 Dec 2026 19:05:00 +0100",
+              "image": "https://static.wui.fr/28/2026/12/photo_article/44022/393839/1200-L-f1-liam-lawson-va-retrouver-la-nouvelle-zlande-et-son-public-pour-une-course-trs-spciale-en-2027.jpg",
+              "source": "Auto Moto"
+            }
+          ]
+        },
+        "culture": {
+          "label": "🎭 Culture",
+          "source": "https://www.lemonde.fr/culture/rss_full.xml",
+          "sources": [
+            "Le Monde Culture",
+            "France 24 Culture"
+          ],
+          "items": [
+            {
+              "title": "« Sur les traces des castors de nos rivières », sur Arte.tv : tout savoir sur le rongeur à queue plate",
+              "link": "https://www.lemonde.fr/culture/article/2026/12/09/sur-les-traces-des-castors-de-nos-rivieres-sur-arte-tv-tout-savoir-sur-le-rongeur-a-queue-plate_6819817_3246.html",
+              "published": "Wed, 09 Dec 2026 17:30:05 +0100",
+              "image": "https://img.lemde.fr/2026/12/03/0/0/3505/1752/644/322/60/0/e849906_upload-1-ycmppzjeoqwy-castorronge2-cicada.jpg",
+              "source": "Le Monde Culture"
+            },
+            {
+              "title": "Avec « Food Court », à l’Odéon-Théâtre de l’Europe, des comédiens handicapés portent un spectacle d’une rare puissance",
+              "link": "https://www.lemonde.fr/culture/article/2026/12/09/avec-food-court-a-l-odeon-theatre-de-l-europe-des-comediens-handicapes-portent-un-spectacle-d-une-rare-puissance_6819808_3246.html",
+              "published": "Wed, 09 Dec 2026 16:30:07 +0100",
+              "image": "https://img.lemde.fr/2026/12/07/403/0/2953/1476/644/322/60/0/996c9af_upload-1-btuai5d4zyx1-back-to-back-theatre-food-court-courtesy-la-biennale-di-venezia-ph-andrea-avezzu-a-07.jpg",
+              "source": "Le Monde Culture"
+            },
+            {
+              "title": "Jean-Pierre Laffont, l'art et la manière de photographier",
+              "link": "https://www.france24.com/fr/vid%C3%A9o/20261209-jean-pierre-laffont-l-art-et-la-mani%C3%A8re-de-photographier",
+              "published": "Wed, 09 Dec 2026 14:39:58 GMT",
+              "image": "https://s.france24.com/media/display/3d1efae0-f3e1-11f1-b1fb-f11af202405b/w:1024/p:16x9/vignette-youtube-LAFFONT.jpg",
+              "source": "France 24 Culture"
+            }
+          ]
+        },
+        "high-tech": {
+          "label": "💻 High-tech",
+          "source": "https://www.numerama.com/feed/",
+          "sources": [
+            "Numerama",
+            "01net",
+            "Presse Citron"
+          ],
+          "items": [
+            {
+              "title": "Il “agit comme un collègue”, mais c’est une IA : les “minis” de Google sont un avant-goût de ce qui pourrait arriver sur votre compte personnel",
+              "link": "https://www.presse-citron.net/ia-minis-google-compte-personnel/",
+              "published": "Wed, 09 Dec 2026 19:00:54 +0000",
+              "image": "https://www.presse-citron.net/app/uploads/2026/12/travail-clavier-productivite-saisie-ordinateur-portable-2-880x587.jpg",
+              "source": "Presse Citron"
+            },
+            {
+              "title": "“Il faut agir maintenant” : pourquoi Spotify licencie 400 personnes malgré des résultats historiques",
+              "link": "https://www.presse-citron.net/il-faut-agir-maintenant-pourquoi-spotify-licencie-400-personnes-malgre-des-resultats-historiques/",
+              "published": "Wed, 09 Dec 2026 18:00:05 +0000",
+              "image": "https://www.presse-citron.net/app/uploads/2026/12/spotify-licenciements-880x587.jpg",
+              "source": "Presse Citron"
+            },
+            {
+              "title": "Près d’un million d’études mises en ligne sans relecture en un an : la science croule sous les prépublications",
+              "link": "https://www.numerama.com/tech/2396625-pres-dun-million-detudes-mises-en-ligne-sans-relecture-en-un-an-la-science-croule-sous-les-prepublications.html",
+              "published": "Wed, 09 Dec 2026 17:45:00 +0000",
+              "image": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/1-10.png?resize=1200,675&key=4018bed3",
+              "source": "Numerama"
+            }
+          ]
+        },
+        "ia": {
+          "label": "🤖 IA",
+          "source": "https://www.actuia.com/feed/",
+          "sources": [
+            "ActuIA",
+            "Numerama IA",
+            "01net IA"
+          ],
+          "items": [
+            {
+              "title": "Près d’un million d’études mises en ligne sans relecture en un an : la science croule sous les prépublications",
+              "link": "https://www.numerama.com/tech/2396625-pres-dun-million-detudes-mises-en-ligne-sans-relecture-en-un-an-la-science-croule-sous-les-prepublications.html",
+              "published": "Wed, 09 Dec 2026 17:45:00 +0000",
+              "image": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/1-10.png?resize=1200,675&key=4018bed3",
+              "source": "Numerama IA"
+            },
+            {
+              "title": "Deezer défend l'étiquetage de la musique IA avec un sondage Ipsos et ses propres données",
+              "link": "https://www.actuia.com/actualite/deezer-defend-letiquetage-de-la-musique-ia-avec-un-sondage-ipsos-et-ses-propres-donnees/",
+              "published": "Wed, 09 Dec 2026 14:05:00 +0000",
+              "image": "https://www.actuia.com/storage/uploads/generated/11684-6fzasjvl-1200.jpg",
+              "source": "ActuIA"
+            },
+            {
+              "title": "L'agent de Meta arrive sur les sites marchands français sans toujours se signaler",
+              "link": "https://www.actuia.com/actualite/lagent-de-meta-arrive-sur-les-sites-marchands-francais-sans-toujours-se-signaler/",
+              "published": "Wed, 09 Dec 2026 12:45:00 +0000",
+              "image": "https://www.actuia.com/storage/uploads/generated/11685-al7cduhn-1200.jpg",
+              "source": "ActuIA"
+            }
+          ]
+        },
+        "monde": {
+          "label": "🌍 Monde",
+          "source": "https://www.france24.com/fr/monde/rss",
+          "sources": [
+            "France 24 Monde",
+            "Le Monde International"
+          ],
+          "items": [
+            {
+              "title": "Guerre en Ukraine : Vladimir Poutine fait de « la libération de Donetsk » une priorité, selon le ministère de la défense russe",
+              "link": "https://www.lemonde.fr/international/live/2026/12/09/en-direct-guerre-en-ukraine-la-visite-de-volodymyr-zelensky-a-paris-initialement-prevue-demain-est-reportee_6818765_3210.html",
+              "published": "Wed, 09 Dec 2026 20:17:05 +0100",
+              "image": "https://img.lemde.fr/2026/12/09/331/0/5932/2966/644/322/60/0/fe92a28_ftp-1-zmywt5tq8dpc-510950b2bd2b465e9c573172bc56905b-0-7b4d95cc62f84130b3bb23edb62db70d.jpg",
+              "source": "Le Monde International"
+            },
+            {
+              "title": "Liban : quelle issue au bras de fer \"existentiel\" entre le Hezbollah et le gouvernement ?",
+              "link": "https://www.france24.com/fr/moyen-orient/20261209-liban-quelle-issue-au-bras-de-fer-existentiel-entre-le-hezbollah-et-le-gouvernement",
+              "published": "Wed, 09 Dec 2026 18:58:05 GMT",
+              "image": "https://s.france24.com/media/display/1ea77c0e-f3fa-11f1-80ae-efe0e62d6892/w:1024/p:16x9/AP26343290123531.jpg",
+              "source": "France 24 Monde"
+            },
+            {
+              "title": "Le Royaume-Uni lance un plan national de cybersécurité face à la menace iranienne et à la montée des cyberattaques",
+              "link": "https://www.lemonde.fr/pixels/article/2026/12/09/le-royaume-uni-lance-un-plan-national-de-cybersecurite-face-a-la-menace-iranienne-et-a-la-montee-des-cyberattaques_6819837_4408996.html",
+              "published": "Wed, 09 Dec 2026 19:56:33 +0100",
+              "image": "https://img.lemde.fr/2026/12/09/179/0/5917/2958/644/322/60/0/381bf11_ftp-1-tcs9fgvxyydj-afp-d9xn9qh.jpg",
+              "source": "Le Monde International"
+            }
+          ]
+        },
+        "nature": {
+          "label": "🌿 Nature",
+          "source": "https://www.futura-sciences.com/rss/actualites.xml",
+          "sources": [
+            "Futura Sciences",
+            "SciencePost"
+          ],
+          "items": [
+            {
+              "title": "Il y a 23 000 ans, cette femme vivait dans le sud-ouest de la France : son ADN révèle des liens inattendus avec la Sibérie",
+              "link": "https://www.futura-sciences.com/sciences/actualites/prehistoire-il-y-23-000-ans-cette-femme-vivait-sud-ouest-france-son-adn-revele-liens-inattendus-siberie-139906/#xtor%3DRSS-8",
+              "published": "Wed, 09 Dec 2026 20:01:34 +0100",
+              "image": "https://cdn8.futura-sciences.com/buildsv6/images/largeoriginal/3/b/e/3beb2b7793_50264329_paleolithique-prehistoire-femme.jpg",
+              "source": "Futura Sciences"
+            },
+            {
+              "title": "Pillées avant l'arrivée des archéologues, ces tombes étrusques gardaient pourtant des trônes taillés dans la roche",
+              "link": "https://www.futura-sciences.com/sciences/actualites/archeologie-pillees-avant-arrivee-archeologues-ces-tombes-etrusques-gardaient-pourtant-trones-tailles-roche-k8p9-139992/#xtor%3DRSS-8",
+              "published": "Wed, 09 Dec 2026 18:00:00 +0100",
+              "image": "https://cdn8.futura-sciences.com/buildsv6/images/wide1920/6/d/7/6d7558195d_50264440_tresors-tombes-etrusques.jpg",
+              "source": "Futura Sciences"
+            },
+            {
+              "title": "Marpessa : en 1969, le simple lavage de ses cuves à l’eau a fait exploser ce superpétrolier",
+              "link": "https://sciencepost.fr/marpessa-en-1969-le-simple-lavage-de-ses-cuves-a-leau-a-fait-exploser-ce-superpetrolier/",
+              "published": "Wed, 09 Dec 2026 14:35:00 +0000",
+              "image": "https://sciencepost.fr/wp-content/uploads/2026/11/marpessa-en-1969-le-simple-lavage-de-ses-cuves-a-leau-a-fait-exploser-ce-superpetrolier-featured-1795529849.png",
+              "source": "SciencePost"
+            }
+          ]
+        },
+        "sante": {
+          "label": "🏥 Santé",
+          "source": "https://www.sciencesetavenir.fr/sante/rss.xml",
+          "sources": [
+            "Sciences et Avenir",
+            "Santé Magazine"
+          ],
+          "items": [
+            {
+              "title": "Quel est le meilleur magnésium à prendre en complément alimentaire ?",
+              "link": "https://www.santemagazine.fr/alimentation/nutriments/mineraux/quel-est-le-meilleur-magnesium-1163338",
+              "published": "Wed, 09 Dec 2026 18:30:00 +0100",
+              "image": "https://i-sam.unimedias.fr/2026/12/09/complement-magnesium.jpeg?auto=format%2Ccompress&crop=faces&cs=tinysrgb&fit=max&ixlib=php-4.1.0&w=1500",
+              "source": "Santé Magazine"
+            },
+            {
+              "title": "Coxarthrose : tout savoir sur l'arthrose de la hanche",
+              "link": "https://www.santemagazine.fr/sante/maladies/maladies-des-os-et-des-articulations/coxarthrose-tout-savoir-sur-larthrose-de-la-hanche-1024220",
+              "published": "Wed, 09 Dec 2026 18:01:00 +0100",
+              "image": "https://i-sam.unimedias.fr/2023/06/14/coxarthrose.jpg?auto=format%2Ccompress&crop=faces&cs=tinysrgb&fit=max&ixlib=php-4.1.0&w=1500",
+              "source": "Santé Magazine"
+            },
+            {
+              "title": "RDC : l'escalade de la violence rend \"presque impossible\" la lutte contre Ebola",
+              "link": "https://www.sciencesetavenir.fr/sante/rdc-l-escalade-de-la-violence-rend-presque-impossible-la-lutte-contre-ebola_196706?xtor=RSS-16",
+              "published": "Tue, 08 Dec 2026 13:27:00 +0000",
+              "image": "https://www.sciencesetavenir.fr/assets/img/2026/12/06/cover-r4x3w1200-6b1552417aec4-7dea13e362c77a6c2d8c3c32916726fdc8bd8104-jpg.jpg",
+              "source": "Sciences et Avenir"
+            }
+          ]
+        },
+        "sport": {
+          "label": "⚽ Sport",
+          "source": "https://www.lemonde.fr/sport/rss_full.xml",
+          "sources": [
+            "Le Monde Sport",
+            "France 24 Sport"
+          ],
+          "items": [
+            {
+              "title": "EN DIRECT, Lens-Bodo Glimt ; Stuttgart-Lille : Thauvin emmènera l’attaque lensoise, Ethan Mbappé laissé sur le banc lillois",
+              "link": "https://www.lemonde.fr/sport/live/2026/12/09/en-direct-lens-bodo-glimt-stuttgart-lille-suivez-les-matchs-de-ligue-des-champions_6819830_3242.html",
+              "published": "Wed, 09 Dec 2026 19:00:07 +0100",
+              "image": "https://img.lemde.fr/2026/11/25/0/0/3320/1660/644/322/60/0/20d8dd9_ftp-1-sftve6qkqefr-2026-11-25t215544z-949494487-up1embp1owuqo-rtrmadp-3-soccer-champions-lil-fcb.JPG",
+              "source": "Le Monde Sport"
+            },
+            {
+              "title": "Football : un syndicat réclame de meilleures conditions de travail pour les joueuses féminines",
+              "link": "https://www.lemonde.fr/sport/article/2026/12/09/football-un-syndicat-reclame-de-meilleures-conditions-de-travail-pour-les-joueuses-feminines_6819807_3242.html",
+              "published": "Wed, 09 Dec 2026 16:12:38 +0100",
+              "image": "https://img.lemde.fr/2026/12/05/254/0/3263/1631/644/322/60/0/23a4b55_ftp-1-gs5jacu3jw53-2026-12-05t181138z-549788986-up1emc51ejdmq-rtrmadp-3-soccer-worldcup-eng-ukr.JPG",
+              "source": "Le Monde Sport"
+            },
+            {
+              "title": "Première ligue féminine : tombeur du PSG, l'Olympique lyonnais sacré pour la 18e fois",
+              "link": "https://www.france24.com/fr/info-en-continu/20250516-premi%C3%A8re-ligue-f%C3%A9minine-vainqueur-du-psg-lyon-sacr%C3%A9-pour-la-18e-fois",
+              "published": "Fri, 16 May 2025 21:21:14 GMT",
+              "image": "https://s.france24.com/media/display/b1c71520-329b-11f0-9d00-005056a97e36/w:1024/p:16x9/9a7a369e319c11937c3612417f992c5273b80291.jpg",
+              "source": "France 24 Sport"
+            }
+          ]
+        }
+      }
+    },
     "2026-12-08": {
       "updated_at": "2026-12-08T17:20:05Z",
       "themes": {
