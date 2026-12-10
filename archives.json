@@ -1,5 +1,291 @@
 {
   "days": {
+    "2026-12-10": {
+      "updated_at": "2026-12-10T21:31:57Z",
+      "themes": {
+        "art": {
+          "label": "🎨 Art",
+          "source": "https://www.beauxarts.com/feed/",
+          "sources": [
+            "Beaux Arts",
+            "Connaissance des Arts"
+          ],
+          "items": [
+            {
+              "title": "« Bruxelles 1900 » à Paris : 5 pépites méconnues de l’exposition du Petit Palais qui méritent à elles seules la visite",
+              "link": "https://www.connaissancedesarts.com/arts-expositions/paris/bruxelles-1900-a-paris-5-pepites-meconnues-de-lexposition-du-petit-palais-qui-meritent-a-elles-seules-la-visite-11219405/",
+              "published": "Thu, 10 Dec 2026 17:30:30 +0000",
+              "image": "https://www.connaissancedesarts.com/wp-content/thumbnails/uploads/2026/12/cda26_bruxelles_1900_oeuvres_choisies_1-tt-width-653-height-551-fill-0-crop-0-bgcolor-eeeeee.jpg",
+              "source": "Connaissance des Arts"
+            },
+            {
+              "title": "Le Guggenheim Abu Dhabi révèle une collection multiculturelle pour son ouverture tant attendue dans un écrin spectaculaire",
+              "link": "https://www.beauxarts.com/grand-format/le-guggenheim-abu-dhabi-revele-une-collection-multiculturelle-pour-son-ouverture-tant-attendue-dans-un-ecrin-spectaculaire/",
+              "published": "Thu, 10 Dec 2026 16:57:10 +0000",
+              "image": "https://media.beauxarts.com/uploads/2026/12/webguggenheim-abu-dhabi-architecture-1-1300x975.jpg",
+              "source": "Beaux Arts"
+            },
+            {
+              "title": "Dans une exposition inédite à Londres, les portraits énigmatiques de Van Eyck dévoilent leurs mensonges les mieux gardés",
+              "link": "https://www.connaissancedesarts.com/arts-expositions/londres/dans-une-exposition-inedite-a-londres-les-portraits-enigmatiques-de-van-eyck-devoilent-leurs-mensonges-les-mieux-gardes-11219401/",
+              "published": "Thu, 10 Dec 2026 15:30:53 +0000",
+              "image": "https://www.connaissancedesarts.com/wp-content/thumbnails/uploads/2026/12/cda26_exposition_van_eyck_londres_portrait_1-tt-width-653-height-834-fill-0-crop-0-bgcolor-eeeeee.jpg",
+              "source": "Connaissance des Arts"
+            }
+          ]
+        },
+        "auto": {
+          "label": "🚗 Auto",
+          "source": "https://www.autoplus.fr/rss",
+          "sources": [
+            "Auto Plus",
+            "Auto Moto"
+          ],
+          "items": [
+            {
+              "title": "F1 : Max Verstappen enfonce George Russell avec une nouvelle pique sur la saison de Mercedes",
+              "link": "https://sports.auto-moto.com/f1/actualite/f1-max-verstappen-enfonce-george-russell-avec-une-nouvelle-pique-sur-la-saison-de-mercedes-44149",
+              "published": "Thu, 10 Dec 2026 22:01:00 +0100",
+              "image": "https://static.wui.fr/28/2026/12/photo_article/44149/393871/1200-L-f1-max-verstappen-enfonce-george-russell-avec-une-nouvelle-pique-sur-la-saison-de-mercedes.jpg",
+              "source": "Auto Moto"
+            },
+            {
+              "title": "Williams : « Une année longue et difficile », Sainz fait un bilan sans concession de sa saison",
+              "link": "https://sports.auto-moto.com/f1/actualite/williams-une-annee-longue-et-difficile-sainz-fait-un-bilan-sans-concession-de-sa-saison-44139",
+              "published": "Thu, 10 Dec 2026 21:08:00 +0100",
+              "image": "https://static.wui.fr/28/2026/12/photo_article/44139/393869/1200-L-williams-une-anne-longue-et-difficile-sainz-fait-un-bilan-sans-concession-de-sa-saison.jpg",
+              "source": "Auto Moto"
+            },
+            {
+              "title": "Tensor lance Robocar, une voiture autonome pour les taxis sans chauffeur et les particuliers",
+              "link": "https://www.autoplus.fr/actualite/insolite/tensor-lance-la-production-de-sa-robocar-une-voiture-autonome-concue-pour-les-taxis-sans-chauffeur-et-les-particuliers-1480824.html?utm_source=rss_feed&utm_medium=link&utm_campaign=unknown",
+              "published": "Thu, 10 Dec 2026 19:15:00 +0000",
+              "image": "https://sf1.autoplus.fr/wp-content/uploads/autoplus/2026/12/captura-de-pantalla-2026-12-10-a-las-18.57.28.png",
+              "source": "Auto Plus"
+            }
+          ]
+        },
+        "culture": {
+          "label": "🎭 Culture",
+          "source": "https://www.lemonde.fr/culture/rss_full.xml",
+          "sources": [
+            "Le Monde Culture",
+            "France 24 Culture"
+          ],
+          "items": [
+            {
+              "title": "« GTA VI », une manne financière pour la Bibliothèque nationale de France",
+              "link": "https://www.lemonde.fr/culture/article/2026/12/10/gta-vi-une-manne-financiere-pour-la-bibliotheque-nationale-de-france_6820360_3246.html",
+              "published": "Thu, 10 Dec 2026 18:00:02 +0100",
+              "image": "https://img.lemde.fr/2026/12/03/471/0/5652/2826/644/322/60/0/bae1139_ftp-1-3ad5cobyzxif-2026-12-03t124142z-1575744446-rc2a0pa4e5xl-rtrmadp-3-gaming-gta-vi-france.JPG",
+              "source": "Le Monde Culture"
+            },
+            {
+              "title": "« En boucle. Une histoire de la désinformation », sur TV5Monde+ : de Gutenberg aux algorithmes, comment les fake news travestissent le réel",
+              "link": "https://www.lemonde.fr/culture/article/2026/12/10/en-boucle-une-histoire-de-la-desinformation-sur-tv5monde-de-gutenberg-aux-algorithmes-comment-les-fake-news-travestissent-le-reel_6820353_3246.html",
+              "published": "Thu, 10 Dec 2026 17:30:05 +0100",
+              "image": "https://img.lemde.fr/2026/12/08/120/0/3840/1920/644/322/60/0/d1a980e_upload-1-lsmjx4hfq25y-174511-fichier-en-boucle-homme-ecran.jpg",
+              "source": "Le Monde Culture"
+            },
+            {
+              "title": "Marc Lavoine, 40 ans de carrière : du crooner à l'artiste libre",
+              "link": "https://www.france24.com/fr/%C3%A9missions/%C3%A0-l-affiche/20261210-marc-lavoine-40-ans-de-carri%C3%A8re-du-crooner-%C3%A0-l-artiste-libre",
+              "published": "Thu, 10 Dec 2026 14:40:40 GMT",
+              "image": "https://s.france24.com/media/display/7b63e906-f4a3-11f1-b4a0-efe0e62d6892/w:1024/p:16x9/capture-ad2b28cf.jpg",
+              "source": "France 24 Culture"
+            }
+          ]
+        },
+        "high-tech": {
+          "label": "💻 High-tech",
+          "source": "https://www.numerama.com/feed/",
+          "sources": [
+            "Numerama",
+            "01net",
+            "Presse Citron"
+          ],
+          "items": [
+            {
+              "title": "Un tout nouveau produit Apple arriverait en 2027 : ce n’est ni un iPhone ni un Mac, mais un robot pour la maison",
+              "link": "https://www.presse-citron.net/un-tout-nouveau-produit-apple-pourrait-arriver-en-2027-ce-nest-ni-un-iphone-ni-un-mac-mais-un-robot-pour-la-maison/",
+              "published": "Thu, 10 Dec 2026 19:00:13 +0000",
+              "image": "https://www.presse-citron.net/app/uploads/2025/09/Apple-logo-5-880x587.jpg",
+              "source": "Presse Citron"
+            },
+            {
+              "title": "Si vous avez peur d’être licencié par un algorithme, cette nouvelle loi européenne devrait vous rassurer",
+              "link": "https://www.presse-citron.net/si-vous-avez-peur-detre-licencie-par-un-algorithme-cette-nouvelle-loi-europeenne-devrait-vous-rassurer/",
+              "published": "Thu, 10 Dec 2026 18:52:00 +0000",
+              "image": "https://www.presse-citron.net/app/uploads/2026/10/ia-emploi-france-880x587.jpg",
+              "source": "Presse Citron"
+            },
+            {
+              "title": "Des satellites prêts, trop peu de lanceurs : Amazon s’en remet à la fusée Terran R qui n’a pas encore volé",
+              "link": "https://www.numerama.com/sciences/2398159-des-satellites-prets-trop-peu-de-lanceurs-amazon-sen-remet-a-la-fusee-terran-r-qui-na-pas-encore-vole.html",
+              "published": "Thu, 10 Dec 2026 18:31:00 +0000",
+              "image": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/amazon-leo-relativity.jpg?resize=1200,675&key=ca649645",
+              "source": "Numerama"
+            }
+          ]
+        },
+        "ia": {
+          "label": "🤖 IA",
+          "source": "https://www.actuia.com/feed/",
+          "sources": [
+            "ActuIA",
+            "Numerama IA",
+            "01net IA"
+          ],
+          "items": [
+            {
+              "title": "WSP-Harness aide une IA à corriger un autre modèle en réécrivant directement ses poids",
+              "link": "https://www.actuia.com/actualite/wsp-harness-aide-une-ia-a-corriger-un-autre-modele-en-reecrivant-directement-ses-poids/",
+              "published": "Thu, 10 Dec 2026 20:16:33 +0000",
+              "image": "https://www.actuia.com/storage/uploads/generated/11691-lcvulrzk-1200.jpg",
+              "source": "ActuIA"
+            },
+            {
+              "title": "Le réalisateur d’Amélie Poulain, Jean-Pierre Jeunet, défend l’IA au cinéma",
+              "link": "https://www.numerama.com/pop-culture/2398107-le-realisateur-damelie-poulain-jean-pierre-jeunet-defend-lia-au-cinema.html",
+              "published": "Thu, 10 Dec 2026 16:47:21 +0000",
+              "image": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/capture-decran-2026-12-10-a-172529.png?resize=1200,675&key=93d1d249",
+              "source": "Numerama IA"
+            },
+            {
+              "title": "Un avion de 1990 pour préparer la guerre de 2040 : l’IA militaire française décolle à Mont-de-Marsan",
+              "link": "https://www.numerama.com/tech/2397187-un-avion-de-1990-pour-preparer-la-guerre-de-2040-lia-militaire-francaise-decolle-a-mont-de-marsan.html",
+              "published": "Thu, 10 Dec 2026 15:12:25 +0000",
+              "image": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/mirage-2000d-une.jpg?resize=1200,675&key=5cad578d",
+              "source": "Numerama IA"
+            }
+          ]
+        },
+        "monde": {
+          "label": "🌍 Monde",
+          "source": "https://www.france24.com/fr/monde/rss",
+          "sources": [
+            "France 24 Monde",
+            "Le Monde International"
+          ],
+          "items": [
+            {
+              "title": "Israël : les nerfs d'acier de Gadi Eisenkot pour détrôner Benjamin Netanyahu",
+              "link": "https://www.france24.com/fr/moyen-orient/20261210-isra%C3%ABl-les-nerfs-d-acier-de-gadi-eisenkot-pour-d%C3%A9tr%C3%B4ner-benjamin-netanyahu",
+              "published": "Thu, 10 Dec 2026 21:28:16 GMT",
+              "image": "https://s.france24.com/media/display/6ff9c0ea-f4df-11f1-a86c-efe0e62d6892/w:1024/p:16x9/AP26296264265020.jpg",
+              "source": "France 24 Monde"
+            },
+            {
+              "title": "Au Sénégal, deux députés du Pastef ont été exclus de l'Assemblée nationale",
+              "link": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261210-au-s%C3%A9n%C3%A9gal-deux-d%C3%A9put%C3%A9s-du-pastef-ont-%C3%A9t%C3%A9-exclus-de-l-assembl%C3%A9e-nationale",
+              "published": "Thu, 10 Dec 2026 21:21:52 GMT",
+              "image": "https://s.france24.com/media/display/664cdeba-f4df-11f1-ade1-79671445f994/w:1024/p:16x9/capture-65b0a268-1.png",
+              "source": "France 24 Monde"
+            },
+            {
+              "title": "A 21 ans, l’Ouzbek Javokhir Sindarov devient champion du monde d’échecs",
+              "link": "https://www.lemonde.fr/sport/article/2026/12/10/a-21-ans-l-ouzbek-javokhir-sindarov-devient-champion-du-monde-d-echecs_6820392_3242.html",
+              "published": "Thu, 10 Dec 2026 21:58:09 +0100",
+              "image": "https://img.lemde.fr/2026/12/10/0/0/6741/3370/644/322/60/0/3febb3e_ftp-1-qkcarzirg4g6-363a54c2035148c7afbff9c459cb799d-0-13ae4ba1904c41218cbba6bb4890796f.jpg",
+              "source": "Le Monde International"
+            }
+          ]
+        },
+        "nature": {
+          "label": "🌿 Nature",
+          "source": "https://www.futura-sciences.com/rss/actualites.xml",
+          "sources": [
+            "Futura Sciences",
+            "SciencePost"
+          ],
+          "items": [
+            {
+              "title": "Il peut monter les escaliers, rouler à près de 40 km/h et redresser son utilisateur : voici le fauteuil roulant imaginé avec BMW",
+              "link": "https://www.futura-sciences.com/tech/actualites/mobilite-futur-il-peut-monter-escaliers-rouler-pres-40-km-h-redresser-son-utilisateur-voici-fauteuil-roulant-imagine-bmw-140079/#xtor%3DRSS-8",
+              "published": "Thu, 10 Dec 2026 21:07:53 +0100",
+              "image": "https://cdn8.futura-sciences.com/buildsv6/images/wide1920/6/4/b/64b787af83_50264592_fauteuil-eectrique-bmw.jpg",
+              "source": "Futura Sciences"
+            },
+            {
+              "title": "Des plages couvertes de crabes morts au Costa Rica, des milliers d’otaries échouées au Pérou : les scientifiques redoutent une crise bien plus vaste",
+              "link": "https://www.futura-sciences.com/planete/actualites/animaux-plages-couvertes-crabes-morts-costa-rica-milliers-otaries-echouees-perou-scientifiques-redoutent-crise-bien-plus-vaste-139875/#xtor%3DRSS-8",
+              "published": "Thu, 10 Dec 2026 19:43:22 +0100",
+              "image": "https://cdn8.futura-sciences.com/buildsv6/images/wide1920/b/4/5/b45f69f94f_50264587_ravages-el-nino.jpg",
+              "source": "Futura Sciences"
+            },
+            {
+              "title": "Pourquoi le corps se défend moins bien contre les infections et les vaccins en vieillissant ?",
+              "link": "https://sciencepost.fr/pourquoi-le-corps-se-defend-moins-bien-contre-les-infections-et-les-vaccins-en-vieillissant/",
+              "published": "Thu, 10 Dec 2026 17:00:00 +0000",
+              "image": "https://sciencepost.fr/wp-content/uploads/2026/12/pourquoi-le-corps-se-defend-moins-bien-contre-les-infections-et-les-vaccins-en-vieillissant-featured-1796805203.jpg",
+              "source": "SciencePost"
+            }
+          ]
+        },
+        "sante": {
+          "label": "🏥 Santé",
+          "source": "https://www.sciencesetavenir.fr/sante/rss.xml",
+          "sources": [
+            "Sciences et Avenir",
+            "Santé Magazine"
+          ],
+          "items": [
+            {
+              "title": "Quelles sont les complications de la grippe ? Comment peut-on en mourir ?",
+              "link": "https://www.santemagazine.fr/sante/maladies/maladies-infectieuses/maladies-virales/grippe/comment-la-grippe-devient-elle-letale-267118",
+              "published": "Thu, 10 Dec 2026 16:00:00 +0100",
+              "image": "https://i-sam.unimedias.fr/2026/12/10/malade-alite.jpeg?auto=format%2Ccompress&crop=faces&cs=tinysrgb&fit=max&ixlib=php-4.1.0&w=1500",
+              "source": "Santé Magazine"
+            },
+            {
+              "title": "En Ouganda, un concours de beauté pour lutter contre la stigmatisation du VIH/sida",
+              "link": "https://www.sciencesetavenir.fr/sante/en-ouganda-un-concours-de-beaute-pour-lutter-contre-la-stigmatisation-du-vih-sida_196764?xtor=RSS-16",
+              "published": "Thu, 10 Dec 2026 13:52:14 +0000",
+              "image": "https://www.sciencesetavenir.fr/assets/img/2026/12/10/cover-r4x3w1200-6b1a531bd390f-db042376849cd8f60d2861c00ed32645a3fdc5a4-jpg.jpg",
+              "source": "Sciences et Avenir"
+            },
+            {
+              "title": "Origine douteuse, étiquettes trompeuses : ces produits de fête dont il faut se méfier",
+              "link": "https://www.santemagazine.fr/actualites/actualites-alimentation/origine-douteuse-etiquettes-trompeuses-ces-produits-de-fete-dont-il-faut-se-mefier-1163350",
+              "published": "Thu, 10 Dec 2026 08:58:32 +0100",
+              "image": "https://i-sam.unimedias.fr/2026/12/10/repas_noel.jpg?auto=format%2Ccompress&crop=faces&cs=tinysrgb&fit=max&ixlib=php-4.1.0&w=1500",
+              "source": "Santé Magazine"
+            }
+          ]
+        },
+        "sport": {
+          "label": "⚽ Sport",
+          "source": "https://www.lemonde.fr/sport/rss_full.xml",
+          "sources": [
+            "Le Monde Sport",
+            "France 24 Sport"
+          ],
+          "items": [
+            {
+              "title": "Affaire Saint-Genès : pourquoi l’ex-instituteur a été condamné à vingt ans de prison",
+              "link": "https://www.lemonde.fr/societe/article/2026/12/10/affaire-saint-genes-pourquoi-l-ex-instituteur-a-ete-condamne-a-vingt-ans-de-prison_6820393_3224.html",
+              "published": "Thu, 10 Dec 2026 22:20:42 +0100",
+              "image": "https://img.lemde.fr/2026/12/10/36/0/4252/2126/644/322/60/0/83ac91e_upload-1-1y43qx1rrbdv-le-monde-6.jpg",
+              "source": "Le Monde Sport"
+            },
+            {
+              "title": "A 21 ans, l’Ouzbek Javokhir Sindarov devient champion du monde d’échecs",
+              "link": "https://www.lemonde.fr/sport/article/2026/12/10/a-21-ans-l-ouzbek-javokhir-sindarov-devient-champion-du-monde-d-echecs_6820392_3242.html",
+              "published": "Thu, 10 Dec 2026 21:58:09 +0100",
+              "image": "https://img.lemde.fr/2026/12/10/0/0/6741/3370/644/322/60/0/3febb3e_ftp-1-qkcarzirg4g6-363a54c2035148c7afbff9c459cb799d-0-13ae4ba1904c41218cbba6bb4890796f.jpg",
+              "source": "Le Monde Sport"
+            },
+            {
+              "title": "Première ligue féminine : tombeur du PSG, l'Olympique lyonnais sacré pour la 18e fois",
+              "link": "https://www.france24.com/fr/info-en-continu/20250516-premi%C3%A8re-ligue-f%C3%A9minine-vainqueur-du-psg-lyon-sacr%C3%A9-pour-la-18e-fois",
+              "published": "Fri, 16 May 2025 21:21:14 GMT",
+              "image": "https://s.france24.com/media/display/b1c71520-329b-11f0-9d00-005056a97e36/w:1024/p:16x9/9a7a369e319c11937c3612417f992c5273b80291.jpg",
+              "source": "France 24 Sport"
+            }
+          ]
+        }
+      }
+    },
     "2026-12-09": {
       "updated_at": "2026-12-09T19:32:12Z",
       "themes": {
