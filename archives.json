@@ -1,5 +1,291 @@
 {
   "days": {
+    "2026-12-11": {
+      "updated_at": "2026-12-11T22:34:07Z",
+      "themes": {
+        "art": {
+          "label": "🎨 Art",
+          "source": "https://www.beauxarts.com/feed/",
+          "sources": [
+            "Beaux Arts",
+            "Connaissance des Arts"
+          ],
+          "items": [
+            {
+              "title": "Rembrandt, Gentileschi, Arcimboldo : 14 chefs-d’œuvre de la peinture où la lumière triomphe des ténèbres",
+              "link": "https://www.connaissancedesarts.com/arts-expositions/rembrandt-gentileschi-arcimboldo-14-chefs-doeuvre-de-la-peinture-ou-la-lumiere-triomphe-des-tenebres-11219484/",
+              "published": "Fri, 11 Dec 2026 20:15:56 +0000",
+              "image": null,
+              "source": "Connaissance des Arts"
+            },
+            {
+              "title": "Adjugé 6,2 millions d’euros, un rarissime paysage d’Albrecht Altdorfer arrache deux nouveaux records aux enchères",
+              "link": "https://www.connaissancedesarts.com/marche-art/ventes-encheres/adjuge-62-millions-deuros-un-rarissime-paysage-dalbrecht-altdorfer-arrache-deux-nouveaux-records-aux-encheres-11219486/",
+              "published": "Fri, 11 Dec 2026 18:15:27 +0000",
+              "image": "https://www.connaissancedesarts.com/wp-content/thumbnails/uploads/2026/12/cda26_record_altdorfer_vente-tt-width-653-height-436-fill-0-crop-0-bgcolor-eeeeee.jpg",
+              "source": "Connaissance des Arts"
+            },
+            {
+              "title": "À Nice, Anne et Patrick Poirier s’immergent dans les ruines d’un site archéologique romain",
+              "link": "https://www.beauxarts.com/expos/a-nice-anne-et-patrick-poirier-simmergent-dans-les-ruines-dun-site-archeologique-romain/",
+              "published": "Fri, 11 Dec 2026 16:00:25 +0000",
+              "image": "https://media.beauxarts.com/uploads/2026/12/une005_ap-poirier_nov2026_300dpi--jc-lett-1300x975.jpg",
+              "source": "Beaux Arts"
+            }
+          ]
+        },
+        "auto": {
+          "label": "🚗 Auto",
+          "source": "https://www.autoplus.fr/rss",
+          "sources": [
+            "Auto Plus",
+            "Auto Moto"
+          ],
+          "items": [
+            {
+              "title": "F1 : Max Verstappen écrase la concurrence avec un record impressionnant en 2026",
+              "link": "https://sports.auto-moto.com/f1/actualite/f1-max-verstappen-ecrase-la-concurrence-avec-un-record-impressionnant-en-2026-44272",
+              "published": "Fri, 11 Dec 2026 23:11:00 +0100",
+              "image": "https://static.wui.fr/28/2026/12/photo_article/44272/393898/1200-L-f1-max-verstappen-crase-la-concurrence-avec-un-record-impressionnant-en-2026.jpg",
+              "source": "Auto Moto"
+            },
+            {
+              "title": "MotoGP : Diogo Moreira dévoile ses ambitions après une première saison plus que réussie",
+              "link": "https://sports.auto-moto.com/moto-gp/motogp-diogo-moreira-devoile-ses-ambitions-apres-une-premiere-saison-plus-que-reussie-44268",
+              "published": "Fri, 11 Dec 2026 22:10:00 +0100",
+              "image": "https://static.wui.fr/28/2026/12/photo_article/44268/393897/1200-L-motogp-diogo-moreira-dvoile-ses-ambitions-aprs-une-premire-saison-plus-que-russie.jpg",
+              "source": "Auto Moto"
+            },
+            {
+              "title": "Le Duplex A86 fermera totalement deux nuits en Île-de-France après deux nuits de restrictions",
+              "link": "https://www.autoplus.fr/actualite/duplex-a86-fermeture-14-18-decembre-1480925.html?utm_source=rss_feed&utm_medium=link&utm_campaign=unknown",
+              "published": "Fri, 11 Dec 2026 20:15:44 +0000",
+              "image": "https://sf1.autoplus.fr/wp-content/uploads/autoplus/2026/12/a86.jpg",
+              "source": "Auto Plus"
+            }
+          ]
+        },
+        "culture": {
+          "label": "🎭 Culture",
+          "source": "https://www.lemonde.fr/culture/rss_full.xml",
+          "sources": [
+            "Le Monde Culture",
+            "France 24 Culture"
+          ],
+          "items": [
+            {
+              "title": "La célèbre estampe « La Grande Vague » de Hokusai vendue 2,7 millions d’euros aux enchères à Paris",
+              "link": "https://www.lemonde.fr/culture/article/2026/12/11/la-celebre-estampe-la-grande-vague-de-hokusai-vendue-2-7-millions-d-euros-aux-encheres-a-paris_6820772_3246.html",
+              "published": "Fri, 11 Dec 2026 20:57:19 +0100",
+              "image": "https://img.lemde.fr/2026/12/11/665/0/7981/3990/644/322/60/0/7924b0f_upload-1-8rkdgnqg3qyo-afp-20250618-62uc9gb-v2-highres-francejapanartmuseumhokusai.jpg",
+              "source": "Le Monde Culture"
+            },
+            {
+              "title": "Frs Taga, rappeur, écrivain et ouvrier, conjure l’échec",
+              "link": "https://www.lemonde.fr/culture/article/2026/12/11/frs-taga-rappeur-ecrivain-et-ouvrier-conjure-l-echec_6820759_3246.html",
+              "published": "Fri, 11 Dec 2026 19:00:29 +0100",
+              "image": "https://img.lemde.fr/2026/11/18/296/0/8173/4086/644/322/60/0/d0b348c_upload-1-o1l27qal3bjq-photo-presse-7-mister-fifou.jpg",
+              "source": "Le Monde Culture"
+            },
+            {
+              "title": "Les femmes, grandes oubliées de l’histoire de l’art",
+              "link": "https://www.france24.com/fr/%C3%A9missions/actuelles/20261211-les-femmes-grandes-oubli%C3%A9es-de-l-histoire-de-l-art",
+              "published": "Fri, 11 Dec 2026 15:23:24 GMT",
+              "image": "https://s.france24.com/media/display/2bbaf328-f574-11f1-91f0-f7e012e49acf/w:1024/p:16x9/SPLIT-PHOTO-GONZALES-CASSATT.jpg",
+              "source": "France 24 Culture"
+            }
+          ]
+        },
+        "high-tech": {
+          "label": "💻 High-tech",
+          "source": "https://www.numerama.com/feed/",
+          "sources": [
+            "Numerama",
+            "01net",
+            "Presse Citron"
+          ],
+          "items": [
+            {
+              "title": "« J’ai cru à une attaque » : un développeur déniche par hasard des consignes cachées que GitLab adressait aux agents IA du monde entier",
+              "link": "https://www.numerama.com/cyberguerre/2399673-jai-cru-a-une-attaque-un-developpeur-deniche-par-hasard-des-consignes-cachees-que-gitlab-adressait-aux-agents-ia-du-monde-entier.html",
+              "published": "Fri, 11 Dec 2026 17:35:00 +0000",
+              "image": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/sans-titre-45.png?resize=1200,675&key=e9165c28",
+              "source": "Numerama"
+            },
+            {
+              "title": "À 26 milliards de km, la Nasa sauve Voyager 1 en ressortant de vieilles archives de 1981",
+              "link": "https://www.numerama.com/sciences/2399747-a-26-milliards-de-km-la-nasa-sauve-voyager-1-en-ressortant-de-vieilles-archives-de-1981.html",
+              "published": "Fri, 11 Dec 2026 17:15:00 +0000",
+              "image": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/voyager-1-nasa.jpg?resize=1200,675&key=813d5d43",
+              "source": "Numerama"
+            },
+            {
+              "title": "« Sincèrement tristes » : pourquoi Cloudflare coupe son DNS en Belgique",
+              "link": "https://www.01net.com/actualites/sincerement-tristes-pourquoi-cloudflare-coupe-son-dns-en-belgique.html",
+              "published": "Fri, 11 Dec 2026 17:11:52 +0000",
+              "image": "https://www.01net.com/app/uploads/2026/12/Canva192012803-1344x896.jpg",
+              "source": "01net"
+            }
+          ]
+        },
+        "ia": {
+          "label": "🤖 IA",
+          "source": "https://www.actuia.com/feed/",
+          "sources": [
+            "ActuIA",
+            "Numerama IA",
+            "01net IA"
+          ],
+          "items": [
+            {
+              "title": "« J’ai cru à une attaque » : un développeur déniche par hasard des consignes cachées que GitLab adressait aux agents IA du monde entier",
+              "link": "https://www.numerama.com/cyberguerre/2399673-jai-cru-a-une-attaque-un-developpeur-deniche-par-hasard-des-consignes-cachees-que-gitlab-adressait-aux-agents-ia-du-monde-entier.html",
+              "published": "Fri, 11 Dec 2026 17:35:00 +0000",
+              "image": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/sans-titre-45.png?resize=1200,675&key=e9165c28",
+              "source": "Numerama IA"
+            },
+            {
+              "title": "Cette fonctionnalité de ChatGPT disparaît aujourd’hui, et Gemini fait pareil dans six jours",
+              "link": "https://www.01net.com/actualites/cette-fonctionnalite-de-chatgpt-disparait-aujourdhui-et-gemini-fait-pareil-dans-six-jours.html",
+              "published": "Fri, 11 Dec 2026 16:17:06 +0000",
+              "image": "https://www.01net.com/app/uploads/2026/12/logo-chatgpt-ecran-smartphone-1344x896.jpg",
+              "source": "01net IA"
+            },
+            {
+              "title": "Anthropic ajoute 2 nouveautés majeures à Claude",
+              "link": "https://www.01net.com/actualites/anthropic-ajoute-2-nouveautes-majeures-a-claude.html",
+              "published": "Fri, 11 Dec 2026 16:08:36 +0000",
+              "image": "https://www.01net.com/app/uploads/2025/11/claude-opus-4.5-anthropic-2-1344x896.jpg",
+              "source": "01net IA"
+            }
+          ]
+        },
+        "monde": {
+          "label": "🌍 Monde",
+          "source": "https://www.france24.com/fr/monde/rss",
+          "sources": [
+            "France 24 Monde",
+            "Le Monde International"
+          ],
+          "items": [
+            {
+              "title": "\"Une chance pour arrêter la guerre\" : Zelensky soutient le projet de cessez-le-feu pour les fêtes",
+              "link": "https://www.france24.com/fr/europe/20261211-chance-pour-arreter-la-guerre-zelensky-soutient-projet-cessez-le-feu-de-trump-ukraine-russie",
+              "published": "Fri, 11 Dec 2026 21:35:28 GMT",
+              "image": "https://s.france24.com/media/display/3be3ad8c-f5a9-11f1-a5ba-af8654021c81/w:1024/p:16x9/2026-12-08T105505Z-1825930482-RC2M3PA6JFXC-RTRMADP-3-UKRAINE-CRISIS-FINLAND.jpg",
+              "source": "France 24 Monde"
+            },
+            {
+              "title": "Madagascar: l’Assemblée nationale vote la mise en accusation de l'ancien président Andry Rajoelina",
+              "link": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261211-madagascar-l-assembl%C3%A9e-nationale-vote-la-mise-en-accusation-de-l-ancien-pr%C3%A9sident-andry-rajoelina",
+              "published": "Fri, 11 Dec 2026 21:34:39 GMT",
+              "image": "https://s.france24.com/media/display/5a9fb256-f5aa-11f1-8742-f11af202405b/w:1024/p:16x9/capture-93b69ed7-1.png",
+              "source": "France 24 Monde"
+            },
+            {
+              "title": "Budget de l’UE : Emmanuel Macron confirme qu’il participera aux négociations en janvier au plus tard",
+              "link": "https://www.lemonde.fr/international/article/2026/12/11/budget-de-l-ue-emmanuel-macron-confirme-qu-il-participera-aux-negociations-en-janvier-au-plus-tard_6820770_3210.html",
+              "published": "Fri, 11 Dec 2026 20:15:25 +0100",
+              "image": "https://img.lemde.fr/2026/12/11/759/0/7832/3916/644/322/60/0/97de192_ftp-1-ihjheqa8dqjn-afp-e2a43hz.jpg",
+              "source": "Le Monde International"
+            }
+          ]
+        },
+        "nature": {
+          "label": "🌿 Nature",
+          "source": "https://www.futura-sciences.com/rss/actualites.xml",
+          "sources": [
+            "Futura Sciences",
+            "SciencePost"
+          ],
+          "items": [
+            {
+              "title": "Le 2 août 2027, l’ombre de la Lune passera sur la Tatooine tunisienne : jusqu’à 4 minutes de totalité sur les décors de Star Wars, de Tozeur à Djerba",
+              "link": "https://sciencepost.fr/le-2-aout-2027-l-ombre-de-la-lune-passera-sur-la-tatooine-tunisienne-jusqu-a-4-minutes-de-totalite-sur-les-decors-de-star-wars-de-tozeur-a-djerba/",
+              "published": "Fri, 11 Dec 2026 21:04:00 +0000",
+              "image": "https://sciencepost.fr/wp-content/uploads/2026/12/le-2-ao-t-2027-l-ombre-de-la-lune-passera-sur-la-tatooine-tu-photo.jpg",
+              "source": "SciencePost"
+            },
+            {
+              "title": "Sous nos pieds, des morceaux de plaques tectoniques peuvent se détacher et tomber comme des « gouttes » dans les profondeurs de la Terre !",
+              "link": "https://www.futura-sciences.com/planete/actualites/terre-sous-nos-pieds-morceaux-plaques-tectoniques-peuvent-detacher-tomber-comme-gouttes-profondeurs-terre-139775/#xtor%3DRSS-8",
+              "published": "Fri, 11 Dec 2026 21:08:36 +0100",
+              "image": "https://cdn8.futura-sciences.com/buildsv6/images/largeoriginal/e/6/6/e66005c167_50190234_la-cordillere-des-andes-wiki.jpg",
+              "source": "Futura Sciences"
+            },
+            {
+              "title": "L’Amazonie s’assèche, l’Indonésie brûle, le Pérou est inondé : le super El Niño est en train de bouleverser la planète",
+              "link": "https://www.futura-sciences.com/planete/actualites/super-el-nino-amazonie-asseche-indonesie-brule-perou-inonde-super-el-nino-train-bouleverser-planete-140071/#xtor%3DRSS-8",
+              "published": "Fri, 11 Dec 2026 20:03:55 +0100",
+              "image": "https://cdn8.futura-sciences.com/buildsv6/images/wide1920/4/0/1/401365c36e_50264650_foret-flammes-nino.jpg",
+              "source": "Futura Sciences"
+            }
+          ]
+        },
+        "sante": {
+          "label": "🏥 Santé",
+          "source": "https://www.sciencesetavenir.fr/sante/rss.xml",
+          "sources": [
+            "Sciences et Avenir",
+            "Santé Magazine"
+          ],
+          "items": [
+            {
+              "title": "Vivre avec un stent : 6 choses à savoir après la pose d'un implant coronarien",
+              "link": "https://www.santemagazine.fr/sante/maladies/maladies-cardiovasculaires/6-choses-a-savoir-apres-la-pose-dun-stent-1163469",
+              "published": "Fri, 11 Dec 2026 18:47:00 +0100",
+              "image": "https://i-sam.unimedias.fr/2026/12/11/main-sur-poitrine.jpeg?auto=format%2Ccompress&crop=faces&cs=tinysrgb&fit=max&ixlib=php-4.1.0&w=1500",
+              "source": "Santé Magazine"
+            },
+            {
+              "title": "Afghanistan : les femmes désormais interdites de vacciner contre la polio",
+              "link": "https://www.sciencesetavenir.fr/sante/en-afghanistan-une-nouvelle-interdiction-pour-les-femmes-fragilise-la-campagne-contre-la-polio_196819?xtor=RSS-16",
+              "published": "Fri, 11 Dec 2026 09:43:26 +0000",
+              "image": "https://www.sciencesetavenir.fr/assets/img/2026/12/11/cover-r4x3w1200-6b1bb630b14be-87989887a3440886b7698a60dcd1ee19247e1d64-jpg.jpg",
+              "source": "Sciences et Avenir"
+            },
+            {
+              "title": "VIH : la HAS approuve le remboursement d'un traitement préventif",
+              "link": "https://www.santemagazine.fr/actualites/actualites-traitement/vih-la-has-approuve-le-remboursement-dun-traitement-preventif-1163394",
+              "published": "Fri, 11 Dec 2026 09:05:34 +0100",
+              "image": "https://i-sam.unimedias.fr/2026/12/11/vih.jpg?auto=format%2Ccompress&crop=faces&cs=tinysrgb&fit=max&ixlib=php-4.1.0&w=1500",
+              "source": "Santé Magazine"
+            }
+          ]
+        },
+        "sport": {
+          "label": "⚽ Sport",
+          "source": "https://www.lemonde.fr/sport/rss_full.xml",
+          "sources": [
+            "Le Monde Sport",
+            "France 24 Sport"
+          ],
+          "items": [
+            {
+              "title": "Coupe du monde 2027 : un groupe abordable pour les Bleues, qui affronteront l’Islande, la Jamaïque et le Cameroun",
+              "link": "https://www.lemonde.fr/sport/article/2026/12/11/coupe-du-monde-2027-un-groupe-abordable-pour-les-bleues-qui-affronteront-l-islande-la-jamaique-et-le-cameroun_6820769_3242.html",
+              "published": "Fri, 11 Dec 2026 20:10:13 +0100",
+              "image": "https://img.lemde.fr/2026/12/11/263/0/5736/2868/644/322/60/0/e0d347c_ftp-1-izs9hylp1cd4-2026-12-11t171958z-1796583074-up1emcb1c585f-rtrmadp-3-soccer-worldcup-draw.JPG",
+              "source": "Le Monde Sport"
+            },
+            {
+              "title": "Football : l’ancien capitaine des Bleus Hugo Lloris, champion du monde en 2018, prend sa retraite",
+              "link": "https://www.lemonde.fr/sport/article/2026/12/11/football-l-ancien-capitaine-des-bleus-hugo-lloris-champion-du-monde-en-2018-prend-sa-retraite_6820768_3242.html",
+              "published": "Fri, 11 Dec 2026 19:47:15 +0100",
+              "image": "https://img.lemde.fr/2022/12/06/267/0/3631/1815/644/322/60/0/65e7fe8_5941937-01-06.jpg",
+              "source": "Le Monde Sport"
+            },
+            {
+              "title": "Première ligue féminine : tombeur du PSG, l'Olympique lyonnais sacré pour la 18e fois",
+              "link": "https://www.france24.com/fr/info-en-continu/20250516-premi%C3%A8re-ligue-f%C3%A9minine-vainqueur-du-psg-lyon-sacr%C3%A9-pour-la-18e-fois",
+              "published": "Fri, 16 May 2025 21:21:14 GMT",
+              "image": "https://s.france24.com/media/display/b1c71520-329b-11f0-9d00-005056a97e36/w:1024/p:16x9/9a7a369e319c11937c3612417f992c5273b80291.jpg",
+              "source": "France 24 Sport"
+            }
+          ]
+        }
+      }
+    },
     "2026-12-10": {
       "updated_at": "2026-12-10T21:31:57Z",
       "themes": {

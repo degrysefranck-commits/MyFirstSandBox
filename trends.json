@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T21:31:57Z",
+  "updated_at": "2026-12-11T22:34:08Z",
   "sources": [
     "Google Trends FR (recherches)",
     "Google News FR (une)",
@@ -10,91 +10,43 @@
   ],
   "words": [
     {
-      "word": "eisenkot",
+      "word": "france",
       "count": 11
     },
     {
-      "word": "annonce",
-      "count": 9
-    },
-    {
-      "word": "israël",
-      "count": 9
-    },
-    {
-      "word": "france",
-      "count": 8
-    },
-    {
-      "word": "gouvernement",
-      "count": 8
-    },
-    {
-      "word": "gadi",
-      "count": 7
-    },
-    {
-      "word": "présidentielle",
-      "count": 7
-    },
-    {
-      "word": "vote",
-      "count": 7
-    },
-    {
-      "word": "direct",
-      "count": 6
-    },
-    {
-      "word": "guerre",
-      "count": 6
-    },
-    {
-      "word": "lisnard",
-      "count": 6
-    },
-    {
-      "word": "marine",
-      "count": 6
+      "word": "monde",
+      "count": 10
     },
     {
       "word": "budget",
+      "count": 6
+    },
+    {
+      "word": "europe",
+      "count": 6
+    },
+    {
+      "word": "fin",
+      "count": 6
+    },
+    {
+      "word": "quatre",
+      "count": 6
+    },
+    {
+      "word": "contre",
       "count": 5
     },
     {
-      "word": "cour",
+      "word": "présidentielle",
       "count": 5
     },
     {
-      "word": "david",
-      "count": 5
-    },
-    {
-      "word": "deux",
-      "count": 5
-    },
-    {
-      "word": "jean",
-      "count": 5
-    },
-    {
-      "word": "kolinka",
-      "count": 5
-    },
-    {
-      "word": "pen",
-      "count": 5
-    },
-    {
-      "word": "sud",
-      "count": 5
-    },
-    {
-      "word": "confiance",
+      "word": "année",
       "count": 4
     },
     {
-      "word": "domicile",
+      "word": "eisenkot",
       "count": 4
     },
     {
@@ -102,32 +54,80 @@
       "count": 4
     },
     {
-      "word": "film",
+      "word": "français",
       "count": 4
     },
     {
-      "word": "knesset",
+      "word": "gadi",
       "count": 4
     },
     {
-      "word": "macron",
+      "word": "humanité",
       "count": 4
     },
     {
-      "word": "mars",
+      "word": "jean",
       "count": 4
     },
     {
-      "word": "monde",
+      "word": "mort",
       "count": 4
     },
     {
-      "word": "netanyahu",
+      "word": "nouveau",
       "count": 4
     },
     {
-      "word": "poutine",
+      "word": "ukraine",
       "count": 4
+    },
+    {
+      "word": "vidéo",
+      "count": 4
+    },
+    {
+      "word": "annonce",
+      "count": 3
+    },
+    {
+      "word": "art",
+      "count": 3
+    },
+    {
+      "word": "benyamin",
+      "count": 3
+    },
+    {
+      "word": "bolloré",
+      "count": 3
+    },
+    {
+      "word": "cameroun",
+      "count": 3
+    },
+    {
+      "word": "candidate",
+      "count": 3
+    },
+    {
+      "word": "caterham",
+      "count": 3
+    },
+    {
+      "word": "centre",
+      "count": 3
+    },
+    {
+      "word": "cessez",
+      "count": 3
+    },
+    {
+      "word": "champions",
+      "count": 3
+    },
+    {
+      "word": "denis",
+      "count": 3
     }
   ]
 }
