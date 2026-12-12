@@ -1,5 +1,291 @@
 {
   "days": {
+    "2026-12-12": {
+      "updated_at": "2026-12-12T21:10:30Z",
+      "themes": {
+        "art": {
+          "label": "🎨 Art",
+          "source": "https://www.beauxarts.com/feed/",
+          "sources": [
+            "Beaux Arts",
+            "Connaissance des Arts"
+          ],
+          "items": [
+            {
+              "title": "À la Fondation Louis Vuitton, 350 œuvres révèlent l’univers enchanté et secret de Gustave Fayet, ami de Redon",
+              "link": "https://www.connaissancedesarts.com/arts-expositions/a-la-fondation-louis-vuitton-350-oeuvres-revelent-lunivers-enchante-et-secret-de-gustave-fayet-ami-de-redon-11219400/",
+              "published": "Sat, 12 Dec 2026 18:30:47 +0000",
+              "image": "https://www.connaissancedesarts.com/wp-content/thumbnails/uploads/2026/10/cda26_exposition_fayet_abbaye_fontfroide-tt-width-653-height-367-fill-0-crop-0-bgcolor-eeeeee.jpg",
+              "source": "Connaissance des Arts"
+            },
+            {
+              "title": "Décoration Art nouveau, cabinets de curiosités… 8 fabuleuses boutiques parisiennes pour faire ses cadeaux de Noël",
+              "link": "https://www.beauxarts.com/lifestyle/decoration-art-nouveau-cabinets-de-curiosites-8-fabuleuses-boutiques-parisiennes-pour-faire-ses-cadeaux-de-noel/",
+              "published": "Sat, 12 Dec 2026 14:00:56 +0000",
+              "image": "https://media.beauxarts.com/uploads/2026/12/alexandre-guirkinger-int2-boutique-faubourg-montmartre-mf1-almf-2-1300x975.jpg",
+              "source": "Beaux Arts"
+            },
+            {
+              "title": "Tintoret au musée Jacquemart-André : la formidable restauration d’un chef-d’œuvre révèle les secrets du maître vénitien",
+              "link": "https://www.connaissancedesarts.com/musees/restauration/tintoret-au-musee-jacquemart-andre-la-formidable-restauration-dun-chef-doeuvre-revele-les-secrets-du-maitre-venitien-11219374/",
+              "published": "Sat, 12 Dec 2026 12:00:29 +0000",
+              "image": "https://www.connaissancedesarts.com/wp-content/thumbnails/uploads/2026/08/cda26_selec_expos_paris_sept_14-tt-width-653-height-374-fill-0-crop-0-bgcolor-eeeeee.jpg",
+              "source": "Connaissance des Arts"
+            }
+          ]
+        },
+        "auto": {
+          "label": "🚗 Auto",
+          "source": "https://www.autoplus.fr/rss",
+          "sources": [
+            "Auto Plus",
+            "Auto Moto"
+          ],
+          "items": [
+            {
+              "title": "Red Bull : Verstappen lâche une déclaration fracassante sur sa RB22 et règle ses comptes avec la F1",
+              "link": "https://sports.auto-moto.com/f1/actualite/red-bull-verstappen-lache-une-declaration-fracassante-sur-sa-rb22-et-regle-ses-comptes-avec-la-f1-44349",
+              "published": "Sat, 12 Dec 2026 21:00:00 +0100",
+              "image": "https://static.wui.fr/28/2026/12/photo_article/44349/393916/1200-L-red-bull-verstappen-lche-une-dclaration-fracassante-sur-sa-rb22-et-rgle-ses-comptes-avec-la-f1.jpg",
+              "source": "Auto Moto"
+            },
+            {
+              "title": "Sur le tournage d'un film Netflix, Cameron Diaz aurait été percutée à 15 reprises par une voiture",
+              "link": "https://www.autoplus.fr/actualite/insolite/sur-le-tournage-dun-film-netflix-cameron-diaz-aurait-ete-percutee-a-15-reprises-par-une-voiture-1481122.html?utm_source=rss_feed&utm_medium=link&utm_campaign=unknown",
+              "published": "Sat, 12 Dec 2026 19:25:03 +0000",
+              "image": "https://sf1.autoplus.fr/wp-content/uploads/autoplus/2026/12/captura-de-pantalla-2026-12-12-a-las-20.00.19.png",
+              "source": "Auto Plus"
+            },
+            {
+              "title": "Majorque : La police retrouve une voiture de location qui n'avait jamais été restituée après la fin du contrat",
+              "link": "https://www.autoplus.fr/actualite/insolite/majorque-la-police-retrouve-une-voiture-de-location-qui-navait-jamais-ete-restituee-apres-la-fin-du-contrat-1481124.html?utm_source=rss_feed&utm_medium=link&utm_campaign=unknown",
+              "published": "Sat, 12 Dec 2026 19:15:05 +0000",
+              "image": "https://sf1.autoplus.fr/wp-content/uploads/autoplus/2026/12/captura-de-pantalla-2026-12-12-a-las-20.00.35.png",
+              "source": "Auto Plus"
+            }
+          ]
+        },
+        "culture": {
+          "label": "🎭 Culture",
+          "source": "https://www.lemonde.fr/culture/rss_full.xml",
+          "sources": [
+            "Le Monde Culture",
+            "France 24 Culture"
+          ],
+          "items": [
+            {
+              "title": "« Flow », sur Arte.tv : l’époustouflant périple d’un chat noir dans un monde postapocalyptique",
+              "link": "https://www.lemonde.fr/culture/article/2026/12/12/flow-sur-arte-tv-l-epoustouflant-periple-d-un-chat-noir-dans-un-monde-postapocalyptique_6821187_3246.html",
+              "published": "Sat, 12 Dec 2026 17:30:07 +0100",
+              "image": "https://img.lemde.fr/2026/12/11/0/0/4096/2048/644/322/60/0/42d962a_upload-1-igbemi12r3aw-flow2c-le-chat-qui-ne28099avait-plus-peur-de-le28099eau.jpg",
+              "source": "Le Monde Culture"
+            },
+            {
+              "title": "Pour les fêtes de Noël, l’Opéra de Paris multiplie les ballets",
+              "link": "https://www.lemonde.fr/culture/article/2026/12/12/pour-les-fetes-de-noel-l-opera-de-paris-multiplie-les-ballets_6821178_3246.html",
+              "published": "Sat, 12 Dec 2026 16:00:14 +0100",
+              "image": "https://img.lemde.fr/2026/12/11/833/0/5000/2500/644/322/60/0/c93dff7_upload-1-uek0js21kiuu-le-sacre-du-printemps-pina-baush-ballet-de-l-onp-c-yonathan-kellerman-onp-pg0314.jpg",
+              "source": "Le Monde Culture"
+            },
+            {
+              "title": "Sabyl Ghoussoub : \"Je ne suis pas libanais, je n'arrive pas à être français\" • FRANCE 24",
+              "link": "https://www.france24.com/fr/%C3%A9missions/avec-judith/20261212-sabyl-ghoussoub-je-ne-suis-pas-libanais-je-n-arrive-pas-%C3%A0-%C3%AAtre-fran%C3%A7ais-%E2%80%A2-france-24",
+              "published": "Sat, 12 Dec 2026 13:14:03 GMT",
+              "image": "https://s.france24.com/media/display/c08c67e8-f4b6-11f1-b8de-f7e012e49acf/w:1024/p:16x9/Vignette-Avec-Judith-12-100.png",
+              "source": "France 24 Culture"
+            }
+          ]
+        },
+        "high-tech": {
+          "label": "💻 High-tech",
+          "source": "https://www.numerama.com/feed/",
+          "sources": [
+            "Numerama",
+            "01net",
+            "Presse Citron"
+          ],
+          "items": [
+            {
+              "title": "Et si GTA 6 était finalement un excellent jeu d’horreur ?",
+              "link": "https://www.numerama.com/pop-culture/2399545-et-si-gta-6-etait-finalement-un-excellent-jeu-dhorreur.html",
+              "published": "Sat, 12 Dec 2026 18:11:00 +0000",
+              "image": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/11/gta-6-new-pics-6.png?resize=1200,675&key=431110d9",
+              "source": "Numerama"
+            },
+            {
+              "title": "Voiture électrique de 7 ans : voici l’autonomie réelle confirmée par plus de 4 000 propriétaires",
+              "link": "https://www.01net.com/actualites/voiture-electrique-7-ans-voici-autonomie-reelle-confirmee-plus-4-000-proprietaires.html",
+              "published": "Sat, 12 Dec 2026 17:05:41 +0000",
+              "image": "https://www.01net.com/app/uploads/2026/12/renault-zoe-4-1344x896.jpg",
+              "source": "01net"
+            },
+            {
+              "title": "DJI Mini 5 Pro : la référence des drones 4K grand public se crashe à -35% (jusqu’à demain ⚠️)",
+              "link": "https://www.01net.com/bons-plans/dji-mini-5-pro-la-reference-des-drones-4k-grand-public-se-crashe-a-35-jusqua-demain-%e2%9a%a0%ef%b8%8f.html",
+              "published": "Sat, 12 Dec 2026 17:02:58 +0000",
+              "image": "https://www.01net.com/app/uploads/2025/11/DJI-Mini-5-Pro-1344x896.jpeg",
+              "source": "01net"
+            }
+          ]
+        },
+        "ia": {
+          "label": "🤖 IA",
+          "source": "https://www.actuia.com/feed/",
+          "sources": [
+            "ActuIA",
+            "Numerama IA",
+            "01net IA"
+          ],
+          "items": [
+            {
+              "title": "Matchas glacés et drones autonomes : comment ces jeunes geeks de la DefTech bousculent l’armée française",
+              "link": "https://www.numerama.com/tech/2390299-we-suivant-ces-geeks-qui-incarnent-le-virage-tech-de-lindustrie-de-defense.html",
+              "published": "Sat, 12 Dec 2026 13:01:00 +0000",
+              "image": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/drone-matcha-geek-armee.jpg?resize=1200,675&key=3ddfd8ce",
+              "source": "Numerama IA"
+            },
+            {
+              "title": "OpenAI dévoile GPT-6.3 Astra : pour la première fois, il comprend nativement le son et la vidéo",
+              "link": "https://www.numerama.com/tech/2399865-openai-devoile-gpt-6-3-astra-pour-la-premiere-fois-il-comprend-nativement-le-son-et-la-video.html",
+              "published": "Sat, 12 Dec 2026 08:49:05 +0000",
+              "image": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/d04bac52-f7d9-4cdb-8046-d4de651ee1ea.318c52cd.jpg?resize=1200,675&key=5758cc0a",
+              "source": "Numerama IA"
+            },
+            {
+              "title": "Fini les appels pénibles : ChatGPT pourrait bientôt téléphoner à votre place",
+              "link": "https://www.01net.com/actualites/fini-les-appels-penibles-chatgpt-pourrait-bientot-telephoner-a-votre-place.html",
+              "published": "Sat, 12 Dec 2026 06:11:54 +0000",
+              "image": "https://www.01net.com/app/uploads/2025/12/Test-Realme-GT-8-Pro-avis-appel-1344x896.jpg",
+              "source": "01net IA"
+            }
+          ]
+        },
+        "monde": {
+          "label": "🌍 Monde",
+          "source": "https://www.france24.com/fr/monde/rss",
+          "sources": [
+            "France 24 Monde",
+            "Le Monde International"
+          ],
+          "items": [
+            {
+              "title": "Le Pérou a perdu près de 60 % de sa surface glacière en 62 ans en raison du réchauffement climatique, selon le ministère de l’environnement",
+              "link": "https://www.lemonde.fr/planete/article/2026/12/12/le-perou-a-perdu-pres-de-60-de-sa-surface-glaciere-en-62-ans-en-raison-du-rechauffement-climatique-selon-le-ministere-de-l-environnement_6821204_3244.html",
+              "published": "Sat, 12 Dec 2026 21:29:21 +0100",
+              "image": "https://img.lemde.fr/2025/03/15/766/0/5500/2750/644/322/60/0/0a816ef_ftp-import-images-1-cbra9hljjh5e-2025-03-15t100420z-356713756-rc2o5dazj79p-rtrmadp-3-climate-change-rwe-peru.JPG",
+              "source": "Le Monde International"
+            },
+            {
+              "title": "EN DIRECT, guerre en Ukraine : les dernières informations",
+              "link": "https://www.lemonde.fr/international/live/2026/12/12/en-direct-guerre-en-ukraine-les-dernieres-informations_6818765_3210.html",
+              "published": "Sat, 12 Dec 2026 20:18:19 +0100",
+              "image": "https://img.lemde.fr/2026/12/11/440/0/3039/1519/644/322/60/0/48811de_ftp-1-aqocnon9lwbv-2026-12-11t184525z-1042016654-rc2s5pagwo1k-rtrmadp-3-ukraine-crisis-attack-zaporizhzhia-bus.JPG",
+              "source": "Le Monde International"
+            },
+            {
+              "title": "Antarctique : des explorateurs parcourent plus de 3 000 kilomètres en 80 jours",
+              "link": "https://www.france24.com/fr/vid%C3%A9o/20261212-antarctique-des-explorateurs-parcourent-plus-de-3-000-kilom%C3%A8tres-en-80-jours",
+              "published": "Sat, 12 Dec 2026 17:33:01 GMT",
+              "image": "https://s.france24.com/media/display/7d57ead8-f650-11f1-8086-af8654021c81/w:1024/p:16x9/FR-20261212-132335-132540-CS.jpg",
+              "source": "France 24 Monde"
+            }
+          ]
+        },
+        "nature": {
+          "label": "🌿 Nature",
+          "source": "https://www.futura-sciences.com/rss/actualites.xml",
+          "sources": [
+            "Futura Sciences",
+            "SciencePost"
+          ],
+          "items": [
+            {
+              "title": "Pourquoi le Turbinia a eu besoin de neuf hélices pour filer à 34,5 nœuds à Spithead en 1897",
+              "link": "https://sciencepost.fr/pourquoi-le-turbinia-a-eu-besoin-de-neuf-helices-pour-filer-a-345-noeuds-a-spithead-en-1897/",
+              "published": "Sat, 12 Dec 2026 20:17:00 +0000",
+              "image": "https://sciencepost.fr/wp-content/uploads/2026/12/pourquoi-le-turbinia-a-eu-besoin-de-neuf-h-lices-pour-filer-photo.jpg",
+              "source": "SciencePost"
+            },
+            {
+              "title": "Patient bizarre : deux accidents cardiaques après avoir consommé des boissons glacées, une coïncidence qui interroge les médecins",
+              "link": "https://www.futura-sciences.com/sante/actualites/coeur-patient-bizarre-deux-accidents-cardiaques-apres-avoir-consomme-boissons-glacees-coincidence-interroge-medecins-140118/#xtor%3DRSS-8",
+              "published": "Sat, 12 Dec 2026 20:08:24 +0100",
+              "image": "https://cdn8.futura-sciences.com/buildsv6/images/wide1920/6/8/6/6868cf169b_50264687_boissonglacee-coeur.jpg",
+              "source": "Futura Sciences"
+            },
+            {
+              "title": "Les IA pourraient devenir bien plus puissantes en abandonnant le langage humain : c’est précisément ce que redoute Microsoft",
+              "link": "https://www.futura-sciences.com/tech/actualites/intelligence-artificielle-ia-pourraient-devenir-bien-plus-puissantes-abandonnant-langage-humain-cest-precisement-ce-redoute-microsoft-140134/#xtor%3DRSS-8",
+              "published": "Sat, 12 Dec 2026 18:27:19 +0100",
+              "image": "https://cdn8.futura-sciences.com/buildsv6/images/wide1920/c/3/9/c391e0a876_50264670_ai-communication-alerte.jpg",
+              "source": "Futura Sciences"
+            }
+          ]
+        },
+        "sante": {
+          "label": "🏥 Santé",
+          "source": "https://www.sciencesetavenir.fr/sante/rss.xml",
+          "sources": [
+            "Sciences et Avenir",
+            "Santé Magazine"
+          ],
+          "items": [
+            {
+              "title": "L'humidité aggrave-t-elle vraiment vos douleurs articulaires ?",
+              "link": "https://www.santemagazine.fr/sante/maladies/maladies-des-os-et-des-articulations/lhumidite-aggrave-t-elle-vraiment-vos-douleurs-articulaires-1163025",
+              "published": "Sat, 12 Dec 2026 08:00:00 +0100",
+              "image": "https://i-sam.unimedias.fr/2026/12/02/humidite-arthrose-douleur.jpg?auto=format%2Ccompress&crop=faces&cs=tinysrgb&fit=max&ixlib=php-4.1.0&w=1500",
+              "source": "Santé Magazine"
+            },
+            {
+              "title": "Vivre avec un stent : 6 choses à savoir après la pose d'un implant coronarien",
+              "link": "https://www.santemagazine.fr/sante/maladies/maladies-cardiovasculaires/6-choses-a-savoir-apres-la-pose-dun-stent-1163469",
+              "published": "Fri, 11 Dec 2026 18:47:00 +0100",
+              "image": "https://i-sam.unimedias.fr/2026/12/11/main-sur-poitrine.jpeg?auto=format%2Ccompress&crop=faces&cs=tinysrgb&fit=max&ixlib=php-4.1.0&w=1500",
+              "source": "Santé Magazine"
+            },
+            {
+              "title": "Afghanistan : les femmes désormais interdites de vacciner contre la polio",
+              "link": "https://www.sciencesetavenir.fr/sante/en-afghanistan-une-nouvelle-interdiction-pour-les-femmes-fragilise-la-campagne-contre-la-polio_196819?xtor=RSS-16",
+              "published": "Fri, 11 Dec 2026 09:43:26 +0000",
+              "image": "https://www.sciencesetavenir.fr/assets/img/2026/12/11/cover-r4x3w1200-6b1bb630b14be-87989887a3440886b7698a60dcd1ee19247e1d64-jpg.jpg",
+              "source": "Sciences et Avenir"
+            }
+          ]
+        },
+        "sport": {
+          "label": "⚽ Sport",
+          "source": "https://www.lemonde.fr/sport/rss_full.xml",
+          "sources": [
+            "Le Monde Sport",
+            "France 24 Sport"
+          ],
+          "items": [
+            {
+              "title": "Le PSG s’impose facilement face au Paris FC et s’envole en tête de la Ligue 1",
+              "link": "https://www.lemonde.fr/sport/article/2026/12/12/le-psg-s-impose-facilement-face-au-paris-fc-et-s-envole-en-tete-de-la-ligue-1_6821201_3242.html",
+              "published": "Sat, 12 Dec 2026 20:26:12 +0100",
+              "image": "https://img.lemde.fr/2026/12/12/720/0/8640/4320/644/322/60/0/c3cabb5_ftp-1-ohxwu12r3gbb-8c7b383de4cd4a77a5c41485231d4e47-0-728928f252a8401ab06029b36c679c12.jpg",
+              "source": "Le Monde Sport"
+            },
+            {
+              "title": "En Champions Cup de rugby, le Stade toulousain frappe fort en Afrique du Sud, Montpellier et Clermont s’inclinent",
+              "link": "https://www.lemonde.fr/sport/article/2026/12/12/en-champions-cup-de-rugby-le-stade-toulousain-frappe-fort-en-afrique-du-sud-montpellier-et-clermont-s-inclinent_6821198_3242.html",
+              "published": "Sat, 12 Dec 2026 19:11:30 +0100",
+              "image": "https://img.lemde.fr/2026/12/12/447/0/5367/2683/644/322/60/0/590ba11_ftp-1-kj0f4bfmvdho-afp-e2cb6nq.jpg",
+              "source": "Le Monde Sport"
+            },
+            {
+              "title": "Première ligue féminine : tombeur du PSG, l'Olympique lyonnais sacré pour la 18e fois",
+              "link": "https://www.france24.com/fr/info-en-continu/20250516-premi%C3%A8re-ligue-f%C3%A9minine-vainqueur-du-psg-lyon-sacr%C3%A9-pour-la-18e-fois",
+              "published": "Fri, 16 May 2025 21:21:14 GMT",
+              "image": "https://s.france24.com/media/display/b1c71520-329b-11f0-9d00-005056a97e36/w:1024/p:16x9/9a7a369e319c11937c3612417f992c5273b80291.jpg",
+              "source": "France 24 Sport"
+            }
+          ]
+        }
+      }
+    },
     "2026-12-11": {
       "updated_at": "2026-12-11T22:34:07Z",
       "themes": {

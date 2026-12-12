@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T22:34:08Z",
+  "updated_at": "2026-12-12T21:10:31Z",
   "sources": [
     "Google Trends FR (recherches)",
     "Google News FR (une)",
@@ -11,78 +11,114 @@
   "words": [
     {
       "word": "france",
-      "count": 11
-    },
-    {
-      "word": "monde",
       "count": 10
     },
     {
-      "word": "budget",
+      "word": "serbie",
+      "count": 8
+    },
+    {
+      "word": "puigdemont",
+      "count": 7
+    },
+    {
+      "word": "carles",
       "count": 6
     },
     {
-      "word": "europe",
+      "word": "monde",
       "count": 6
-    },
-    {
-      "word": "fin",
-      "count": 6
-    },
-    {
-      "word": "quatre",
-      "count": 6
-    },
-    {
-      "word": "contre",
-      "count": 5
-    },
-    {
-      "word": "présidentielle",
-      "count": 5
-    },
-    {
-      "word": "année",
-      "count": 4
-    },
-    {
-      "word": "eisenkot",
-      "count": 4
-    },
-    {
-      "word": "examen",
-      "count": 4
-    },
-    {
-      "word": "français",
-      "count": 4
-    },
-    {
-      "word": "gadi",
-      "count": 4
-    },
-    {
-      "word": "humanité",
-      "count": 4
-    },
-    {
-      "word": "jean",
-      "count": 4
     },
     {
       "word": "mort",
+      "count": 6
+    },
+    {
+      "word": "présidentielle",
+      "count": 6
+    },
+    {
+      "word": "curie",
+      "count": 5
+    },
+    {
+      "word": "décembre",
+      "count": 5
+    },
+    {
+      "word": "jean",
+      "count": 5
+    },
+    {
+      "word": "morts",
+      "count": 5
+    },
+    {
+      "word": "retour",
+      "count": 5
+    },
+    {
+      "word": "sait",
+      "count": 5
+    },
+    {
+      "word": "usine",
+      "count": 5
+    },
+    {
+      "word": "budget",
       "count": 4
     },
     {
-      "word": "nouveau",
+      "word": "catalogne",
       "count": 4
     },
     {
-      "word": "ukraine",
+      "word": "contre",
       "count": 4
     },
     {
-      "word": "vidéo",
+      "word": "espagne",
+      "count": 4
+    },
+    {
+      "word": "explosifs",
+      "count": 4
+    },
+    {
+      "word": "guerre",
+      "count": 4
+    },
+    {
+      "word": "kolinka",
+      "count": 4
+    },
+    {
+      "word": "lisnard",
+      "count": 4
+    },
+    {
+      "word": "michel",
+      "count": 4
+    },
+    {
+      "word": "ministre",
+      "count": 4
+    },
+    {
+      "word": "miss",
+      "count": 4
+    },
+    {
+      "word": "noël",
+      "count": 4
+    },
+    {
+      "word": "trois",
+      "count": 4
+    },
+    {
+      "word": "unis",
       "count": 4
     },
     {
@@ -90,43 +126,7 @@
       "count": 3
     },
     {
-      "word": "art",
-      "count": 3
-    },
-    {
-      "word": "benyamin",
-      "count": 3
-    },
-    {
-      "word": "bolloré",
-      "count": 3
-    },
-    {
-      "word": "cameroun",
-      "count": 3
-    },
-    {
-      "word": "candidate",
-      "count": 3
-    },
-    {
-      "word": "caterham",
-      "count": 3
-    },
-    {
-      "word": "centre",
-      "count": 3
-    },
-    {
-      "word": "cessez",
-      "count": 3
-    },
-    {
-      "word": "champions",
-      "count": 3
-    },
-    {
-      "word": "denis",
+      "word": "arrivée",
       "count": 3
     }
   ]
