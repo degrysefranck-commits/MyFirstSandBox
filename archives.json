@@ -1,5 +1,291 @@
 {
   "days": {
+    "2026-12-13": {
+      "updated_at": "2026-12-13T20:30:56Z",
+      "themes": {
+        "art": {
+          "label": "🎨 Art",
+          "source": "https://www.beauxarts.com/feed/",
+          "sources": [
+            "Beaux Arts",
+            "Connaissance des Arts"
+          ],
+          "items": [
+            {
+              "title": "« Cette reconstruction est sans doute le grand chantier de ma vie » : à Saint-Denis, 130 artisans unissent leurs savoir-faire pour faire renaître la flèche disparue de la basilique",
+              "link": "https://www.connaissancedesarts.com/metiers_art/savoir-faire/cette-reconstruction-est-sans-doute-le-grand-chantier-de-ma-vie-a-saint-denis-130-artisans-unissent-leurs-savoir-faire-pour-faire-renaitre-la-fleche-disparue-de-la-basilique-11219330/",
+              "published": "Sun, 13 Dec 2026 16:00:17 +0000",
+              "image": "https://www.connaissancedesarts.com/wp-content/thumbnails/uploads/2026/12/cdadec26_portfolio-fleche_8-tt-width-653-height-436-fill-0-crop-0-bgcolor-eeeeee.jpg",
+              "source": "Connaissance des Arts"
+            },
+            {
+              "title": "Ces 8 jeux et jouets artistiques qui feront plaisir aux petits (et grands) enfants à Noël",
+              "link": "https://www.beauxarts.com/lifestyle/ces-8-jeux-et-jouets-artistiques-qui-feront-plaisir-aux-petits-et-grands-enfants-a-noel/",
+              "published": "Sun, 13 Dec 2026 09:00:04 +0000",
+              "image": "https://media.beauxarts.com/uploads/2026/12/unejeu-familial-claude-monet--pirouette-cacahouete-1300x975.jpg",
+              "source": "Beaux Arts"
+            },
+            {
+              "title": "Quand Dalí peint le temps qui nous échappe",
+              "link": "https://www.beauxarts.com/vu/quand-dali-peint-le-temps-qui-nous-echappe/",
+              "published": "Sun, 13 Dec 2026 06:00:38 +0000",
+              "image": "https://media.beauxarts.com/uploads/2026/12/unedali-persistence-memoire-bridgeman.4637527-1300x975.jpg",
+              "source": "Beaux Arts"
+            }
+          ]
+        },
+        "auto": {
+          "label": "🚗 Auto",
+          "source": "https://www.autoplus.fr/rss",
+          "sources": [
+            "Auto Plus",
+            "Auto Moto"
+          ],
+          "items": [
+            {
+              "title": "Contrôlé positif à la cocaïne en trottinette, la sanction est aussi lourde que pour un automobiliste",
+              "link": "https://www.auto-moto.com/insolite/controle-positif-a-la-cocaine-en-trottinette-la-sanction-est-aussi-lourde-que-pour-un-automobiliste-88582",
+              "published": "Sun, 13 Dec 2026 20:02:00 +0100",
+              "image": "https://photos.auto-moto.com/32/2026/12/photo_article/88582/393928/1200-L-contrl-positif-la-cocane-en-trottinette-la-sanction-est-aussi-lourde-que-pour-un-automobiliste.jpg",
+              "source": "Auto Moto"
+            },
+            {
+              "title": "F1 : Haas prend une longueur d'avance sur 2027 avec une innovation qui a convaincu immédiatement",
+              "link": "https://sports.auto-moto.com/f1/actualite/f1-haas-prend-une-longueur-davance-sur-2027-avec-une-innovation-qui-a-convaincu-immediatement-44415",
+              "published": "Sun, 13 Dec 2026 19:10:00 +0100",
+              "image": "https://static.wui.fr/28/2026/12/photo_article/44415/393932/1200-L-f1-haas-prend-une-longueur-d-avance-sur-2027-avec-une-innovation-qui-a-convaincu-immdiatement.jpg",
+              "source": "Auto Moto"
+            },
+            {
+              "title": "Occasion : un Renault Espace Diesel à moins de 20 000 €",
+              "link": "https://www.autoplus.fr/occasion/occasion-un-renault-espace-diesel-a-moins-de-20-000-e-1480873.html?utm_source=rss_feed&utm_medium=link&utm_campaign=unknown",
+              "published": "Sun, 13 Dec 2026 17:00:04 +0000",
+              "image": "https://sf2.autoplus.fr/wp-content/uploads/autoplus/2024/11/mf_3055073.jpg",
+              "source": "Auto Plus"
+            }
+          ]
+        },
+        "culture": {
+          "label": "🎭 Culture",
+          "source": "https://www.lemonde.fr/culture/rss_full.xml",
+          "sources": [
+            "Le Monde Culture",
+            "France 24 Culture"
+          ],
+          "items": [
+            {
+              "title": "« Elysée-Matignon, pour le meilleur et pour le pire », sur France 5 : le couple exécutif à l’épreuve sous le double quinquennat d’Emmanuel Macron",
+              "link": "https://www.lemonde.fr/culture/article/2026/12/13/elysee-matignon-pour-le-meilleur-et-pour-le-pire-sur-france-5-le-couple-executif-a-l-epreuve-sous-le-double-quinquennat-d-emmanuel-macron_6821397_3246.html",
+              "published": "Sun, 13 Dec 2026 17:30:10 +0100",
+              "image": "https://img.lemde.fr/2026/12/10/363/0/3508/1754/644/322/60/0/7585e98_upload-1-uco8psmuxgji-elysc389e-matignon2c-pour-le-meilleur-et-pour-le-pire.jpg",
+              "source": "Le Monde Culture"
+            },
+            {
+              "title": "Et si on leur offrait un moment plutôt qu’un objet ? Huit cadeaux immatériels pour enfants et ados",
+              "link": "https://www.lemonde.fr/intimites/article/2026/12/13/et-si-on-leur-offrait-un-moment-plutot-qu-un-objet-huit-cadeaux-immateriels-pour-enfants-et-ados_6821392_6190330.html",
+              "published": "Sun, 13 Dec 2026 16:00:01 +0100",
+              "image": "https://img.lemde.fr/2026/12/04/0/0/1594/797/644/322/60/0/f6976b0_upload-1-dvzar9xa9bys-potted-potter-in-french-6711.jpg",
+              "source": "Le Monde Culture"
+            },
+            {
+              "title": "Sabyl Ghoussoub : \"Je ne suis pas libanais, je n'arrive pas à être français\" • FRANCE 24",
+              "link": "https://www.france24.com/fr/%C3%A9missions/avec-judith/20261212-sabyl-ghoussoub-je-ne-suis-pas-libanais-je-n-arrive-pas-%C3%A0-%C3%AAtre-fran%C3%A7ais-%E2%80%A2-france-24",
+              "published": "Sat, 12 Dec 2026 13:14:03 GMT",
+              "image": "https://s.france24.com/media/display/c08c67e8-f4b6-11f1-b8de-f7e012e49acf/w:1024/p:16x9/Vignette-Avec-Judith-12-100.png",
+              "source": "France 24 Culture"
+            }
+          ]
+        },
+        "high-tech": {
+          "label": "💻 High-tech",
+          "source": "https://www.numerama.com/feed/",
+          "sources": [
+            "Numerama",
+            "01net",
+            "Presse Citron"
+          ],
+          "items": [
+            {
+              "title": "Des péages d’autoroutes vont-ils augmenter de 61,8 % ? La réponse du ministre des Transports sur son compte X",
+              "link": "https://www.presse-citron.net/des-peages-dautoroutes-vont-ils-augmenter-de-618-la-reponse-du-ministre-des-transports-sur-son-compte-x/",
+              "published": "Sun, 13 Dec 2026 19:00:11 +0000",
+              "image": "https://www.presse-citron.net/app/uploads/2026/12/eco-autoroute-france-2-880x587.jpg",
+              "source": "Presse Citron"
+            },
+            {
+              "title": "L’Ukraine abat un Geran-5 de front grâce à l’IA, Microsoft alerte sur le « neuralese », NemesIIS expose les serveurs Windows : on vous raconte la semaine Cyberguerre",
+              "link": "https://www.numerama.com/cyberguerre/2399589-lukraine-abat-un-geran-5-de-front-grace-a-lia-microsoft-alerte-sur-le-neuralese-nemesiis-expose-les-serveurs-windows-on-vous-raconte-la-semaine-cyberguerre.html",
+              "published": "Sun, 13 Dec 2026 17:42:00 +0000",
+              "image": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/design-sans-titre-2026-12-11t170337412.png?resize=1200,675&key=16efcd99",
+              "source": "Numerama"
+            },
+            {
+              "title": "En attendant Avengers: Doomsday, on vous résume Captain America: Brave New World",
+              "link": "https://www.numerama.com/pop-culture/2399343-en-attendant-avengers-doomsday-on-vous-resume-captain-america-brave-new-world.html",
+              "published": "Sun, 13 Dec 2026 17:00:00 +0000",
+              "image": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2025/02/captain-america-brave-new-world.jpg?resize=1200,675&key=80bed883",
+              "source": "Numerama"
+            }
+          ]
+        },
+        "ia": {
+          "label": "🤖 IA",
+          "source": "https://www.actuia.com/feed/",
+          "sources": [
+            "ActuIA",
+            "Numerama IA",
+            "01net IA"
+          ],
+          "items": [
+            {
+              "title": "GPT-6.3 Astra approche Claude Fable 5.2 pour un coût par tâche quatre fois moindre",
+              "link": "https://www.actuia.com/actualite/gpt-63-astra-approche-claude-fable-52-pour-un-cout-par-tache-quatre-fois-moindre/",
+              "published": "Sun, 13 Dec 2026 11:02:19 +0000",
+              "image": "https://www.actuia.com/storage/uploads/generated/11709-u5hdlbv3-1200.jpg",
+              "source": "ActuIA"
+            },
+            {
+              "title": "Matchas glacés et drones autonomes : comment ces jeunes geeks de la DefTech bousculent l’armée française",
+              "link": "https://www.numerama.com/tech/2390299-we-suivant-ces-geeks-qui-incarnent-le-virage-tech-de-lindustrie-de-defense.html",
+              "published": "Sat, 12 Dec 2026 13:01:00 +0000",
+              "image": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/drone-matcha-geek-armee.jpg?resize=1200,675&key=3ddfd8ce",
+              "source": "Numerama IA"
+            },
+            {
+              "title": "OpenAI dévoile GPT-6.3 Astra : pour la première fois, il comprend nativement le son et la vidéo",
+              "link": "https://www.numerama.com/tech/2399865-openai-devoile-gpt-6-3-astra-pour-la-premiere-fois-il-comprend-nativement-le-son-et-la-video.html",
+              "published": "Sat, 12 Dec 2026 08:49:05 +0000",
+              "image": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/d04bac52-f7d9-4cdb-8046-d4de651ee1ea.318c52cd.jpg?resize=1200,675&key=5758cc0a",
+              "source": "Numerama IA"
+            }
+          ]
+        },
+        "monde": {
+          "label": "🌍 Monde",
+          "source": "https://www.france24.com/fr/monde/rss",
+          "sources": [
+            "France 24 Monde",
+            "Le Monde International"
+          ],
+          "items": [
+            {
+              "title": "EN DIRECT, guerre en Ukraine : à la veille du sommet du G20 à Miami, auquel Vladimir Poutine devrait participer par visioconférence, Volodymyr Zelensky demande aux participants de ne pas oublier qui est l’agresseur",
+              "link": "https://www.lemonde.fr/international/live/2026/12/13/en-direct-guerre-en-ukraine-a-la-veille-du-sommet-du-g20-a-miami-auquel-vladimir-poutine-devrait-participer-par-visioconference-volodymyr-zelensky-demande-aux-participants-de-ne-pas-oublier-qui-est-l-agresseur_6821338_3210.html",
+              "published": "Sun, 13 Dec 2026 21:05:15 +0100",
+              "image": "https://img.lemde.fr/2026/12/08/512/0/6144/3072/644/322/60/0/fac1f77_ftp-1-shp3s0uccivy-acb15ad396d147d4973add18d54768c7-0-031b1dfc40fa43cab02c3826933fd19a.jpg",
+              "source": "Le Monde International"
+            },
+            {
+              "title": "Gaza : changement de ton de la diplomatie israélienne sous l’impulsion du nouveau gouvernement, qui qualifie « la souffrance » des Gazaouis de « tragédie humaine »",
+              "link": "https://www.lemonde.fr/international/article/2026/12/13/changement-de-ton-de-la-diplomatie-israelienne-sous-l-impulsion-du-nouveau-gouvernement-qui-reconnait-la-tragedie-humaine-a-gaza_6821417_3210.html",
+              "published": "Sun, 13 Dec 2026 20:36:07 +0100",
+              "image": "https://img.lemde.fr/2026/12/13/250/0/3000/1500/644/322/60/0/91f913c_ftp-1-8an9rlmawcl9-b8aee3b2646040f08c928e7697fb6bc2-0-ee0a5806204940febf32acf24e6173eb.jpg",
+              "source": "Le Monde International"
+            },
+            {
+              "title": "Être homosexuel au Sénégal : \"Je n'ai pas choisi de souffrir comme ça\"",
+              "link": "https://www.france24.com/fr/afrique/20261213-%C3%AAtre-homosexuel-senegal-sonko-je-n-ai-pas-choisi-souffrir-lgbt",
+              "published": "Sun, 13 Dec 2026 18:46:56 GMT",
+              "image": "https://s.france24.com/media/display/611dd502-f485-11f1-8d4e-efe0e62d6892/w:1024/p:16x9/AP26285352634459.jpg",
+              "source": "France 24 Monde"
+            }
+          ]
+        },
+        "nature": {
+          "label": "🌿 Nature",
+          "source": "https://www.futura-sciences.com/rss/actualites.xml",
+          "sources": [
+            "Futura Sciences",
+            "SciencePost"
+          ],
+          "items": [
+            {
+              "title": "Et si l'on terminait l'année en beauté ? Ces images nous rappellent à quel point notre planète est extraordinaire",
+              "link": "https://www.futura-sciences.com/planete/actualites/escales-si-on-terminait-annee-beaute-ces-images-nous-rappellent-point-notre-planete-extraordinaire-139607/#xtor%3DRSS-8",
+              "published": "Sun, 13 Dec 2026 21:00:00 +0100",
+              "image": "https://cdn8.futura-sciences.com/buildsv6/images/wide1920/a/8/a/a8a7552a62_50263853_orage-croatier.jpg",
+              "source": "Futura Sciences"
+            },
+            {
+              "title": "À 36 ans, Jonathan Stokes veut faire de l’intelligence artificielle une arme décisive contre l’une des grandes menaces sanitaires de notre siècle",
+              "link": "https://www.futura-sciences.com/sciences/actualites/batisseurs-demain-36-ans-jonathan-stokes-veut-faire-intelligence-artificielle-arme-decisive-grandes-menaces-sanitaires-notre-siecle-138488/#xtor%3DRSS-8",
+              "published": "Sun, 13 Dec 2026 20:18:59 +0100",
+              "image": "https://cdn8.futura-sciences.com/buildsv6/images/wide1920/2/f/c/2fc9e31760_50264689_jonathan-stokes.jpg",
+              "source": "Futura Sciences"
+            },
+            {
+              "title": "Des chercheurs ont trouvé en Chine des dents qui ne ressemblent à aucun humain connu",
+              "link": "https://sciencepost.fr/des-chercheurs-ont-trouve-en-chine-des-dents-qui-ne-ressemblent-a-aucun-humain-connu/",
+              "published": "Sun, 13 Dec 2026 16:19:00 +0000",
+              "image": "https://sciencepost.fr/wp-content/uploads/2026/11/des-chercheurs-ont-trouve-en-chine-des-dents-qui-ne-ressemblent-a-aucun-humain-connu-featured-1796043854.png",
+              "source": "SciencePost"
+            }
+          ]
+        },
+        "sante": {
+          "label": "🏥 Santé",
+          "source": "https://www.sciencesetavenir.fr/sante/rss.xml",
+          "sources": [
+            "Sciences et Avenir",
+            "Santé Magazine"
+          ],
+          "items": [
+            {
+              "title": "Arthrose de la hanche : où a-t-on mal exactement ?",
+              "link": "https://www.santemagazine.fr/sante/maladies/maladies-des-os-et-des-articulations/arthrose-de-la-hanche-ou-a-t-on-mal-exactement-1162112",
+              "published": "Sun, 13 Dec 2026 17:00:00 +0100",
+              "image": "https://i-sam.unimedias.fr/2026/11/25/douleur-arthrose-de-la-hanche-ou-a-t-on-mal.jpg?auto=format%2Ccompress&crop=faces&cs=tinysrgb&fit=max&ixlib=php-4.1.0&w=1500",
+              "source": "Santé Magazine"
+            },
+            {
+              "title": "Vivre avec un organe de porc : un pari scientifique encore loin d'être gagné",
+              "link": "https://www.sciencesetavenir.fr/sante/vivre-avec-un-organe-de-cochon_196552?xtor=RSS-16",
+              "published": "Sun, 13 Dec 2026 09:00:00 +0000",
+              "image": "https://www.sciencesetavenir.fr/assets/img/2026/11/05/cover-r4x3w1200-6b084277bc9a4-ar-1746987-tf-68278625-1-normal-jpg.jpg",
+              "source": "Sciences et Avenir"
+            },
+            {
+              "title": "L'humidité aggrave-t-elle vraiment vos douleurs articulaires ?",
+              "link": "https://www.santemagazine.fr/sante/maladies/maladies-des-os-et-des-articulations/lhumidite-aggrave-t-elle-vraiment-vos-douleurs-articulaires-1163025",
+              "published": "Sat, 12 Dec 2026 08:00:00 +0100",
+              "image": "https://i-sam.unimedias.fr/2026/12/02/humidite-arthrose-douleur.jpg?auto=format%2Ccompress&crop=faces&cs=tinysrgb&fit=max&ixlib=php-4.1.0&w=1500",
+              "source": "Santé Magazine"
+            }
+          ]
+        },
+        "sport": {
+          "label": "⚽ Sport",
+          "source": "https://www.lemonde.fr/sport/rss_full.xml",
+          "sources": [
+            "Le Monde Sport",
+            "France 24 Sport"
+          ],
+          "items": [
+            {
+              "title": "A l’Euro féminin de handball, les Bleues subissent leur première défaite du tournoi contre l’Allemagne",
+              "link": "https://www.lemonde.fr/sport/article/2026/12/13/a-l-euro-feminin-de-handball-les-bleues-subissent-leur-premiere-defaite-du-tournoi-contre-l-allemagne_6821414_3242.html",
+              "published": "Sun, 13 Dec 2026 20:12:07 +0100",
+              "image": "https://img.lemde.fr/2026/12/13/291/0/3497/1748/644/322/60/0/5368db4_ftp-1-vazgqcsxe6tt-afp-e2e7324.jpg",
+              "source": "Le Monde Sport"
+            },
+            {
+              "title": "Et si on leur offrait un moment plutôt qu’un objet ? Huit cadeaux immatériels pour enfants et ados",
+              "link": "https://www.lemonde.fr/intimites/article/2026/12/13/et-si-on-leur-offrait-un-moment-plutot-qu-un-objet-huit-cadeaux-immateriels-pour-enfants-et-ados_6821392_6190330.html",
+              "published": "Sun, 13 Dec 2026 16:00:01 +0100",
+              "image": "https://img.lemde.fr/2026/12/04/0/0/1594/797/644/322/60/0/f6976b0_upload-1-dvzar9xa9bys-potted-potter-in-french-6711.jpg",
+              "source": "Le Monde Sport"
+            },
+            {
+              "title": "Première ligue féminine : tombeur du PSG, l'Olympique lyonnais sacré pour la 18e fois",
+              "link": "https://www.france24.com/fr/info-en-continu/20250516-premi%C3%A8re-ligue-f%C3%A9minine-vainqueur-du-psg-lyon-sacr%C3%A9-pour-la-18e-fois",
+              "published": "Fri, 16 May 2025 21:21:14 GMT",
+              "image": "https://s.france24.com/media/display/b1c71520-329b-11f0-9d00-005056a97e36/w:1024/p:16x9/9a7a369e319c11937c3612417f992c5273b80291.jpg",
+              "source": "France 24 Sport"
+            }
+          ]
+        }
+      }
+    },
     "2026-12-12": {
       "updated_at": "2026-12-12T21:10:30Z",
       "themes": {

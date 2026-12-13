@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T21:10:31Z",
+  "updated_at": "2026-12-13T20:30:57Z",
   "sources": [
     "Google Trends FR (recherches)",
     "Google News FR (une)",
@@ -11,18 +11,34 @@
   "words": [
     {
       "word": "france",
+      "count": 11
+    },
+    {
+      "word": "david",
       "count": 10
     },
     {
-      "word": "serbie",
+      "word": "jean",
+      "count": 10
+    },
+    {
+      "word": "lisnard",
+      "count": 9
+    },
+    {
+      "word": "miss",
       "count": 8
     },
     {
-      "word": "puigdemont",
+      "word": "explosion",
       "count": 7
     },
     {
-      "word": "carles",
+      "word": "figaro",
+      "count": 6
+    },
+    {
+      "word": "meeting",
       "count": 6
     },
     {
@@ -30,87 +46,55 @@
       "count": 6
     },
     {
-      "word": "mort",
+      "word": "serbie",
       "count": 6
+    },
+    {
+      "word": "homme",
+      "count": 5
+    },
+    {
+      "word": "marine",
+      "count": 5
+    },
+    {
+      "word": "mort",
+      "count": 5
+    },
+    {
+      "word": "paris",
+      "count": 5
+    },
+    {
+      "word": "pourquoi",
+      "count": 5
     },
     {
       "word": "présidentielle",
-      "count": 6
-    },
-    {
-      "word": "curie",
       "count": 5
     },
     {
-      "word": "décembre",
-      "count": 5
-    },
-    {
-      "word": "jean",
-      "count": 5
-    },
-    {
-      "word": "morts",
-      "count": 5
-    },
-    {
-      "word": "retour",
-      "count": 5
-    },
-    {
-      "word": "sait",
-      "count": 5
-    },
-    {
-      "word": "usine",
-      "count": 5
-    },
-    {
-      "word": "budget",
+      "word": "biathlon",
       "count": 4
     },
     {
-      "word": "catalogne",
+      "word": "campagne",
       "count": 4
     },
     {
-      "word": "contre",
+      "word": "emmanuel",
       "count": 4
     },
     {
-      "word": "espagne",
+      "word": "grand",
       "count": 4
     },
     {
-      "word": "explosifs",
+      "word": "macron",
       "count": 4
     },
     {
-      "word": "guerre",
-      "count": 4
-    },
-    {
-      "word": "kolinka",
-      "count": 4
-    },
-    {
-      "word": "lisnard",
-      "count": 4
-    },
-    {
-      "word": "michel",
-      "count": 4
-    },
-    {
-      "word": "ministre",
-      "count": 4
-    },
-    {
-      "word": "miss",
-      "count": 4
-    },
-    {
-      "word": "noël",
+      "word": "premier",
       "count": 4
     },
     {
@@ -118,15 +102,31 @@
       "count": 4
     },
     {
-      "word": "unis",
-      "count": 4
-    },
-    {
-      "word": "annonce",
+      "word": "accord",
       "count": 3
     },
     {
-      "word": "arrivée",
+      "word": "acteur",
+      "count": 3
+    },
+    {
+      "word": "appelle",
+      "count": 3
+    },
+    {
+      "word": "archevêque",
+      "count": 3
+    },
+    {
+      "word": "bornand",
+      "count": 3
+    },
+    {
+      "word": "centaines",
+      "count": 3
+    },
+    {
+      "word": "contre",
       "count": 3
     }
   ]
