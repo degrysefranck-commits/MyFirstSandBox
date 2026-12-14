@@ -1,132 +1,131 @@
 {
-  "updated_at": "2026-12-13T20:30:57Z",
+  "updated_at": "2026-12-14T23:43:17Z",
   "sources": [
     "Google Trends FR (recherches)",
     "Google News FR (une)",
     "France 24 (une)",
-    "France Info (une)",
     "Le Monde (une)",
     "Wikipedia FR (top consultations)"
   ],
   "words": [
     {
       "word": "france",
-      "count": 11
-    },
-    {
-      "word": "david",
-      "count": 10
-    },
-    {
-      "word": "jean",
-      "count": 10
-    },
-    {
-      "word": "lisnard",
-      "count": 9
-    },
-    {
-      "word": "miss",
       "count": 8
     },
     {
-      "word": "explosion",
+      "word": "miss",
       "count": 7
     },
     {
-      "word": "figaro",
-      "count": 6
+      "word": "ukraine",
+      "count": 7
     },
     {
-      "word": "meeting",
-      "count": 6
+      "word": "amazonie",
+      "count": 5
+    },
+    {
+      "word": "direct",
+      "count": 5
+    },
+    {
+      "word": "film",
+      "count": 5
+    },
+    {
+      "word": "jean",
+      "count": 5
+    },
+    {
+      "word": "poutine",
+      "count": 5
+    },
+    {
+      "word": "raoni",
+      "count": 5
+    },
+    {
+      "word": "sommet",
+      "count": 5
+    },
+    {
+      "word": "chef",
+      "count": 4
+    },
+    {
+      "word": "dune",
+      "count": 4
+    },
+    {
+      "word": "figaro",
+      "count": 4
+    },
+    {
+      "word": "française",
+      "count": 4
+    },
+    {
+      "word": "kolinka",
+      "count": 4
+    },
+    {
+      "word": "miami",
+      "count": 4
+    },
+    {
+      "word": "minutes",
+      "count": 4
     },
     {
       "word": "monde",
-      "count": 6
-    },
-    {
-      "word": "serbie",
-      "count": 6
-    },
-    {
-      "word": "homme",
-      "count": 5
-    },
-    {
-      "word": "marine",
-      "count": 5
+      "count": 4
     },
     {
       "word": "mort",
-      "count": 5
-    },
-    {
-      "word": "paris",
-      "count": 5
-    },
-    {
-      "word": "pourquoi",
-      "count": 5
-    },
-    {
-      "word": "présidentielle",
-      "count": 5
-    },
-    {
-      "word": "biathlon",
       "count": 4
     },
     {
-      "word": "campagne",
+      "word": "national",
       "count": 4
     },
     {
-      "word": "emmanuel",
+      "word": "parisien",
       "count": 4
     },
     {
-      "word": "grand",
+      "word": "vladimir",
       "count": 4
     },
     {
-      "word": "macron",
-      "count": 4
-    },
-    {
-      "word": "premier",
-      "count": 4
-    },
-    {
-      "word": "trois",
-      "count": 4
-    },
-    {
-      "word": "accord",
+      "word": "arcom",
       "count": 3
     },
     {
-      "word": "acteur",
+      "word": "autour",
       "count": 3
     },
     {
-      "word": "appelle",
+      "word": "brésil",
       "count": 3
     },
     {
-      "word": "archevêque",
+      "word": "cnews",
       "count": 3
     },
     {
-      "word": "bornand",
+      "word": "david",
       "count": 3
     },
     {
-      "word": "centaines",
+      "word": "décédé",
       "count": 3
     },
     {
-      "word": "contre",
+      "word": "défenseur",
+      "count": 3
+    },
+    {
+      "word": "europe",
       "count": 3
     }
   ]
