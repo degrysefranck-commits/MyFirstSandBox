@@ -1,43 +1,68 @@
 {
-  "updated_at": "2026-12-16T01:40:53Z",
+  "updated_at": "2026-12-16T16:24:54Z",
   "sources": [
     "Google Trends FR (recherches)",
     "Google News FR (une)",
     "France 24 (une)",
     "France Info (une)",
-    "Le Monde (une)"
+    "Le Monde (une)",
+    "Wikipedia FR (top consultations)"
   ],
   "words": [
     {
-      "word": "ukraine",
-      "count": 12
+      "word": "présidentielle",
+      "count": 10
     },
     {
-      "word": "contre",
+      "word": "france",
       "count": 9
     },
     {
       "word": "guerre",
-      "count": 9
-    },
-    {
-      "word": "trump",
       "count": 8
     },
     {
-      "word": "donald",
+      "word": "contre",
+      "count": 7
+    },
+    {
+      "word": "dune",
+      "count": 7
+    },
+    {
+      "word": "kolinka",
+      "count": 7
+    },
+    {
+      "word": "marine",
+      "count": 7
+    },
+    {
+      "word": "pen",
+      "count": 7
+    },
+    {
+      "word": "monde",
       "count": 6
     },
     {
-      "word": "prisonniers",
+      "word": "ukraine",
       "count": 6
     },
     {
-      "word": "présidentielle",
-      "count": 6
+      "word": "budget",
+      "count": 5
     },
     {
-      "word": "appelle",
+      "word": "deux",
+      "count": 5
+    },
+    {
+      "word": "décembre",
+      "count": 5
+    },
+    {
+      "word": "français",
       "count": 5
     },
     {
@@ -45,87 +70,63 @@
       "count": 5
     },
     {
-      "word": "hommage",
-      "count": 5
-    },
-    {
-      "word": "kolinka",
-      "count": 5
-    },
-    {
-      "word": "macron",
-      "count": 5
-    },
-    {
-      "word": "noël",
-      "count": 5
-    },
-    {
-      "word": "échange",
-      "count": 5
-    },
-    {
-      "word": "deux",
+      "word": "appel",
       "count": 4
     },
     {
-      "word": "début",
+      "word": "avengers",
       "count": 4
     },
     {
-      "word": "emmanuel",
+      "word": "bfm",
       "count": 4
     },
     {
-      "word": "euros",
+      "word": "cour",
       "count": 4
     },
     {
-      "word": "face",
+      "word": "film",
       "count": 4
     },
     {
-      "word": "finale",
+      "word": "gouvernement",
       "count": 4
     },
     {
-      "word": "mort",
+      "word": "hybride",
       "count": 4
     },
     {
-      "word": "national",
+      "word": "olivier",
       "count": 4
     },
     {
-      "word": "parlement",
+      "word": "première",
       "count": 4
     },
     {
-      "word": "anhalt",
+      "word": "roman",
+      "count": 4
+    },
+    {
+      "word": "stellantis",
+      "count": 4
+    },
+    {
+      "word": "bourse",
       "count": 3
     },
     {
-      "word": "artificielle",
+      "word": "coupe",
       "count": 3
     },
     {
-      "word": "conférence",
+      "word": "david",
       "count": 3
     },
     {
-      "word": "direct",
-      "count": 3
-    },
-    {
-      "word": "déclaration",
-      "count": 3
-    },
-    {
-      "word": "europe",
-      "count": 3
-    },
-    {
-      "word": "européen",
+      "word": "demande",
       "count": 3
     }
   ]
