@@ -1,5 +1,291 @@
 {
   "days": {
+    "2026-12-17": {
+      "updated_at": "2026-12-17T11:59:37Z",
+      "themes": {
+        "art": {
+          "label": "🎨 Art",
+          "source": "https://www.beauxarts.com/feed/",
+          "sources": [
+            "Beaux Arts",
+            "Connaissance des Arts"
+          ],
+          "items": [
+            {
+              "title": "Le merveilleux palais de l’Alhambra se raconte dans une exposition immersive à l’Institut du monde arabe",
+              "link": "https://www.beauxarts.com/expos/le-merveilleux-palais-de-lalhambra-se-raconte-dans-une-exposition-immersive-a-linstitut-du-monde-arabe/",
+              "published": "Thu, 17 Dec 2026 09:00:58 +0000",
+              "image": "https://media.beauxarts.com/uploads/2026/12/unewebhemis_4717151-1300x975.jpg",
+              "source": "Beaux Arts"
+            },
+            {
+              "title": "À Paris, une exposition gratuite révèle les années parisiennes méconnues d’Ellsworth Kelly, entre Mondrian et Sophie Taeuber-Arp",
+              "link": "https://www.connaissancedesarts.com/marche-art/galeries/a-paris-une-exposition-gratuite-revele-les-annees-parisiennes-meconnues-dellsworth-kelly-entre-mondrian-et-sophie-taeuber-arp-11219631/",
+              "published": "Thu, 17 Dec 2026 08:18:58 +0000",
+              "image": "https://www.connaissancedesarts.com/wp-content/thumbnails/uploads/2026/12/cdadec26_kelly_1-tt-width-653-height-426-fill-0-crop-0-bgcolor-eeeeee.jpg",
+              "source": "Connaissance des Arts"
+            },
+            {
+              "title": "10 superbes films d’animation à voir sur les plateformes pendant les fêtes",
+              "link": "https://www.beauxarts.com/lifestyle/10-superbes-films-danimation-a-voir-sur-les-plateformes-pendant-les-fetes/",
+              "published": "Thu, 17 Dec 2026 06:00:48 +0000",
+              "image": "https://media.beauxarts.com/uploads/2026/12/webles-enfants-loups-ame-et-yuki-christophel_photo_bf.les_enfants_loups_ame_er_yuki_2012_010-e1797498094149.jpg",
+              "source": "Beaux Arts"
+            }
+          ]
+        },
+        "auto": {
+          "label": "🚗 Auto",
+          "source": "https://www.autoplus.fr/rss",
+          "sources": [
+            "Auto Plus",
+            "Auto Moto"
+          ],
+          "items": [
+            {
+              "title": "Porsche retrouve vingt ans plus tard le garçon qui rêvait de posséder une 911 dans une publicité culte",
+              "link": "https://www.autoplus.fr/actualite/insolite/porsche-retrouve-vingt-ans-plus-tard-le-garcon-qui-revait-de-posseder-une-911-dans-une-publicite-culte-1481617.html?utm_source=rss_feed&utm_medium=link&utm_campaign=unknown",
+              "published": "Thu, 17 Dec 2026 11:45:26 +0000",
+              "image": "https://www.autoplus.fr/wp-content/uploads/autoplus/2026/12/captura-de-pantalla-2026-12-16-a-las-12.06.57.png",
+              "source": "Auto Plus"
+            },
+            {
+              "title": "57 % des Français interrogés s'attendent à perdre du pouvoir d'achat automobile",
+              "link": "https://www.autoplus.fr/actualite/pouvoir-achat-automobile-etude-simon-kucher-1481658.html?utm_source=rss_feed&utm_medium=link&utm_campaign=unknown",
+              "published": "Thu, 17 Dec 2026 11:30:29 +0000",
+              "image": "https://www.autoplus.fr/wp-content/uploads/autoplus/2026/12/credit-voiture-hybride-quelle-banque-choisir-pour-financer-s.jpg",
+              "source": "Auto Plus"
+            },
+            {
+              "title": "+14 centimes, pourquoi le prix du diesel pourrait grimper dès janvier ?",
+              "link": "https://www.auto-moto.com/carburant/pourquoi-diesel-hausse-88965",
+              "published": "Thu, 17 Dec 2026 12:02:00 +0100",
+              "image": "https://photos.auto-moto.com/32/2026/12/photo_article/88965/394016/1200-L-plus14-centimes-pourquoi-le-prix-du-diesel-pourrait-grimper-ds-janvier.jpg",
+              "source": "Auto Moto"
+            }
+          ]
+        },
+        "culture": {
+          "label": "🎭 Culture",
+          "source": "https://www.lemonde.fr/culture/rss_full.xml",
+          "sources": [
+            "Le Monde Culture",
+            "France 24 Culture"
+          ],
+          "items": [
+            {
+              "title": "Netflix sort de l’ombre un trésor : le journal intime et les partitions d’Adèle Hugo, fille de Victor Hugo",
+              "link": "https://www.lemonde.fr/culture/article/2026/12/17/patrimoine-le-fonds-adele-hugo-sort-de-l-ombre-avec-l-aide-de-netflix_6822531_3246.html",
+              "published": "Thu, 17 Dec 2026 12:00:03 +0100",
+              "image": "https://img.lemde.fr/2026/12/16/696/748/3637/1819/644/322/60/0/af10fbc_upload-1-dacigv8m90vx-ade-le-hugo-fille-les-yeux-baisse-s.jpg",
+              "source": "Le Monde Culture"
+            },
+            {
+              "title": "France Télévisions : malgré un budget bouclé in extremis, le personnel est appelé à se mettre en grève jeudi",
+              "link": "https://www.lemonde.fr/actualite-medias/article/2026/12/16/france-televisions-malgre-un-budget-boucle-in-extremis-les-personnels-sont-appeles-a-se-mettre-en-greve-jeudi-17-decembre_6822274_3236.html",
+              "published": "Wed, 16 Dec 2026 21:00:12 +0100",
+              "image": "https://img.lemde.fr/2026/12/16/530/0/8192/4096/644/322/60/0/34d7de0_upload-1-kgjmlz3aiyed-afp-20250313-37289gv-v6-highres-francemediatelevision.jpg",
+              "source": "Le Monde Culture"
+            },
+            {
+              "title": "Timothée Chalamet en tyran et Zendaya en rebelle trahie dans le 3e et ultime volet de \"Dune\"",
+              "link": "https://www.france24.com/fr/%C3%A9missions/%C3%A0-l-affiche/20261216-timoth%C3%A9e-chalamet-en-tyran-et-zendaya-en-rebelle-trahie-dans-le-troisi%C3%A8me-et-ultime-volet-de-dune",
+              "published": "Wed, 16 Dec 2026 16:04:26 GMT",
+              "image": "https://s.france24.com/media/display/d22d66aa-f95c-11f1-abfd-93f4f5b28d02/w:1024/p:16x9/capture-aecefbef.jpg",
+              "source": "France 24 Culture"
+            }
+          ]
+        },
+        "high-tech": {
+          "label": "💻 High-tech",
+          "source": "https://www.numerama.com/feed/",
+          "sources": [
+            "Numerama",
+            "01net",
+            "Presse Citron"
+          ],
+          "items": [
+            {
+              "title": "Google corrige 236 failles de sécurité Chrome, dont 22 critiques : mettez vite à jour votre navigateur",
+              "link": "https://www.01net.com/actualites/google-corrige-236-failles-de-securite-chrome-dont-22-critiques-mettez-vite-a-jour-votre-navigateur.html",
+              "published": "Thu, 17 Dec 2026 11:33:49 +0000",
+              "image": "https://www.01net.com/app/uploads/2026/01/google-Chrome-1344x896.jpg",
+              "source": "01net"
+            },
+            {
+              "title": "L’Europe ne peut plus dépendre d’Elon Musk : voici sa constellation militaire qui va concurrencer Starshield",
+              "link": "https://www.presse-citron.net/leurope-ne-peut-plus-dependre-delon-musk-voici-sa-constellation-militaire-qui-va-concurrencer-starshield/",
+              "published": "Thu, 17 Dec 2026 11:30:29 +0000",
+              "image": "https://www.presse-citron.net/app/uploads/2026/12/europe-iris2-880x587.jpg",
+              "source": "Presse Citron"
+            },
+            {
+              "title": "Oubliez la Porsche Taycan, la Denza Z Racing de BYD pulvérise le record au Nürburgring",
+              "link": "https://www.numerama.com/vroom/2403341-oubliez-la-porsche-taycan-la-denza-z-racing-de-byd-pulverise-le-record-au-nurburgring.html",
+              "published": "Thu, 17 Dec 2026 11:30:00 +0000",
+              "image": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/denza-z-racing-nurburgring-5.jpg?resize=1200,675&key=a3659a60",
+              "source": "Numerama"
+            }
+          ]
+        },
+        "ia": {
+          "label": "🤖 IA",
+          "source": "https://www.actuia.com/feed/",
+          "sources": [
+            "ActuIA",
+            "Numerama IA",
+            "01net IA"
+          ],
+          "items": [
+            {
+              "title": "Meta déploie Muse sur ses lunettes connectées… mais la France est étrangement bloquée",
+              "link": "https://www.numerama.com/tech/2403453-meta-deploie-muse-sur-ses-lunettes-connectees-mais-la-france-est-etrangement-bloquee.html",
+              "published": "Thu, 17 Dec 2026 11:19:04 +0000",
+              "image": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2025/05/meta-orion-meta-ray-ban.jpg?resize=1200,675&key=cc7f3759",
+              "source": "Numerama IA"
+            },
+            {
+              "title": "Voltalis simule sur la plateforme de NVIDIA des centres d'IA qui ralentissent quand le réseau sature",
+              "link": "https://www.actuia.com/actualite/voltalis-simule-sur-la-plateforme-de-nvidia-des-centres-dia-qui-ralentissent-quand-le-reseau-sature/",
+              "published": "Thu, 17 Dec 2026 08:42:00 +0000",
+              "image": "https://www.actuia.com/storage/uploads/generated/11750-kx8whfmz-1200.jpg",
+              "source": "ActuIA"
+            },
+            {
+              "title": "Le modèle Dust 9B de Sandflow génère des objets 3D modifiables en écrivant leur code",
+              "link": "https://www.actuia.com/actualite/le-modele-dust-9b-de-sandflow-genere-des-objets-3d-modifiables-en-ecrivant-leur-code/",
+              "published": "Wed, 16 Dec 2026 17:12:00 +0000",
+              "image": "https://www.actuia.com/storage/uploads/generated/11748-hxshw3pe-1200.jpg",
+              "source": "ActuIA"
+            }
+          ]
+        },
+        "monde": {
+          "label": "🌍 Monde",
+          "source": "https://www.france24.com/fr/monde/rss",
+          "sources": [
+            "France 24 Monde",
+            "Le Monde International"
+          ],
+          "items": [
+            {
+              "title": "« Tous mes amis ont émigré » : en Albanie, la fuite des cerveaux accélère le déclin de la population",
+              "link": "https://www.lemonde.fr/international/article/2026/12/17/tous-mes-amis-ont-emigre-en-albanie-la-fuite-des-cerveaux-accelere-le-declin-de-la-population_6822536_3210.html",
+              "published": "Thu, 17 Dec 2026 12:30:13 +0100",
+              "image": "https://img.lemde.fr/2026/12/16/155/0/5111/2555/644/322/60/0/fe0d663_upload-1-phvr5wohaklm-ilir-tsouko-pour-le-monde-03.jpg",
+              "source": "Le Monde International"
+            },
+            {
+              "title": "JOJ Dakar 2026 : des centaines de collaborateurs du COJOJ réclament leurs salaires",
+              "link": "https://www.france24.com/fr/vid%C3%A9o/20261217-joj-dakar-2026-des-centaines-de-collaborateurs-du-cojoj-r%C3%A9clament-leurs-salaires",
+              "published": "Thu, 17 Dec 2026 11:14:27 GMT",
+              "image": "https://s.france24.com/media/display/ae0f6898-fa08-11f1-89e5-b345180e84f4/w:1024/p:16x9/Couv-JOJ-2026-Impay%C3%A9s.jpg",
+              "source": "France 24 Monde"
+            },
+            {
+              "title": "TikTok : la Commission européenne inflige une amende record de 1,91 milliard d’euros pour sa « conception addictive »",
+              "link": "https://www.lemonde.fr/pixels/article/2026/12/17/la-commission-europeenne-inflige-a-tiktok-une-amende-record-de-1-91-milliard-d-euros_6822530_4408996.html",
+              "published": "Thu, 17 Dec 2026 12:00:03 +0100",
+              "image": "https://img.lemde.fr/2024/12/09/1283/0/7686/3843/644/322/60/0/ef95e83_2024-12-09t143221z-680956707-rc2plbakw8e2-rtrmadp-3-usa-tiktok.JPG",
+              "source": "Le Monde International"
+            }
+          ]
+        },
+        "nature": {
+          "label": "🌿 Nature",
+          "source": "https://www.futura-sciences.com/rss/actualites.xml",
+          "sources": [
+            "Futura Sciences",
+            "SciencePost"
+          ],
+          "items": [
+            {
+              "title": "Préparer son bois de chauffage ou entretenir son terrain : cette tronçonneuse thermique de 62 cm³ mise sur un long guide de 50 cm",
+              "link": "https://www.futura-sciences.com/conso/bons-plans/guides-jardin-preparer-son-bois-chauffage-entretenir-son-terrain-cette-tronconneuse-thermique-62-cm3-mise-long-guide-50-cm-12186/#xtor%3DRSS-8",
+              "published": "Thu, 17 Dec 2026 12:30:05 +0100",
+              "image": "https://cdn8.futura-sciences.com/buildsv6/images/wide1920/c/9/4/c94c807994_50264936_tronconneuse-vevor.jpg",
+              "source": "Futura Sciences"
+            },
+            {
+              "title": "On le croirait creusé par une machine : ce trou photographié sur Mars en 2017 pourrait avoir une origine surprenante",
+              "link": "https://www.futura-sciences.com/sciences/actualites/mars-on-croirait-creuse-machine-ce-trou-photographie-mars-2017-pourrait-avoir-origine-surprenante-140249/#xtor%3DRSS-8",
+              "published": "Thu, 17 Dec 2026 12:27:07 +0100",
+              "image": "https://cdn8.futura-sciences.com/buildsv6/images/wide1920/c/9/2/c92b330333_50264934_trou-pole-sud-mars.jpg",
+              "source": "Futura Sciences"
+            },
+            {
+              "title": "À Perge, des archéologues ont exhumé à 3 mètres sous terre une femme de marbre de 1,74 mètre",
+              "link": "https://sciencepost.fr/a-perge-des-archeologues-ont-exhume-a-3-metres-sous-terre-une-femme-de-marbre-de-174-metre/",
+              "published": "Thu, 17 Dec 2026 06:10:00 +0000",
+              "image": "https://sciencepost.fr/wp-content/uploads/2026/12/a-perge-des-archeologues-ont-exhume-a-3-metres-sous-terre-une-femme-de-marbre-de-174-metre-featured-1796216770.jpg",
+              "source": "SciencePost"
+            }
+          ]
+        },
+        "sante": {
+          "label": "🏥 Santé",
+          "source": "https://www.sciencesetavenir.fr/sante/rss.xml",
+          "sources": [
+            "Sciences et Avenir",
+            "Santé Magazine"
+          ],
+          "items": [
+            {
+              "title": "L’infertilité masculine peut cacher des problèmes de santé plus graves",
+              "link": "https://www.sciencesetavenir.fr/sante/l-infertilite-masculine-peut-cacher-des-problemes-de-sante-plus-graves_196879?xtor=RSS-16",
+              "published": "Thu, 17 Dec 2026 08:58:26 +0000",
+              "image": "https://www.sciencesetavenir.fr/assets/img/2026/12/16/cover-r4x3w1200-6b22ae4c1a0fa-afp-20120907-20120101-35918-v1-highres-chinaspermbankscallsformoredeposits.jpg",
+              "source": "Sciences et Avenir"
+            },
+            {
+              "title": "Comment arrêter de culpabiliser pour tout ?",
+              "link": "https://www.santemagazine.fr/psycho-sexo/psycho/comment-arreter-de-culpabiliser-pour-tout-173106",
+              "published": "Thu, 17 Dec 2026 08:09:40 +0100",
+              "image": "https://i-sam.unimedias.fr/2026/12/17/arreter-sentir-coupable.jpg?auto=format%2Ccompress&crop=faces&cs=tinysrgb&fit=max&ixlib=php-4.1.0&w=1500",
+              "source": "Santé Magazine"
+            },
+            {
+              "title": "Douleurs aux doigts la nuit : est-ce un signe d'arthrose ?",
+              "link": "https://www.santemagazine.fr/sante/maladies/maladies-des-os-et-des-articulations/douleurs-aux-doigts-la-nuit-est-ce-un-signe-darthrose-1162118",
+              "published": "Thu, 17 Dec 2026 08:00:00 +0100",
+              "image": "https://i-sam.unimedias.fr/2026/11/25/arthrose-doigts-douleurs-la-nuit.jpg?auto=format%2Ccompress&crop=faces&cs=tinysrgb&fit=max&ixlib=php-4.1.0&w=1500",
+              "source": "Santé Magazine"
+            }
+          ]
+        },
+        "sport": {
+          "label": "⚽ Sport",
+          "source": "https://www.lemonde.fr/sport/rss_full.xml",
+          "sources": [
+            "Le Monde Sport",
+            "France 24 Sport"
+          ],
+          "items": [
+            {
+              "title": "Les dirigeants de la LFP auditionnés par le Sénat sur les conditions de l’appel d’offres remporté par BeIN Sports",
+              "link": "https://www.lemonde.fr/sport/article/2026/12/17/les-dirigeants-de-la-lfp-auditionnes-par-le-senat-sur-les-conditions-de-l-appel-d-offres-remporte-par-bein-sports_6822503_3242.html",
+              "published": "Thu, 17 Dec 2026 06:00:20 +0100",
+              "image": "https://img.lemde.fr/2026/12/03/310/0/8256/4128/644/322/60/0/8819a02_ftp-1-dw0zqihfkl39-afp-d9e33ke.jpg",
+              "source": "Le Monde Sport"
+            },
+            {
+              "title": "Le PSG remporte sa deuxième Coupe intercontinentale et étoffe un peu plus sa collection de trophées",
+              "link": "https://www.lemonde.fr/sport/article/2026/12/16/le-psg-remporte-sa-deuxieme-coupe-intercontinentale-et-etoffe-un-peu-plus-sa-collection-de-trophees_6822270_3242.html",
+              "published": "Wed, 16 Dec 2026 20:10:34 +0100",
+              "image": "https://img.lemde.fr/2026/12/16/317/0/3808/1904/644/322/60/0/07ce590_ftp-1-di3uoxvwgjzv-afp-e2qf9l2.jpg",
+              "source": "Le Monde Sport"
+            },
+            {
+              "title": "Première ligue féminine : tombeur du PSG, l'Olympique lyonnais sacré pour la 18e fois",
+              "link": "https://www.france24.com/fr/info-en-continu/20250516-premi%C3%A8re-ligue-f%C3%A9minine-vainqueur-du-psg-lyon-sacr%C3%A9-pour-la-18e-fois",
+              "published": "Fri, 16 May 2025 21:21:14 GMT",
+              "image": "https://s.france24.com/media/display/b1c71520-329b-11f0-9d00-005056a97e36/w:1024/p:16x9/9a7a369e319c11937c3612417f992c5273b80291.jpg",
+              "source": "France 24 Sport"
+            }
+          ]
+        }
+      }
+    },
     "2026-12-16": {
       "updated_at": "2026-12-16T16:24:53Z",
       "themes": {
@@ -8267,292 +8553,6 @@
               "link": "https://www.lemonde.fr/sport/article/2026/11/16/la-russe-mirra-andreeva-19-ans-triomphe-aux-masters-wta-face-a-l-ukrainienne-elina-svitolina_6811468_3242.html",
               "published": "Mon, 16 Nov 2026 06:38:25 +0100",
               "image": "https://img.lemde.fr/2026/11/16/191/0/3010/1505/644/322/60/0/50fa19d_ftp-1-6al234uz2ulc-2305306670.jpg",
-              "source": "Le Monde Sport"
-            },
-            {
-              "title": "Première ligue féminine : tombeur du PSG, l'Olympique lyonnais sacré pour la 18e fois",
-              "link": "https://www.france24.com/fr/info-en-continu/20250516-premi%C3%A8re-ligue-f%C3%A9minine-vainqueur-du-psg-lyon-sacr%C3%A9-pour-la-18e-fois",
-              "published": "Fri, 16 May 2025 21:21:14 GMT",
-              "image": "https://s.france24.com/media/display/b1c71520-329b-11f0-9d00-005056a97e36/w:1024/p:16x9/9a7a369e319c11937c3612417f992c5273b80291.jpg",
-              "source": "France 24 Sport"
-            }
-          ]
-        }
-      }
-    },
-    "2026-11-15": {
-      "updated_at": "2026-11-15T23:18:13Z",
-      "themes": {
-        "art": {
-          "label": "🎨 Art",
-          "source": "https://www.beauxarts.com/feed/",
-          "sources": [
-            "Beaux Arts",
-            "Connaissance des Arts"
-          ],
-          "items": [
-            {
-              "title": "« Mimi Cracra, c’est moi ! » : la BnF retrace les 60 ans de carrière la dessinatrice féministe Agnès Rosenstiehl",
-              "link": "https://www.beauxarts.com/expos/mimi-cracra-cest-moi-la-bnf-retrace-les-60-ans-de-carriere-la-dessinatrice-feministe-agnes-rosenstiehl/",
-              "published": "Sun, 15 Nov 2026 09:00:31 +0000",
-              "image": "https://media.beauxarts.com/uploads/2026/11/uneagnes-rosenstiehl_mimi-cracra_1ere-de-couverture--agnes-rosenstiehl-1300x975.jpg",
-              "source": "Beaux Arts"
-            },
-            {
-              "title": "Van Eyck, Renoir, Tapisserie de Bayeux : les 12 expositions à ne pas manquer à Londres cet hiver",
-              "link": "https://www.connaissancedesarts.com/arts-expositions/londres/van-eyck-renoir-tapisserie-de-bayeux-les-12-expositions-a-ne-pas-manquer-a-londres-cet-hiver-11218495/",
-              "published": "Sun, 15 Nov 2026 08:55:49 +0000",
-              "image": "https://www.connaissancedesarts.com/wp-content/thumbnails/uploads/2026/11/cda26_selection_expositions_londres_troop-tt-width-653-height-486-fill-0-crop-0-bgcolor-eeeeee.jpg",
-              "source": "Connaissance des Arts"
-            },
-            {
-              "title": "La recette d’art d’Alain Passard : un monument de navets",
-              "link": "https://www.beauxarts.com/lifestyle/la-recette-dart-dalain-passard-un-monument-de-navets/",
-              "published": "Sun, 15 Nov 2026 06:00:34 +0000",
-              "image": "https://media.beauxarts.com/uploads/2026/10/unereligieuse_3703-1300x975.jpg",
-              "source": "Beaux Arts"
-            }
-          ]
-        },
-        "auto": {
-          "label": "🚗 Auto",
-          "source": "https://www.autoplus.fr/rss",
-          "sources": [
-            "Auto Plus",
-            "Auto Moto"
-          ],
-          "items": [
-            {
-              "title": "F1 : Hadjar lâche une déclaration forte sur les nouvelles générations de pilotes",
-              "link": "https://sports.auto-moto.com/f1/actualite/f1-hadjar-lache-une-declaration-forte-sur-les-nouvelles-generations-de-pilotes-41765",
-              "published": "Sun, 15 Nov 2026 23:10:00 +0100",
-              "image": "https://static.wui.fr/28/2026/11/photo_article/41765/393285/1200-L-f1-hadjar-lche-une-dclaration-forte-sur-les-nouvelles-gnrations-de-pilotes.jpg",
-              "source": "Auto Moto"
-            },
-            {
-              "title": "F1 : Gasly pousse un coup de gueule et réclame des changements urgents",
-              "link": "https://sports.auto-moto.com/f1/actualite/f1-gasly-pousse-un-coup-de-gueule-et-reclame-des-changements-urgents-41760",
-              "published": "Sun, 15 Nov 2026 22:00:00 +0100",
-              "image": "https://static.wui.fr/28/2026/11/photo_article/41760/393284/1200-L-f1-gasly-pousse-un-coup-de-gueule-et-rclame-des-changements-urgents.jpg",
-              "source": "Auto Moto"
-            },
-            {
-              "title": "Dans les bouchons, il installe un faux gyrophare de police pour doubler tout le monde",
-              "link": "https://www.autoplus.fr/actualite/insolite/dans-les-bouchons-il-installe-un-faux-gyrophare-de-police-pour-doubler-tout-le-monde-1477118.html?utm_source=rss_feed&utm_medium=link&utm_campaign=unknown",
-              "published": "Sun, 15 Nov 2026 19:58:00 +0000",
-              "image": "https://sf1.autoplus.fr/wp-content/uploads/autoplus/2026/11/captura-de-pantalla-2026-11-15-a-las-19.19.50.png",
-              "source": "Auto Plus"
-            }
-          ]
-        },
-        "culture": {
-          "label": "🎭 Culture",
-          "source": "https://www.lemonde.fr/culture/rss_full.xml",
-          "sources": [
-            "Le Monde Culture",
-            "France 24 Culture"
-          ],
-          "items": [
-            {
-              "title": "« Georges Kars, un peintre du monde d’hier », sur France Culture : un documentaire audio sur les traces d’un artiste méconnu",
-              "link": "https://www.lemonde.fr/culture/article/2026/11/15/georges-kars-un-peintre-du-monde-d-hier-sur-france-culture-un-documentaire-audio-sur-les-traces-d-un-artiste-meconnu_6811035_3246.html",
-              "published": "Sun, 15 Nov 2026 17:30:03 +0100",
-              "image": "https://img.lemde.fr/2026/11/11/44/0/2369/1184/644/322/60/0/fdc0199_upload-1-klf6ypp8snj8-2-autoportrait.jpg",
-              "source": "Le Monde Culture"
-            },
-            {
-              "title": "Au cœur du plus vibrant foyer culturel de Pologne, Cracovie, ville à l’honneur du festival parisien Un week-end à l’Est",
-              "link": "https://www.lemonde.fr/livres/article/2026/11/15/au-c-ur-du-plus-vibrant-foyer-culturel-de-pologne-cracovie-ville-a-l-honneur-du-festival-parisien-un-week-end-a-l-est_6811031_3260.html",
-              "published": "Sun, 15 Nov 2026 17:00:15 +0100",
-              "image": "https://img.lemde.fr/2026/11/10/264/0/2500/1250/644/322/60/0/59639a1_upload-1-2ffnvddpkt0s-kofman-double-bind-c-bartek-warzecha-10.jpg",
-              "source": "Le Monde Culture"
-            },
-            {
-              "title": "\"GTA VI devrait décrire une Amérique en déclin tentant d'exister dans un monde qui a changé\"",
-              "link": "https://www.france24.com/fr/culture/20261115-gta-vi-jamais-autant-dire-societe-americaine-vicissitudes-jeux-video",
-              "published": "Sun, 15 Nov 2026 08:19:11 GMT",
-              "image": "https://s.france24.com/media/display/881bba86-dd36-11f1-a402-695cb59fade5/w:1024/p:16x9/Jason-and-Lucia-18.jpg",
-              "source": "France 24 Culture"
-            }
-          ]
-        },
-        "high-tech": {
-          "label": "💻 High-tech",
-          "source": "https://www.numerama.com/feed/",
-          "sources": [
-            "Numerama",
-            "01net",
-            "Presse Citron"
-          ],
-          "items": [
-            {
-              "title": "Avant la sortie de GTA 6, les joueurs de GTA 5 organisent une dernière balade à Los Santos",
-              "link": "https://www.numerama.com/pop-culture/2373859-avant-la-sortie-de-gta-6-les-joueurs-de-gta-5-organisent-une-derniere-balade-a-los-santos.html",
-              "published": "Sun, 15 Nov 2026 19:50:00 +0000",
-              "image": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/11/gta-online-2.png?resize=1200,675&key=fb37f524",
-              "source": "Numerama"
-            },
-            {
-              "title": "“Adieu la marge, bonjour les -67 %” : le Xiaomi Mix Flip passe au prix d’un smartphone lambda 😱",
-              "link": "https://www.01net.com/bons-plans/adieu-la-marge-bonjour-les-67-le-xiaomi-mix-flip-passe-au-prix-dun-smartphone-lambda.html",
-              "published": "Sun, 15 Nov 2026 18:17:22 +0000",
-              "image": "https://www.01net.com/app/uploads/2026/11/Xiaomi-Mix-Flip-1344x896.jpeg",
-              "source": "01net"
-            },
-            {
-              "title": "Streaming France Turquie : où regarder le match gratuitement en direct HD ? 🔴",
-              "link": "https://www.01net.com/bons-plans/streaming-france-turquie-ou-regarder-le-match-gratuitement-en-direct-hd.html",
-              "published": "Sun, 15 Nov 2026 18:10:48 +0000",
-              "image": "https://www.01net.com/app/uploads/2026/11/Streaming-gratuit-France-Turquie-1344x896.jpeg",
-              "source": "01net"
-            }
-          ]
-        },
-        "ia": {
-          "label": "🤖 IA",
-          "source": "https://www.actuia.com/feed/",
-          "sources": [
-            "ActuIA",
-            "Numerama IA",
-            "01net IA"
-          ],
-          "items": [
-            {
-              "title": "Un avion que vous n’entendez pas peut révéler où vous avez tourné une vidéo",
-              "link": "https://www.01net.com/actualites/un-avion-que-vous-nentendez-pas-peut-reveler-ou-vous-avez-tourne-une-video.html",
-              "published": "Sun, 15 Nov 2026 15:13:45 +0000",
-              "image": "https://www.01net.com/app/uploads/2026/07/avion-vol-1344x896.jpg",
-              "source": "01net IA"
-            },
-            {
-              "title": "1 h 30 de plus par jour : l’IA devait vous faire gagner du temps, mais ce n’est finalement pas le cas",
-              "link": "https://www.01net.com/actualites/1-h-30-de-plus-par-jour-lia-devait-vous-faire-gagner-du-temps-mais-ce-nest-finalement-pas-le-cas.html",
-              "published": "Sun, 15 Nov 2026 12:13:41 +0000",
-              "image": "https://www.01net.com/app/uploads/2026/11/Canva1920_1280-22-1344x896.jpg",
-              "source": "01net IA"
-            },
-            {
-              "title": "J’ai laissé Gemini me coacher pour mon premier marathon : il m’a menti avec aplomb",
-              "link": "https://www.numerama.com/tech/2372409-jai-laisse-gemini-me-coacher-pour-mon-premier-marathon-il-ma-menti-avec-aplomb.html",
-              "published": "Sat, 14 Nov 2026 13:03:00 +0000",
-              "image": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/11/sans-titre-4-1.png?resize=1200,675&key=59620fc6",
-              "source": "Numerama IA"
-            }
-          ]
-        },
-        "monde": {
-          "label": "🌍 Monde",
-          "source": "https://www.france24.com/fr/monde/rss",
-          "sources": [
-            "France 24 Monde",
-            "Le Monde International"
-          ],
-          "items": [
-            {
-              "title": "Alpinisme : l'expédition du Jannu Est, \"un tournant\" pour Benjamin Védrines",
-              "link": "https://www.france24.com/fr/vid%C3%A9o/20261115-alpinisme-l-exp%C3%A9dition-du-jannu-est-un-tournant-pour-benjamin-v%C3%A9drines",
-              "published": "Sun, 15 Nov 2026 22:58:04 GMT",
-              "image": "https://s.france24.com/media/display/2b3c601c-e147-11f1-bd49-29048b396e03/w:1024/p:16x9/FRA-NEWS-15-11-2026-19-59-ING10-CLEAN-N2.jpg",
-              "source": "France 24 Monde"
-            },
-            {
-              "title": "Le baron de la drogue mexicain Miguel Ángel Félix Gallardo est mort",
-              "link": "https://www.france24.com/fr/am%C3%A9riques/20261115-baron-de-drogue-mexicain-miguel-angel-felix-gallardo-mort-narcotrafic-hopital-prison-guadalajara",
-              "published": "Sun, 15 Nov 2026 22:42:26 GMT",
-              "image": "https://s.france24.com/media/display/a3174496-e145-11f1-ae4a-f71d22e7fea9/w:1024/p:16x9/000-D7JM9ZV.jpg",
-              "source": "France 24 Monde"
-            },
-            {
-              "title": "Benyamin Nétanyahou ne peut pas rester « une minute de plus » à la tête du gouvernement israélien, estime Gadi Eisenkot",
-              "link": "https://www.lemonde.fr/international/article/2026/11/15/benyamin-netanyahou-ne-peut-pas-rester-une-minute-de-plus-a-la-tete-du-gouvernement-israelien-estime-gadi-eisenkot_6811061_3210.html",
-              "published": "Sun, 15 Nov 2026 22:27:40 +0100",
-              "image": "https://img.lemde.fr/2026/11/10/468/0/5616/2808/644/322/60/0/eb41617_ftp-1-2jymhlcfl5lg-e1c79908e3ea4a52ab47b64f9ca45251-0-3b0686356fe94c59a189d67e5f4a313f.jpg",
-              "source": "Le Monde International"
-            }
-          ]
-        },
-        "nature": {
-          "label": "🌿 Nature",
-          "source": "https://www.futura-sciences.com/rss/actualites.xml",
-          "sources": [
-            "Futura Sciences",
-            "SciencePost"
-          ],
-          "items": [
-            {
-              "title": "Alexandre Duval, ou comment l'IA conçoit des molécules pour rendre l’industrie plus propre",
-              "link": "https://www.futura-sciences.com/tech/actualites/intelligence-artificielle-alexandre-duval-ia-concoit-molecules-rendre-industrie-plus-propre-138273/#xtor%3DRSS-8",
-              "published": "Sun, 15 Nov 2026 20:01:10 +0100",
-              "image": "https://cdn8.futura-sciences.com/buildsv6/images/wide1920/8/b/9/8b9bccc6a8_50261630_alexandre-duval-ia.jpg",
-              "source": "Futura Sciences"
-            },
-            {
-              "title": "Météo de l’hiver : ce flux dominant qui se confirme en France annonce une saison très particulière",
-              "link": "https://www.futura-sciences.com/planete/actualites/meteorologie-meteo-hiver-ce-flux-dominant-confirme-france-annonce-saison-tres-particuliere-139315/#xtor%3DRSS-8",
-              "published": "Sun, 15 Nov 2026 18:29:45 +0100",
-              "image": "https://cdn8.futura-sciences.com/buildsv6/images/wide1920/a/8/8/a881d7c8b6_50251483_tempete-vent.jpg",
-              "source": "Futura Sciences"
-            },
-            {
-              "title": "Une théorie de la gravité exclurait les boucles temporelles, mais se révèle instable",
-              "link": "https://sciencepost.fr/une-theorie-de-la-gravite-exclurait-les-boucles-temporelles-mais-se-revele-instable/",
-              "published": "Sun, 15 Nov 2026 15:57:00 +0000",
-              "image": "https://sciencepost.fr/wp-content/uploads/2026/11/theorie-gravite-exclurait-boucles-temporelles-mais-revele-instable.png",
-              "source": "SciencePost"
-            }
-          ]
-        },
-        "sante": {
-          "label": "🏥 Santé",
-          "source": "https://www.sciencesetavenir.fr/sante/rss.xml",
-          "sources": [
-            "Sciences et Avenir",
-            "Santé Magazine"
-          ],
-          "items": [
-            {
-              "title": "La banane plantain est-elle bonne pour la santé ?",
-              "link": "https://www.santemagazine.fr/alimentation/aliments-et-sante/la-banane-plantain-est-elle-bonne-pour-la-sante-1158633",
-              "published": "Sun, 15 Nov 2026 17:00:00 +0100",
-              "image": "https://i-sam.unimedias.fr/2026/10/26/bienfaits-banane-plantain-sante.jpg?auto=format%2Ccompress&crop=faces&cs=tinysrgb&fit=max&ixlib=php-4.1.0&w=1500",
-              "source": "Santé Magazine"
-            },
-            {
-              "title": "Sommeil : la lumière bleue empêche-t-elle vraiment de dormir ?",
-              "link": "https://www.santemagazine.fr/sante/bien-dormir/sommeil-la-lumiere-bleue-empeche-t-elle-vraiment-de-dormir-1159522",
-              "published": "Sun, 15 Nov 2026 15:51:56 +0100",
-              "image": "https://i-sam.unimedias.fr/2026/11/15/lumiere_bleue_sommeil.jpg?auto=format%2Ccompress&crop=faces&cs=tinysrgb&fit=max&ixlib=php-4.1.0&w=1500",
-              "source": "Santé Magazine"
-            },
-            {
-              "title": "Cancer de la prostate : une radiothérapie ultraciblée contre les tumeurs agressives",
-              "link": "https://www.sciencesetavenir.fr/sante/une-radiotherapie-ultraciblee-contre-les-tumeurs-agressives_195864?xtor=RSS-16",
-              "published": "Sun, 15 Nov 2026 13:00:00 +0000",
-              "image": "https://www.sciencesetavenir.fr/assets/img/2026/10/28/cover-r4x3w1200-6ae8ac09835c1-ar-1751835-tf-68438309-1-notext-jpg.jpg",
-              "source": "Sciences et Avenir"
-            }
-          ]
-        },
-        "sport": {
-          "label": "⚽ Sport",
-          "source": "https://www.lemonde.fr/sport/rss_full.xml",
-          "sources": [
-            "Le Monde Sport",
-            "France 24 Sport"
-          ],
-          "items": [
-            {
-              "title": "France-Turquie : le résumé de la qualification laborieuse des Bleus en quarts de finale de la Ligue des nations de football",
-              "link": "https://www.lemonde.fr/sport/article/2026/11/15/france-turquie-le-resume-de-la-qualification-laborieuse-des-bleus-en-quarts-de-finale-de-la-ligue-des-nations-de-football_6811064_3242.html",
-              "published": "Sun, 15 Nov 2026 23:24:18 +0100",
-              "image": "https://img.lemde.fr/2026/11/15/114/0/5386/2693/644/322/60/0/ed0a972_ftp-1-ki8iyryynupq-2026-11-15t213015z-1427085689-up1embf1nqewz-rtrmadp-3-soccer-uefanations-fra-tur.JPG",
-              "source": "Le Monde Sport"
-            },
-            {
-              "title": "L’Angleterre met un coup d’arrêt à la série de 43 matchs sans défaite de la sélection espagnole",
-              "link": "https://www.lemonde.fr/sport/article/2026/11/15/l-angleterre-met-un-coup-d-arret-a-la-serie-de-43-matchs-sans-defaite-de-la-selection-espagnole_6811063_3242.html",
-              "published": "Sun, 15 Nov 2026 22:54:34 +0100",
-              "image": "https://img.lemde.fr/2026/11/15/0/0/3351/1675/644/322/60/0/0002aad_ftp-1-egsgem0gqxe4-f352d33849904edbb535be72e9c41740-0-69c082be2fa045f9bd3574bccc4ee811.jpg",
               "source": "Le Monde Sport"
             },
             {
