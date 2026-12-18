@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T11:59:38Z",
+  "updated_at": "2026-12-18T11:42:18Z",
   "sources": [
     "Google Trends FR (recherches)",
     "Google News FR (une)",
@@ -10,67 +10,47 @@
   ],
   "words": [
     {
-      "word": "kolinka",
-      "count": 15
-    },
-    {
-      "word": "ginette",
+      "word": "france",
       "count": 12
     },
     {
-      "word": "france",
-      "count": 10
-    },
-    {
-      "word": "hommage",
+      "word": "présidentielle",
       "count": 9
     },
     {
-      "word": "présidentielle",
+      "word": "nouveau",
       "count": 8
     },
     {
-      "word": "direct",
+      "word": "ministre",
       "count": 7
     },
     {
-      "word": "national",
+      "word": "mort",
       "count": 7
-    },
-    {
-      "word": "trump",
-      "count": 7
-    },
-    {
-      "word": "affaire",
-      "count": 6
-    },
-    {
-      "word": "jean",
-      "count": 6
     },
     {
       "word": "monde",
       "count": 6
     },
     {
-      "word": "ukraine",
+      "word": "paris",
       "count": 6
     },
     {
-      "word": "coupe",
+      "word": "direct",
       "count": 5
     },
     {
-      "word": "luc",
+      "word": "décembre",
       "count": 5
     },
     {
-      "word": "marine",
+      "word": "israël",
       "count": 5
     },
     {
-      "word": "mélenchon",
+      "word": "justice",
       "count": 5
     },
     {
@@ -78,56 +58,76 @@
       "count": 5
     },
     {
-      "word": "contre",
-      "count": 4
-    },
-    {
-      "word": "donald",
-      "count": 4
+      "word": "trump",
+      "count": 5
     },
     {
       "word": "dune",
       "count": 4
     },
     {
+      "word": "française",
+      "count": 4
+    },
+    {
+      "word": "jean",
+      "count": 4
+    },
+    {
+      "word": "marine",
+      "count": 4
+    },
+    {
+      "word": "noël",
+      "count": 4
+    },
+    {
+      "word": "premier",
+      "count": 4
+    },
+    {
+      "word": "sheller",
+      "count": 4
+    },
+    {
+      "word": "ukraine",
+      "count": 4
+    },
+    {
+      "word": "violences",
+      "count": 4
+    },
+    {
+      "word": "william",
+      "count": 4
+    },
+    {
+      "word": "affaire",
+      "count": 3
+    },
+    {
+      "word": "américain",
+      "count": 3
+    },
+    {
+      "word": "chanteur",
+      "count": 3
+    },
+    {
+      "word": "congrès",
+      "count": 3
+    },
+    {
+      "word": "contre",
+      "count": 3
+    },
+    {
+      "word": "crimée",
+      "count": 3
+    },
+    {
       "word": "emmanuel",
-      "count": 4
-    },
-    {
-      "word": "epstein",
-      "count": 4
-    },
-    {
-      "word": "euros",
-      "count": 4
-    },
-    {
-      "word": "guerre",
-      "count": 4
-    },
-    {
-      "word": "intercontinentale",
-      "count": 4
-    },
-    {
-      "word": "loi",
-      "count": 4
-    },
-    {
-      "word": "russie",
-      "count": 4
-    },
-    {
-      "word": "trois",
-      "count": 4
-    },
-    {
-      "word": "veto",
-      "count": 4
-    },
-    {
-      "word": "zelensky",
-      "count": 4
+      "count": 3
     }
   ]
 }
