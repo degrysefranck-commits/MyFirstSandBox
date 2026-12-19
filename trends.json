@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T11:42:18Z",
+  "updated_at": "2026-12-19T11:09:19Z",
   "sources": [
     "Google Trends FR (recherches)",
     "Google News FR (une)",
@@ -10,124 +10,124 @@
   ],
   "words": [
     {
-      "word": "france",
-      "count": 12
-    },
-    {
-      "word": "présidentielle",
-      "count": 9
-    },
-    {
-      "word": "nouveau",
-      "count": 8
-    },
-    {
-      "word": "ministre",
-      "count": 7
-    },
-    {
-      "word": "mort",
-      "count": 7
-    },
-    {
-      "word": "monde",
-      "count": 6
-    },
-    {
-      "word": "paris",
-      "count": 6
-    },
-    {
-      "word": "direct",
-      "count": 5
-    },
-    {
       "word": "décembre",
-      "count": 5
+      "count": 10
     },
     {
-      "word": "israël",
-      "count": 5
-    },
-    {
-      "word": "justice",
-      "count": 5
-    },
-    {
-      "word": "pen",
-      "count": 5
-    },
-    {
-      "word": "trump",
-      "count": 5
+      "word": "france",
+      "count": 10
     },
     {
       "word": "dune",
-      "count": 4
+      "count": 8
     },
     {
-      "word": "française",
-      "count": 4
+      "word": "près",
+      "count": 6
     },
     {
-      "word": "jean",
-      "count": 4
+      "word": "présidentielle",
+      "count": 6
     },
     {
-      "word": "marine",
-      "count": 4
+      "word": "accord",
+      "count": 5
     },
     {
-      "word": "noël",
-      "count": 4
-    },
-    {
-      "word": "premier",
-      "count": 4
-    },
-    {
-      "word": "sheller",
-      "count": 4
-    },
-    {
-      "word": "ukraine",
-      "count": 4
-    },
-    {
-      "word": "violences",
-      "count": 4
-    },
-    {
-      "word": "william",
-      "count": 4
-    },
-    {
-      "word": "affaire",
-      "count": 3
-    },
-    {
-      "word": "américain",
-      "count": 3
-    },
-    {
-      "word": "chanteur",
-      "count": 3
-    },
-    {
-      "word": "congrès",
-      "count": 3
-    },
-    {
-      "word": "contre",
-      "count": 3
-    },
-    {
-      "word": "crimée",
-      "count": 3
+      "word": "budget",
+      "count": 5
     },
     {
       "word": "emmanuel",
-      "count": 3
+      "count": 5
+    },
+    {
+      "word": "guerre",
+      "count": 5
+    },
+    {
+      "word": "macron",
+      "count": 5
+    },
+    {
+      "word": "noël",
+      "count": 5
+    },
+    {
+      "word": "patron",
+      "count": 5
+    },
+    {
+      "word": "rassemblement",
+      "count": 5
+    },
+    {
+      "word": "signe",
+      "count": 5
+    },
+    {
+      "word": "américain",
+      "count": 4
+    },
+    {
+      "word": "appelle",
+      "count": 4
+    },
+    {
+      "word": "avengers",
+      "count": 4
+    },
+    {
+      "word": "cgt",
+      "count": 4
+    },
+    {
+      "word": "euro",
+      "count": 4
+    },
+    {
+      "word": "film",
+      "count": 4
+    },
+    {
+      "word": "gaza",
+      "count": 4
+    },
+    {
+      "word": "liste",
+      "count": 4
+    },
+    {
+      "word": "luigi",
+      "count": 4
+    },
+    {
+      "word": "mangione",
+      "count": 4
+    },
+    {
+      "word": "manifestations",
+      "count": 4
+    },
+    {
+      "word": "mobilisation",
+      "count": 4
+    },
+    {
+      "word": "norvège",
+      "count": 4
+    },
+    {
+      "word": "paris",
+      "count": 4
+    },
+    {
+      "word": "parisien",
+      "count": 4
+    },
+    {
+      "word": "partie",
+      "count": 4
     }
   ]
 }

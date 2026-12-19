@@ -1,5 +1,291 @@
 {
   "days": {
+    "2026-12-19": {
+      "updated_at": "2026-12-19T11:09:18Z",
+      "themes": {
+        "art": {
+          "label": "🎨 Art",
+          "source": "https://www.beauxarts.com/feed/",
+          "sources": [
+            "Beaux Arts",
+            "Connaissance des Arts"
+          ],
+          "items": [
+            {
+              "title": "Exposition à Paris : en 300 pièces du XVIIe siècle à nos jours, le Palais Galliera dévoile l’architecture secrète du vêtement",
+              "link": "https://www.connaissancedesarts.com/metiers_art/mode/exposition-a-paris-en-300-pieces-du-xviie-siecle-a-nos-jours-le-palais-galliera-devoile-larchitecture-secrete-du-vetement-11219734/",
+              "published": "Sat, 19 Dec 2026 08:00:49 +0000",
+              "image": "https://www.connaissancedesarts.com/wp-content/thumbnails/uploads/2026/12/cda26_palais_galliera_en_volume_scenographie-tt-width-653-height-436-fill-0-crop-0-bgcolor-eeeeee.jpg",
+              "source": "Connaissance des Arts"
+            },
+            {
+              "title": "« Le soleil est Dieu » : Turner en 13 chefs-d’œuvre",
+              "link": "https://www.connaissancedesarts.com/artistes/william-turner/le-soleil-est-dieu-turner-en-13-chefs-doeuvre-11219709/",
+              "published": "Sat, 19 Dec 2026 06:00:27 +0000",
+              "image": null,
+              "source": "Connaissance des Arts"
+            },
+            {
+              "title": "10 recettes d’art d’Alain Passard pour les fêtes",
+              "link": "https://www.beauxarts.com/selections/10-recettes-dart-dalain-passard-pour-les-fetes/",
+              "published": "Sat, 19 Dec 2026 06:00:12 +0000",
+              "image": "https://media.beauxarts.com/uploads/2026/09/unecoing_flambe_3586-1300x975.jpg",
+              "source": "Beaux Arts"
+            }
+          ]
+        },
+        "auto": {
+          "label": "🚗 Auto",
+          "source": "https://www.autoplus.fr/rss",
+          "sources": [
+            "Auto Plus",
+            "Auto Moto"
+          ],
+          "items": [
+            {
+              "title": "Le Dacia Duster 3 est-il aussi fiable que les générations précédentes ?",
+              "link": "https://www.autoplus.fr/pratique/entretien-fiabilite/dacia-duster-3-est-il-aussi-fiable-que-generations-precedentes-1394224.html?utm_source=rss_feed&utm_medium=link&utm_campaign=unknown",
+              "published": "Sat, 19 Dec 2026 11:00:16 +0000",
+              "image": "https://www.autoplus.fr/wp-content/uploads/autoplus/2025/11/dacia-duster-2024-hd-df0cff3b1c072ace639fbec9c5a8206c29fa9d8e6.jpg",
+              "source": "Auto Plus"
+            },
+            {
+              "title": "F1 : Cadillac veut devenir un constructeur à part entière en F1 et prépare déjà ses V8",
+              "link": "https://sports.auto-moto.com/f1/actualite/f1-cadillac-veut-devenir-un-constructeur-a-part-entiere-en-f1-et-prepare-deja-ses-v8-44903",
+              "published": "Sat, 19 Dec 2026 11:01:00 +0100",
+              "image": "https://static.wui.fr/28/2026/12/photo_article/44903/394054/1200-L-f1-cadillac-veut-devenir-un-constructeur-part-entire-en-f1-et-prpare-dj-ses-v8.jpg",
+              "source": "Auto Moto"
+            },
+            {
+              "title": "Quelle voiture fiable acheter avec 6 000 € en poche ? Nos 5 recommandations en occasion",
+              "link": "https://www.autoplus.fr/occasion/quelle-voiture-fiable-acheter-avec-6000-euros-en-poche-nos-5-recommandations-en-occasion-1290411.html?utm_source=rss_feed&utm_medium=link&utm_campaign=unknown",
+              "published": "Sat, 19 Dec 2026 10:00:26 +0000",
+              "image": "https://www.autoplus.fr/wp-content/uploads/autoplus/2023/11/mf_1056745-1.jpg",
+              "source": "Auto Plus"
+            }
+          ]
+        },
+        "culture": {
+          "label": "🎭 Culture",
+          "source": "https://www.lemonde.fr/culture/rss_full.xml",
+          "sources": [
+            "Le Monde Culture",
+            "France 24 Culture"
+          ],
+          "items": [
+            {
+              "title": "Sébastien Laudenbach, le cinéaste qui fait la part belle aux héroïnes, de « La Jeune Fille sans main » à « Carmen, l’oiseau rebelle »",
+              "link": "https://www.lemonde.fr/culture/article/2026/12/19/sebastien-laudenbach-le-cineaste-qui-fait-la-part-belle-aux-heroines-de-la-jeune-fille-sans-main-a-carmen-l-oiseau-rebelle_6823411_3246.html",
+              "published": "Sat, 19 Dec 2026 12:00:13 +0100",
+              "image": "https://img.lemde.fr/2026/12/08/969/0/2001/1000/644/322/60/0/0dea340_upload-1-udkukeff3fiz-sebastien-laudenbach-milo-laudenbach-scaled.jpg",
+              "source": "Le Monde Culture"
+            },
+            {
+              "title": "« Dune. Troisième partie » : l’avant-première officielle annulée en Chine après une polémique sur un costume inspiré du dalaï-lama",
+              "link": "https://www.lemonde.fr/culture/article/2026/12/19/dune-troisieme-partie-l-avant-premiere-officielle-annulee-en-chine-apres-une-polemique-sur-un-costume-inspire-du-dalai-lama_6823396_3246.html",
+              "published": "Sat, 19 Dec 2026 09:24:39 +0100",
+              "image": "https://img.lemde.fr/2026/12/05/500/0/6000/3000/644/322/60/0/8c54198_ftp-1-98ypdfoifpev-0ccff4ad82364cb98b2cd310e3b4c158-0-96f2a35e1ca94f9db96457d044928f0f.jpg",
+              "source": "Le Monde Culture"
+            },
+            {
+              "title": "Un Noël haut en culture : spectacle équestre et féerie au château de Chantilly",
+              "link": "https://www.france24.com/fr/%C3%A9missions/%C3%A0-l-affiche/20261218-un-no%C3%ABl-haut-en-culture-spectacle-%C3%A9questre-et-f%C3%A9erie-au-ch%C3%A2teau-de-chantilly",
+              "published": "Fri, 18 Dec 2026 15:52:14 GMT",
+              "image": "https://s.france24.com/media/display/375e7298-faf8-11f1-8758-93f4f5b28d02/w:1024/p:16x9/capture-b335873d.jpg",
+              "source": "France 24 Culture"
+            }
+          ]
+        },
+        "high-tech": {
+          "label": "💻 High-tech",
+          "source": "https://www.numerama.com/feed/",
+          "sources": [
+            "Numerama",
+            "01net",
+            "Presse Citron"
+          ],
+          "items": [
+            {
+              "title": "« Je ne prends pas cette décision à la légère » : accusée de « sabotage », Anthropic va brider davantage Claude pour freiner la course à l’IA, sauf dans ses propres laboratoires",
+              "link": "https://www.numerama.com/cyberguerre/2404907-je-ne-prends-pas-cette-decision-a-la-legere-accusee-de-sabotage-anthropic-va-brider-davantage-claude-pour-freiner-la-course-a-lia-sauf-dans-ses-propres-laborat.html",
+              "published": "Sat, 19 Dec 2026 11:00:00 +0000",
+              "image": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/1-28.png?resize=1200,675&key=d7b4f6e8",
+              "source": "Numerama"
+            },
+            {
+              "title": "Les 3 bonnes nouvelles de la semaine",
+              "link": "https://www.presse-citron.net/les-3-bonnes-nouvelles-de-la-semaine-141/",
+              "published": "Sat, 19 Dec 2026 10:45:25 +0000",
+              "image": "https://www.presse-citron.net/app/uploads/2026/06/sante-stethoscope-docteur-medecin-880x588.jpg",
+              "source": "Presse Citron"
+            },
+            {
+              "title": "« Il est temps que j’écrive quelque chose de compréhensible » : visé par un appel au boycott, le mathématicien d’Anthropic qui a démontré l’hypothèse de Riemann s’excuse",
+              "link": "https://www.numerama.com/sciences/2404869-il-est-temps-que-jecrive-quelque-chose-de-comprehensible-vise-par-un-appel-au-boycott-le-mathematicien-danthropic-qui-a-demontre-lhypothese-de-riemann-s.html",
+              "published": "Sat, 19 Dec 2026 09:47:11 +0000",
+              "image": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/2-26.png?resize=1200,675&key=dd3373e2",
+              "source": "Numerama"
+            }
+          ]
+        },
+        "ia": {
+          "label": "🤖 IA",
+          "source": "https://www.actuia.com/feed/",
+          "sources": [
+            "ActuIA",
+            "Numerama IA",
+            "01net IA"
+          ],
+          "items": [
+            {
+              "title": "« Je ne sais pas combien de temps il nous reste » : un responsable de Google DeepMind démissionne et appelle à ralentir le développement de l’IA",
+              "link": "https://www.numerama.com/tech/2404871-je-ne-sais-pas-combien-de-temps-il-nous-reste-un-responsable-de-google-deepmind-demissionne-et-appelle-a-ralentir-le-developpement-de-lia.html",
+              "published": "Sat, 19 Dec 2026 08:55:31 +0000",
+              "image": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/1-27.png?resize=1200,675&key=2bb18593",
+              "source": "Numerama IA"
+            },
+            {
+              "title": "ChatGPT peut désormais écouter, parler et voir en même temps : avec GPT-Live-1.2, il analyse ce que vous filmez en temps réel et intervient de lui-même",
+              "link": "https://www.numerama.com/tech/2404857-chatgpt-peut-desormais-ecouter-parler-et-voir-en-meme-temps-avec-gpt-live-1-2-il-analyse-ce-que-vous-filmez-en-temps-reel-et-intervient-de-lui-meme.html",
+              "published": "Sat, 19 Dec 2026 08:02:43 +0000",
+              "image": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/1-26.png?resize=1200,675&key=2c1db3ad",
+              "source": "Numerama IA"
+            },
+            {
+              "title": "ChatGPT Dots débarque déjà sur l’Apple Watch, deux semaines après son arrivée en France",
+              "link": "https://www.01net.com/actualites/deux-semaines-arrivee-france-chatgpt-met-deja-agent-dots-apple-watch.html",
+              "published": "Fri, 18 Dec 2026 17:33:44 +0000",
+              "image": "https://www.01net.com/app/uploads/2026/12/Canva1920_128025-1344x896.jpg",
+              "source": "01net IA"
+            }
+          ]
+        },
+        "monde": {
+          "label": "🌍 Monde",
+          "source": "https://www.france24.com/fr/monde/rss",
+          "sources": [
+            "France 24 Monde",
+            "Le Monde International"
+          ],
+          "items": [
+            {
+              "title": "Gaza : l’hiver dans les tentes aggrave encore la crise humanitaire",
+              "link": "https://www.france24.com/fr/vid%C3%A9o/20261219-gaza-l-hiver-dans-les-tentes-aggrave-encore-la-crise-humanitaire",
+              "published": "Sat, 19 Dec 2026 10:57:30 GMT",
+              "image": "https://s.france24.com/media/display/4640f25c-fb9a-11f1-8979-216aed18483f/w:1024/p:16x9/AP26351348435754.jpg",
+              "source": "France 24 Monde"
+            },
+            {
+              "title": "Au G20 de Miami, Vladimir Poutine défend sa guerre en Ukraine",
+              "link": "https://www.france24.com/fr/vid%C3%A9o/20261219-au-g20-de-miami-vladimir-poutine-d%C3%A9fend-sa-guerre-en-ukraine",
+              "published": "Sat, 19 Dec 2026 10:48:08 GMT",
+              "image": "https://s.france24.com/media/display/6cb2387a-fb99-11f1-beaf-c96e65c7c051/w:1024/p:16x9/capture-3363fe4f.jpg",
+              "source": "France 24 Monde"
+            },
+            {
+              "title": "Ebola : le photographe Philémon Barbier raconte l’épicentre de l’épidémie en République démocratique du Congo",
+              "link": "https://www.lemonde.fr/videos/video/2026/12/19/ebola-le-photographe-philemon-barbier-raconte-l-epicentre-de-l-epidemie-en-republique-democratique-du-congo_6823400_1669088.html",
+              "published": "Sat, 19 Dec 2026 10:00:09 +0100",
+              "image": "https://img.lemde.fr/2026/12/18/120/0/3840/1920/644/322/60/0/3897a86_upload-1-o2c4qixm2v73-philemon-horizon.jpg",
+              "source": "Le Monde International"
+            }
+          ]
+        },
+        "nature": {
+          "label": "🌿 Nature",
+          "source": "https://www.futura-sciences.com/rss/actualites.xml",
+          "sources": [
+            "Futura Sciences",
+            "SciencePost"
+          ],
+          "items": [
+            {
+              "title": "En 1938, le dernier habitant de cette ville du Nevada part en barque : engloutie sous 18 mètres d'eau, elle est aujourd'hui de nouveau à l'air libre",
+              "link": "https://www.futura-sciences.com/planete/actualites/ville-1938-dernier-habitant-cette-ville-nevada-part-barque-engloutie-sous-18-metres-eau-elle-aujourdhui-nouveau-air-libre-prf21-140030/#xtor%3DRSS-8",
+              "published": "Sat, 19 Dec 2026 11:29:54 +0100",
+              "image": "https://cdn8.futura-sciences.com/buildsv6/images/wide1920/2/3/2/232b516724_50264908_dernier-habitants-ville-nevada.jpg",
+              "source": "Futura Sciences"
+            },
+            {
+              "title": "Réincarnation : une base de 2 254 cas révèle un curieux schéma, mais les chercheurs n'y voient aucune preuve",
+              "link": "https://www.futura-sciences.com/sante/actualites/medecine-reincarnation-base-2-254-cas-revele-curieux-schema-mais-chercheurs-ny-voient-aucune-preuve-k8p9-140280/#xtor%3DRSS-8",
+              "published": "Sat, 19 Dec 2026 10:00:00 +0100",
+              "image": "https://cdn8.futura-sciences.com/buildsv6/images/wide1920/6/8/b/68b073d99b_50264909_mort-violente-reincarnation.jpg",
+              "source": "Futura Sciences"
+            },
+            {
+              "title": "Au Japon, 1 331 milliards de yens ont filé vers des communes choisies contre du crabe ou du bœuf",
+              "link": "https://sciencepost.fr/au-japon-1-331-milliards-de-yens-ont-file-vers-des-communes-choisies-contre-du-crabe-ou-du-boeuf/",
+              "published": "Sat, 19 Dec 2026 06:42:00 +0000",
+              "image": "https://sciencepost.fr/wp-content/uploads/2026/12/au-japon-1-331-milliards-de-yens-ont-fil-vers-des-communes-c-photo.jpg",
+              "source": "SciencePost"
+            }
+          ]
+        },
+        "sante": {
+          "label": "🏥 Santé",
+          "source": "https://www.sciencesetavenir.fr/sante/rss.xml",
+          "sources": [
+            "Sciences et Avenir",
+            "Santé Magazine"
+          ],
+          "items": [
+            {
+              "title": "Arthrose de la main ou tendinite : comment faire la différence ?",
+              "link": "https://www.santemagazine.fr/sante/maladies/maladies-des-os-et-des-articulations/arthrose-de-la-main-ou-tendinite-comment-faire-la-difference-1163248",
+              "published": "Sat, 19 Dec 2026 08:00:00 +0100",
+              "image": "https://i-sam.unimedias.fr/2026/12/07/arthrose-ou-tendinite-douleur-poignet.jpg?auto=format%2Ccompress&crop=faces&cs=tinysrgb&fit=max&ixlib=php-4.1.0&w=1500",
+              "source": "Santé Magazine"
+            },
+            {
+              "title": "Diphtérie : 13 nouveaux porteurs de la bactérie identifiés à Lille, ce qu'il faut savoir sur cette maladie",
+              "link": "https://www.santemagazine.fr/actualites/actualites-traitement/trois-cas-de-diphterie-identifies-dans-le-nord-de-la-france-ce-quil-faut-savoir-sur-cette-maladie-1163114",
+              "published": "Fri, 18 Dec 2026 17:14:00 +0100",
+              "image": "https://i-sam.unimedias.fr/2026/12/18/diphterie-test.jpeg?auto=format%2Ccompress&crop=faces&cs=tinysrgb&fit=max&ixlib=php-4.1.0&w=1500",
+              "source": "Santé Magazine"
+            },
+            {
+              "title": "Ces molécules du microbiote pourraient affecter notre vieillissement",
+              "link": "https://www.sciencesetavenir.fr/sante/ces-molecules-du-microbiote-pourraient-affecter-notre-vieillissement_197015?xtor=RSS-16",
+              "published": "Fri, 18 Dec 2026 15:26:12 +0000",
+              "image": "https://www.sciencesetavenir.fr/assets/img/2026/12/18/cover-r4x3w1200-6b250e56b0cb3-afp-20240306-f0420970-v1-highres-gutmicrobiotaillustration.jpg",
+              "source": "Sciences et Avenir"
+            }
+          ]
+        },
+        "sport": {
+          "label": "⚽ Sport",
+          "source": "https://www.lemonde.fr/sport/rss_full.xml",
+          "sources": [
+            "Le Monde Sport",
+            "France 24 Sport"
+          ],
+          "items": [
+            {
+              "title": "Budget 2027 : le mouvement sportif français s’inquiète du sort réservé au Pass’Sport",
+              "link": "https://www.lemonde.fr/sport/article/2026/12/19/budget-2027-le-mouvement-sportif-francais-s-inquiete-du-sort-reserve-au-pass-sport_6823052_3242.html",
+              "published": "Sat, 19 Dec 2026 02:32:41 +0100",
+              "image": "https://img.lemde.fr/2026/12/19/88/0/8000/4000/644/322/60/0/ce0cc2c_upload-1-ytfmxugfszxw-afp-20250328-386f2t2-v1-highres-fblwomenyouth.jpg",
+              "source": "Le Monde Sport"
+            },
+            {
+              "title": "Euro de handball : les Bleues, dans un chaos parfait, détrônent les favorites norvégiennes, et retrouvent la finale",
+              "link": "https://www.lemonde.fr/sport/article/2026/12/19/euro-de-handball-victorieuses-heroiques-des-favorites-norvegiennes-les-bleues-se-qualifient-pour-la-finale_6822985_3242.html",
+              "published": "Sat, 19 Dec 2026 01:47:14 +0100",
+              "image": "https://img.lemde.fr/2026/12/18/585/0/7014/3507/644/322/60/0/fbb709c_ftp-1-smdlttpfydvy-afp-e2yu3rb.jpg",
+              "source": "Le Monde Sport"
+            },
+            {
+              "title": "Première ligue féminine : tombeur du PSG, l'Olympique lyonnais sacré pour la 18e fois",
+              "link": "https://www.france24.com/fr/info-en-continu/20250516-premi%C3%A8re-ligue-f%C3%A9minine-vainqueur-du-psg-lyon-sacr%C3%A9-pour-la-18e-fois",
+              "published": "Fri, 16 May 2025 21:21:14 GMT",
+              "image": "https://s.france24.com/media/display/b1c71520-329b-11f0-9d00-005056a97e36/w:1024/p:16x9/9a7a369e319c11937c3612417f992c5273b80291.jpg",
+              "source": "France 24 Sport"
+            }
+          ]
+        }
+      }
+    },
     "2026-12-18": {
       "updated_at": "2026-12-18T11:42:17Z",
       "themes": {
@@ -8270,289 +8556,6 @@
               "link": "https://www.lemonde.fr/sport/article/2026/11/17/rassie-erasmus-selectionneur-de-l-afrique-du-sud-suspendu-six-matchs-pour-avoir-tance-l-arbitrage-face-au-xv-de-france_6813023_3242.html",
               "published": "Tue, 17 Nov 2026 18:49:19 +0100",
               "image": "https://img.lemde.fr/2026/11/17/138/0/2402/1201/644/322/60/0/6e41618_ftp-1-g096dtfstjfv-afp-d7re49e.jpg",
-              "source": "Le Monde Sport"
-            },
-            {
-              "title": "Première ligue féminine : tombeur du PSG, l'Olympique lyonnais sacré pour la 18e fois",
-              "link": "https://www.france24.com/fr/info-en-continu/20250516-premi%C3%A8re-ligue-f%C3%A9minine-vainqueur-du-psg-lyon-sacr%C3%A9-pour-la-18e-fois",
-              "published": "Fri, 16 May 2025 21:21:14 GMT",
-              "image": "https://s.france24.com/media/display/b1c71520-329b-11f0-9d00-005056a97e36/w:1024/p:16x9/9a7a369e319c11937c3612417f992c5273b80291.jpg",
-              "source": "France 24 Sport"
-            }
-          ]
-        }
-      }
-    },
-    "2026-11-17": {
-      "updated_at": "2026-11-17T15:01:07Z",
-      "themes": {
-        "art": {
-          "label": "🎨 Art",
-          "source": "https://www.beauxarts.com/feed/",
-          "sources": [
-            "Beaux Arts",
-            "Connaissance des Arts"
-          ],
-          "items": [
-            {
-              "title": "Il passionne les artistes, des surréalistes à JR : sur France 5, un documentaire célèbre 100 ans de Photomaton",
-              "link": "https://www.beauxarts.com/lifestyle/il-passionne-les-artistes-des-surrealistes-a-jr-sur-france-5-un-documentaire-celebre-100-ans-de-photomaton/",
-              "published": "Tue, 17 Nov 2026 13:52:52 +0000",
-              "image": "https://media.beauxarts.com/uploads/2026/11/unephotomaton-la-grande-histoire-de-la-petite-photo-1300x975.jpg",
-              "source": "Beaux Arts"
-            },
-            {
-              "title": "Le ministère de la Culture publie un guide pour aider les artistes en situation de handicap à faire valoir leurs droits",
-              "link": "https://www.beauxarts.com/grand-format/le-ministere-de-la-culture-publie-un-guide-pour-aider-les-artistes-en-situation-de-handicap-a-faire-valoir-leurs-droits/",
-              "published": "Tue, 17 Nov 2026 12:15:21 +0000",
-              "image": "https://media.beauxarts.com/uploads/2026/11/unebb331606bebf-000_323l23m8ok-1300x975.jpg",
-              "source": "Beaux Arts"
-            },
-            {
-              "title": "109 ans après sa mort, les ​​​​​​​6 audaces de Rodin qui ont bouleversé la sculpture moderne",
-              "link": "https://www.connaissancedesarts.com/artistes/auguste-rodin/109-ans-apres-sa-mort-les-6-audaces-de-rodin-qui-ont-bouleverse-la-sculpture-moderne-11218527/",
-              "published": "Tue, 17 Nov 2026 12:00:50 +0000",
-              "image": "https://www.connaissancedesarts.com/wp-content/thumbnails/uploads/2026/11/cda26_rodin_6_audaces_platre-tt-width-653-height-661-fill-0-crop-0-bgcolor-eeeeee.jpg",
-              "source": "Connaissance des Arts"
-            }
-          ]
-        },
-        "auto": {
-          "label": "🚗 Auto",
-          "source": "https://www.autoplus.fr/rss",
-          "sources": [
-            "Auto Moto"
-          ],
-          "items": [
-            {
-              "title": "Le célèbre joueur de tennis Daniil Medvedev s’offre un des modèles les plus rares de chez Koenigseff : 1600 chevaux sous le capot",
-              "link": "https://www.auto-moto.com/insolite/le-celebre-joueur-de-tennis-daniil-medvedev-soffre-un-des-modeles-les-plus-rares-de-chez-koenigseff-1600-chevaux-sous-le-capot-86141",
-              "published": "Tue, 17 Nov 2026 15:02:00 +0100",
-              "image": "https://photos.auto-moto.com/32/2026/11/photo_article/86141/393315/1200-L-le-clbre-joueur-de-tennis-daniil-medvedev-soffre-un-des-modles-les-plus-rares-de-chez-koenigseff-1600-chevaux-sous-le-capot.jpg",
-              "source": "Auto Moto"
-            },
-            {
-              "title": "WRC : la FIA envisage plusieurs changements majeurs pour la saison 2027",
-              "link": "https://sports.auto-moto.com/wrc/wrc-la-fia-envisage-plusieurs-changements-majeurs-pour-la-saison-2027-41905",
-              "published": "Tue, 17 Nov 2026 15:00:00 +0100",
-              "image": null,
-              "source": "Auto Moto"
-            },
-            {
-              "title": "Ducati : Pedro Acosta affiche ses ambitions, mais écarte déjà une possibilité",
-              "link": "https://sports.auto-moto.com/moto-gp/ducati-pedro-acosta-affiche-ses-ambitions-mais-ecarte-deja-une-possibilite-41887",
-              "published": "Tue, 17 Nov 2026 15:00:00 +0100",
-              "image": "https://static.wui.fr/28/2026/11/photo_article/41887/393313/1200-L-ducati-pedro-acosta-affiche-ses-ambitions-mais-carte-dj-une-possibilit.jpg",
-              "source": "Auto Moto"
-            }
-          ]
-        },
-        "culture": {
-          "label": "🎭 Culture",
-          "source": "https://www.lemonde.fr/culture/rss_full.xml",
-          "sources": [
-            "Le Monde Culture"
-          ],
-          "items": [
-            {
-              "title": "Sur scène, Guillaume Meurice se fait professeur d’histoire des révolutions",
-              "link": "https://www.lemonde.fr/culture/article/2026/11/17/sur-scene-guillaume-meurice-se-fait-professeur-d-histoire-des-revolutions_6812913_3246.html",
-              "published": "Tue, 17 Nov 2026 07:00:04 +0100",
-              "image": "https://img.lemde.fr/2026/11/16/1908/0/6048/3024/644/322/60/0/9569c35_upload-1-wpyxxizdv3g5-photo-residence-liffre-09.jpeg",
-              "source": "Le Monde Culture"
-            },
-            {
-              "title": "Bruxelles, une ville à « l’histoire en mille morceaux »",
-              "link": "https://www.lemonde.fr/international/article/2026/11/17/bruxelles-une-ville-a-l-histoire-en-mille-morceaux_6812888_3210.html",
-              "published": "Tue, 17 Nov 2026 05:00:08 +0100",
-              "image": "https://img.lemde.fr/2026/11/16/263/0/3090/1545/644/322/60/0/cbbaaa7_upload-1-5ykufprbtdeo-capture-d-e-cran-2026-11-16-a-3-29-47-pm.png",
-              "source": "Le Monde Culture"
-            },
-            {
-              "title": "Les séries de la semaine : « La Comtesse de Monte-Cristo », « Beforeigners », « The Greatest » et « Les Anneaux de pouvoir »",
-              "link": "https://www.lemonde.fr/culture/article/2026/11/17/les-series-de-la-semaine-la-comtesse-de-monte-cristo-beforeigners-the-greatest-et-les-anneaux-de-pouvoir_6812821_3246.html",
-              "published": "Tue, 17 Nov 2026 04:30:03 +0100",
-              "image": "https://img.lemde.fr/2026/11/16/135/0/1619/809/644/322/60/0/b849c97_upload-1-5p9wvb1oef2k-4677541.jpg",
-              "source": "Le Monde Culture"
-            }
-          ]
-        },
-        "high-tech": {
-          "label": "💻 High-tech",
-          "source": "https://www.numerama.com/feed/",
-          "sources": [
-            "Numerama",
-            "01net",
-            "Presse Citron"
-          ],
-          "items": [
-            {
-              "title": "Amazon éclate le prix de la manette DualSense PS5, à vos joysticks !  🎮",
-              "link": "https://www.01net.com/bons-plans/amazon-deglingue-le-prix-de-la-manette-dualsense-ps5-a-vos-joysticks.html",
-              "published": "Tue, 17 Nov 2026 14:59:52 +0000",
-              "image": "https://www.01net.com/app/uploads/2026/11/manette-DualSense-PS5-Nova-Pink-1344x896.jpeg",
-              "source": "01net"
-            },
-            {
-              "title": "SFR lance la Box 10 : le Wi-Fi 7 n’est plus réservé à son offre haut de gamme",
-              "link": "https://www.01net.com/actualites/sfr-lance-la-box-10-le-wi-fi-7-nest-plus-reserve-a-son-offre-haut-de-gamme.html",
-              "published": "Tue, 17 Nov 2026 14:58:44 +0000",
-              "image": "https://www.01net.com/app/uploads/2026/11/SFR-box10-telecommande-decodeur-1344x896.jpg",
-              "source": "01net"
-            },
-            {
-              "title": "Heure pleine/creuse : les horaires ont changé, 15 millions de foyers sont concernés",
-              "link": "https://www.presse-citron.net/heure-pleine-creuse-les-horaires-ont-change-15-millions-de-foyers-sont-concernes/",
-              "published": "Tue, 17 Nov 2026 14:52:01 +0000",
-              "image": "https://www.presse-citron.net/app/uploads/2025/06/EDF-880x587.jpg",
-              "source": "Presse Citron"
-            }
-          ]
-        },
-        "ia": {
-          "label": "🤖 IA",
-          "source": "https://www.actuia.com/feed/",
-          "sources": [
-            "ActuIA",
-            "Numerama IA",
-            "01net IA"
-          ],
-          "items": [
-            {
-              "title": "Après sa démission de Nvidia, des alliés de Jensen Huang montent une war room pour le faire revenir",
-              "link": "https://www.numerama.com/tech/2375527-apres-sa-demission-de-nvidia-des-allies-de-jensen-huang-montent-une-war-room-pour-le-faire-revenir.html",
-              "published": "Tue, 17 Nov 2026 13:05:32 +0000",
-              "image": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/11/nvidia-jensen-huang.jpg?resize=1200,675&key=0bd59610",
-              "source": "Numerama IA"
-            },
-            {
-              "title": "Modèles d'IA : le tarif baisse, la tâche coûte plus cher",
-              "link": "https://www.actuia.com/actualite/modeles-dia-le-tarif-baisse-la-tache-coute-plus-cher/",
-              "published": "Tue, 17 Nov 2026 13:00:00 +0000",
-              "image": "https://www.actuia.com/storage/uploads/generated/11554-xq6swq3e-1200.jpg",
-              "source": "ActuIA"
-            },
-            {
-              "title": "Remanence lève 30 millions de dollars pour entraîner des modèles sur les traces d'agents",
-              "link": "https://www.actuia.com/actualite/remanence-leve-30-millions-de-dollars-pour-entrainer-des-modeles-sur-les-traces-dagents/",
-              "published": "Tue, 17 Nov 2026 11:14:57 +0000",
-              "image": "https://www.actuia.com/storage/uploads/generated/11577-9libnyt2-1200.jpg",
-              "source": "ActuIA"
-            }
-          ]
-        },
-        "monde": {
-          "label": "🌍 Monde",
-          "source": "https://www.france24.com/fr/monde/rss",
-          "sources": [
-            "Le Monde International"
-          ],
-          "items": [
-            {
-              "title": "En Pologne, auprès d’un exercice militaire inédit de la coalition des volontaires, dirigé par la France et le Royaume-Uni",
-              "link": "https://www.lemonde.fr/international/article/2026/11/17/en-pologne-aupres-d-un-exercice-militaire-inedit-de-la-coalition-des-volontaires-dirige-par-la-france-et-le-royaume-uni_6812990_3210.html",
-              "published": "Tue, 17 Nov 2026 16:00:18 +0100",
-              "image": "https://img.lemde.fr/2026/11/17/227/0/8256/4128/644/322/60/0/ff5e3b5_upload-1-snhfb6724huf-exercice-militaire-koalicja-elias-faye-15-nov-2026-4.jpg",
-              "source": "Le Monde International"
-            },
-            {
-              "title": "« Inside Deutsche Bank » : les documents secrets qui lient Donald Trump à l’argent sale azerbaïdjanais",
-              "link": "https://www.lemonde.fr/les-decodeurs/article/2026/11/17/inside-deutsche-bank-les-documents-secrets-qui-lient-donald-trump-a-l-argent-sale-azerbaidjanais_6812989_4355770.html",
-              "published": "Tue, 17 Nov 2026 16:00:11 +0100",
-              "image": "https://img.lemde.fr/2026/11/16/53/0/3000/1500/644/322/60/0/72c5e69_upload-1-ziuppevw5n5s-db-02-trump.jpg",
-              "source": "Le Monde International"
-            },
-            {
-              "title": "De Fela Kuti à Burna Boy, les radios de « GTA » racontent l’ascension des musiques nigérianes et sud-africaines",
-              "link": "https://www.lemonde.fr/afrique/article/2026/11/17/de-fela-kuti-a-burna-boy-les-radios-de-gta-racontent-l-ascension-des-musiques-nigerianes-et-sud-africaines_6812987_3212.html",
-              "published": "Tue, 17 Nov 2026 16:00:06 +0100",
-              "image": "https://img.lemde.fr/2026/11/10/549/0/6583/3291/644/322/60/0/4dd595f_upload-1-acg3vluf5xzc-000-36242h7.jpg",
-              "source": "Le Monde International"
-            }
-          ]
-        },
-        "nature": {
-          "label": "🌿 Nature",
-          "source": "https://www.futura-sciences.com/rss/actualites.xml",
-          "sources": [
-            "Futura Sciences",
-            "SciencePost"
-          ],
-          "items": [
-            {
-              "title": "Visible depuis l’espace, un ruban brun de 8 850 km traverse l’Atlantique et bat un nouveau record",
-              "link": "https://www.futura-sciences.com/planete/actualites/ocean-visible-depuis-espace-ruban-brun-8-850-km-traverse-atlantique-bat-nouveau-record-g6r7-139326/#xtor%3DRSS-8",
-              "published": "Tue, 17 Nov 2026 16:00:00 +0100",
-              "image": "https://cdn8.futura-sciences.com/buildsv6/images/wide1920/9/e/e/9ee5b5a5ba_50237007_ruban-atlantique.jpg",
-              "source": "Futura Sciences"
-            },
-            {
-              "title": "Cet aspirateur-balai Shark spécial prisé perd 120 € sur son prix avant le Black Friday avec cette remise de 38 %",
-              "link": "https://www.futura-sciences.com/conso/bons-plans/guides-entretien-sols-cet-aspirateur-balai-shark-special-prise-perd-120-son-prix-avant-black-friday-cette-remise-38-11862/#xtor%3DRSS-8",
-              "published": "Tue, 17 Nov 2026 16:00:00 +0100",
-              "image": "https://cdn8.futura-sciences.com/buildsv6/images/wide1920/b/d/0/bd030b8284_50263447_shark-powerclean.jpg",
-              "source": "Futura Sciences"
-            },
-            {
-              "title": "Une explosion nucléaire pourrait neutraliser 99 % des satellites en orbite basse",
-              "link": "https://sciencepost.fr/une-explosion-nucleaire-pourrait-neutraliser-99-des-satellites-en-orbite-basse/",
-              "published": "Tue, 17 Nov 2026 11:32:00 +0000",
-              "image": "https://sciencepost.fr/wp-content/uploads/2026/11/satellites-en-orbite-basse-une-seule-explosion-en-altitude-pourrait-presque-tous-les-neutraliser-fea-1794473853.png",
-              "source": "SciencePost"
-            }
-          ]
-        },
-        "sante": {
-          "label": "🏥 Santé",
-          "source": "https://www.sciencesetavenir.fr/sante/rss.xml",
-          "sources": [
-            "Sciences et Avenir",
-            "Santé Magazine"
-          ],
-          "items": [
-            {
-              "title": "Arthrose cervicale : quelle position adopter pour dormir ?",
-              "link": "https://www.santemagazine.fr/sante/maladies/maladies-des-os-et-des-articulations/arthrose-cervicale-quelle-position-adopter-pour-dormir-1161557",
-              "published": "Tue, 17 Nov 2026 12:47:01 +0100",
-              "image": "https://i-sam.unimedias.fr/2026/11/17/comment_dormir_avec_arthrose_cervicale.jpg?auto=format%2Ccompress&crop=faces&cs=tinysrgb&fit=max&ixlib=php-4.1.0&w=1500",
-              "source": "Santé Magazine"
-            },
-            {
-              "title": "Unicef alerte sur la santé mentale des jeunes",
-              "link": "https://www.sciencesetavenir.fr/sante/violences-precarite-isolement-l-environnement-pese-sur-la-sante-mentale-des-enfants_196170?xtor=RSS-16",
-              "published": "Tue, 17 Nov 2026 11:11:21 +0000",
-              "image": "https://www.sciencesetavenir.fr/assets/img/2026/11/17/cover-r4x3w1200-6afc2fb227a92-fille.jpg",
-              "source": "Sciences et Avenir"
-            },
-            {
-              "title": "La cocaïne se démocratise et bouleverse les circuits du trafic en France",
-              "link": "https://www.sciencesetavenir.fr/sante/cocaine-une-consommation-qui-s-etend-a-tous-les-territoires-et-milieux-sociaux_196151?xtor=RSS-16",
-              "published": "Tue, 17 Nov 2026 11:06:42 +0000",
-              "image": "https://www.sciencesetavenir.fr/assets/img/2026/11/16/cover-r4x3w1200-6afaf313f11b8-31074fb92fbdac76534c12fa961b473be5ea9c01-jpg.jpg",
-              "source": "Sciences et Avenir"
-            }
-          ]
-        },
-        "sport": {
-          "label": "⚽ Sport",
-          "source": "https://www.lemonde.fr/sport/rss_full.xml",
-          "sources": [
-            "Le Monde Sport",
-            "France 24 Sport"
-          ],
-          "items": [
-            {
-              "title": "« Complice du “système Infantino”, Arsène Wenger a néanmoins été vu comme un recours crédible pour présider la FIFA »",
-              "link": "https://www.lemonde.fr/sport/article/2026/11/17/complice-du-systeme-infantino-arsene-wenger-a-neanmoins-ete-vu-comme-un-recours-credible-pour-presider-la-fifa_6812974_3242.html",
-              "published": "Tue, 17 Nov 2026 14:30:10 +0100",
-              "image": "https://img.lemde.fr/2026/11/16/234/0/4335/2167/644/322/60/0/be8f883_upload-1-8ehfnct125pp-000-6748694.jpg",
-              "source": "Le Monde Sport"
-            },
-            {
-              "title": "Philippe Diallo, un candidat « peu connu » pour diriger la FIFA, qui devra « fissurer le bloc » autour de Gianni Infantino, selon la presse internationale",
-              "link": "https://www.lemonde.fr/sport/article/2026/11/17/avec-la-candidature-de-philippe-diallo-a-la-tete-de-la-fifa-la-presse-internationale-decouvre-un-candidat-peu-connu-qui-devra-fissurer-le-bloc-autour-de-gianni-infantino_6812953_3242.html",
-              "published": "Tue, 17 Nov 2026 11:27:27 +0100",
-              "image": "https://img.lemde.fr/2026/11/17/450/0/5403/2701/644/322/60/0/124d8ab_upload-1-ptxldchtejx6-000-b68d3g4.jpg",
               "source": "Le Monde Sport"
             },
             {
