@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T11:09:19Z",
+  "updated_at": "2026-12-20T11:17:25Z",
   "sources": [
     "Google Trends FR (recherches)",
     "Google News FR (une)",
@@ -10,59 +10,55 @@
   ],
   "words": [
     {
-      "word": "décembre",
-      "count": 10
-    },
-    {
       "word": "france",
-      "count": 10
-    },
-    {
-      "word": "dune",
-      "count": 8
-    },
-    {
-      "word": "près",
-      "count": 6
+      "count": 12
     },
     {
       "word": "présidentielle",
-      "count": 6
+      "count": 9
     },
     {
-      "word": "accord",
-      "count": 5
-    },
-    {
-      "word": "budget",
-      "count": 5
-    },
-    {
-      "word": "emmanuel",
-      "count": 5
-    },
-    {
-      "word": "guerre",
-      "count": 5
-    },
-    {
-      "word": "macron",
-      "count": 5
+      "word": "israël",
+      "count": 8
     },
     {
       "word": "noël",
+      "count": 7
+    },
+    {
+      "word": "contre",
+      "count": 6
+    },
+    {
+      "word": "ukraine",
+      "count": 6
+    },
+    {
+      "word": "david",
       "count": 5
     },
     {
-      "word": "patron",
+      "word": "décembre",
       "count": 5
     },
     {
-      "word": "rassemblement",
+      "word": "eisenkot",
       "count": 5
     },
     {
-      "word": "signe",
+      "word": "jean",
+      "count": 5
+    },
+    {
+      "word": "minutes",
+      "count": 5
+    },
+    {
+      "word": "netanyahu",
+      "count": 5
+    },
+    {
+      "word": "pro",
       "count": 5
     },
     {
@@ -70,43 +66,19 @@
       "count": 4
     },
     {
-      "word": "appelle",
+      "word": "dune",
       "count": 4
     },
     {
-      "word": "avengers",
+      "word": "guerre",
       "count": 4
     },
     {
-      "word": "cgt",
+      "word": "luchaire",
       "count": 4
     },
     {
-      "word": "euro",
-      "count": 4
-    },
-    {
-      "word": "film",
-      "count": 4
-    },
-    {
-      "word": "gaza",
-      "count": 4
-    },
-    {
-      "word": "liste",
-      "count": 4
-    },
-    {
-      "word": "luigi",
-      "count": 4
-    },
-    {
-      "word": "mangione",
-      "count": 4
-    },
-    {
-      "word": "manifestations",
+      "word": "manifestation",
       "count": 4
     },
     {
@@ -114,20 +86,48 @@
       "count": 4
     },
     {
-      "word": "norvège",
+      "word": "monde",
       "count": 4
     },
     {
-      "word": "paris",
+      "word": "ont",
       "count": 4
     },
     {
-      "word": "parisien",
+      "word": "personnes",
       "count": 4
     },
     {
-      "word": "partie",
+      "word": "samedi",
       "count": 4
+    },
+    {
+      "word": "comment",
+      "count": 3
+    },
+    {
+      "word": "deux",
+      "count": 3
+    },
+    {
+      "word": "direct",
+      "count": 3
+    },
+    {
+      "word": "dégénère",
+      "count": 3
+    },
+    {
+      "word": "edouard",
+      "count": 3
+    },
+    {
+      "word": "euros",
+      "count": 3
+    },
+    {
+      "word": "explosion",
+      "count": 3
     }
   ]
 }
