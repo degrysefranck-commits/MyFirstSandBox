@@ -1,72 +1,75 @@
 {
-  "updated_at": "2026-12-20T11:17:25Z",
+  "updated_at": "2026-12-21T13:41:25Z",
   "sources": [
     "Google Trends FR (recherches)",
     "Google News FR (une)",
     "France 24 (une)",
     "France Info (une)",
-    "Le Monde (une)",
-    "Wikipedia FR (top consultations)"
+    "Le Monde (une)"
   ],
   "words": [
     {
-      "word": "france",
-      "count": 12
-    },
-    {
-      "word": "présidentielle",
-      "count": 9
-    },
-    {
-      "word": "israël",
-      "count": 8
-    },
-    {
       "word": "noël",
+      "count": 10
+    },
+    {
+      "word": "barrot",
       "count": 7
     },
     {
-      "word": "contre",
+      "word": "deux",
+      "count": 7
+    },
+    {
+      "word": "macron",
+      "count": 7
+    },
+    {
+      "word": "monde",
+      "count": 7
+    },
+    {
+      "word": "brièvement",
       "count": 6
     },
     {
-      "word": "ukraine",
+      "word": "france",
       "count": 6
     },
     {
-      "word": "david",
-      "count": 5
-    },
-    {
-      "word": "décembre",
-      "count": 5
-    },
-    {
-      "word": "eisenkot",
-      "count": 5
+      "word": "gaza",
+      "count": 6
     },
     {
       "word": "jean",
+      "count": 6
+    },
+    {
+      "word": "ministre",
+      "count": 6
+    },
+    {
+      "word": "emmanuel",
       "count": 5
     },
     {
-      "word": "minutes",
+      "word": "face",
       "count": 5
     },
     {
-      "word": "netanyahu",
+      "word": "liban",
       "count": 5
     },
     {
-      "word": "pro",
+      "word": "mort",
       "count": 5
     },
     {
-      "word": "américain",
+      "word": "arrêtés",
       "count": 4
     },
     {
-      "word": "dune",
+      "word": "français",
       "count": 4
     },
     {
@@ -74,59 +77,55 @@
       "count": 4
     },
     {
-      "word": "luchaire",
+      "word": "première",
       "count": 4
     },
     {
-      "word": "manifestation",
-      "count": 4
-    },
-    {
-      "word": "mobilisation",
-      "count": 4
-    },
-    {
-      "word": "monde",
-      "count": 4
-    },
-    {
-      "word": "ont",
-      "count": 4
-    },
-    {
-      "word": "personnes",
-      "count": 4
-    },
-    {
-      "word": "samedi",
-      "count": 4
-    },
-    {
-      "word": "comment",
+      "word": "attaque",
       "count": 3
     },
     {
-      "word": "deux",
+      "word": "attentat",
       "count": 3
     },
     {
-      "word": "direct",
+      "word": "beyrouth",
       "count": 3
     },
     {
-      "word": "dégénère",
+      "word": "bfm",
       "count": 3
     },
     {
-      "word": "edouard",
+      "word": "contre",
       "count": 3
     },
     {
-      "word": "euros",
+      "word": "défense",
       "count": 3
     },
     {
-      "word": "explosion",
+      "word": "ferroviaire",
+      "count": 3
+    },
+    {
+      "word": "fois",
+      "count": 3
+    },
+    {
+      "word": "israël",
+      "count": 3
+    },
+    {
+      "word": "lfi",
+      "count": 3
+    },
+    {
+      "word": "menaces",
+      "count": 3
+    },
+    {
+      "word": "notamment",
       "count": 3
     }
   ]
