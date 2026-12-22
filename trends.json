@@ -1,131 +1,132 @@
 {
-  "updated_at": "2026-12-21T13:41:25Z",
+  "updated_at": "2026-12-22T13:04:46Z",
   "sources": [
     "Google Trends FR (recherches)",
     "Google News FR (une)",
     "France 24 (une)",
     "France Info (une)",
-    "Le Monde (une)"
+    "Le Monde (une)",
+    "Wikipedia FR (top consultations)"
   ],
   "words": [
     {
-      "word": "noël",
+      "word": "france",
       "count": 10
     },
     {
-      "word": "barrot",
+      "word": "film",
+      "count": 8
+    },
+    {
+      "word": "noël",
       "count": 7
     },
     {
-      "word": "deux",
-      "count": 7
+      "word": "dune",
+      "count": 6
     },
     {
       "word": "macron",
-      "count": 7
+      "count": 6
     },
     {
       "word": "monde",
-      "count": 7
-    },
-    {
-      "word": "brièvement",
       "count": 6
     },
     {
-      "word": "france",
+      "word": "onu",
       "count": 6
     },
     {
-      "word": "gaza",
+      "word": "premier",
       "count": 6
     },
     {
-      "word": "jean",
+      "word": "présidentielle",
       "count": 6
     },
     {
-      "word": "ministre",
+      "word": "trump",
       "count": 6
+    },
+    {
+      "word": "amine",
+      "count": 5
+    },
+    {
+      "word": "catherine",
+      "count": 5
     },
     {
       "word": "emmanuel",
       "count": 5
     },
     {
-      "word": "face",
+      "word": "fin",
       "count": 5
+    },
+    {
+      "word": "gouvernement",
+      "count": 5
+    },
+    {
+      "word": "nouvelle",
+      "count": 5
+    },
+    {
+      "word": "donald",
+      "count": 4
+    },
+    {
+      "word": "eisenkot",
+      "count": 4
+    },
+    {
+      "word": "europe",
+      "count": 4
+    },
+    {
+      "word": "famille",
+      "count": 4
+    },
+    {
+      "word": "française",
+      "count": 4
+    },
+    {
+      "word": "insoumise",
+      "count": 4
+    },
+    {
+      "word": "kessaci",
+      "count": 4
     },
     {
       "word": "liban",
-      "count": 5
+      "count": 4
+    },
+    {
+      "word": "ministre",
+      "count": 4
     },
     {
       "word": "mort",
-      "count": 5
-    },
-    {
-      "word": "arrêtés",
       "count": 4
     },
     {
-      "word": "français",
+      "word": "unis",
       "count": 4
     },
     {
-      "word": "guerre",
-      "count": 4
-    },
-    {
-      "word": "première",
-      "count": 4
-    },
-    {
-      "word": "attaque",
+      "word": "bordeaux",
       "count": 3
     },
     {
-      "word": "attentat",
+      "word": "chine",
       "count": 3
     },
     {
-      "word": "beyrouth",
-      "count": 3
-    },
-    {
-      "word": "bfm",
-      "count": 3
-    },
-    {
-      "word": "contre",
-      "count": 3
-    },
-    {
-      "word": "défense",
-      "count": 3
-    },
-    {
-      "word": "ferroviaire",
-      "count": 3
-    },
-    {
-      "word": "fois",
-      "count": 3
-    },
-    {
-      "word": "israël",
-      "count": 3
-    },
-    {
-      "word": "lfi",
-      "count": 3
-    },
-    {
-      "word": "menaces",
-      "count": 3
-    },
-    {
-      "word": "notamment",
+      "word": "conseil",
       "count": 3
     }
   ]
