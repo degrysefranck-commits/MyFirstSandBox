@@ -62,11 +62,11 @@
                 </form>
 
                 <ul class="rules">
-                    <li><b>Bonne réponse</b> : cliquez la réponse sur le tableau, elle rapporte ses points.</li>
-                    <li><b>Trois erreurs</b> : la banque est mise à disposition de l'autre équipe pour un vol unique.</li>
+                    <li><b>Chaque famille tape sa proposition</b> : si la réponse figure sur le tableau, elle rapporte ses points.</li>
+                    <li><b>Réponse inconnue</b> : elle compte comme une erreur. Trois erreurs et la banque part en vol.</li>
                     <li><b>Multiplicateurs</b> : ×1, ×2 puis ×3. La manche finale se joue en face à face.</li>
                 </ul>
-                <p class="hero-foot">Un seul écran suffit : un animateur clique, les deux familles devinent.</p>
+                <p class="hero-foot">Un seul écran suffit : chaque famille tape sa réponse au clavier, l'animateur corrige au clic.</p>
             </div>
         </section>
 
@@ -121,6 +121,20 @@
                 </aside>
             </div>
 
+            <form class="proposal" id="proposal-form" autocomplete="off">
+                <div class="proposal-head">
+                    <label class="proposal-label" id="proposal-turn" for="proposal-input">À vous, Famille Martin</label>
+                    <span class="proposal-hint" id="proposal-hint" aria-live="polite">Tapez la réponse, puis validez.</span>
+                </div>
+                <div class="proposal-field">
+                    <input class="proposal-input" id="proposal-input" type="text" name="proposal" maxlength="60"
+                           placeholder="Saisissez la réponse…" enterkeyhint="send" autocapitalize="off"
+                           autocorrect="off" spellcheck="false" aria-labelledby="proposal-turn">
+                    <button class="btn btn-primary proposal-submit" id="proposal-submit" type="submit">Valider <kbd>⏎</kbd></button>
+                </div>
+                <ul class="proposals" id="proposals" aria-label="Propositions faites pour cette question"></ul>
+            </form>
+
             <div class="controls">
                 <button class="btn btn-danger" id="strike-btn" type="button">Erreur <kbd>X</kbd></button>
                 <button class="btn btn-ghost" id="switch-btn" type="button">Changer d'équipe</button>
@@ -129,7 +143,7 @@
                 <button class="btn btn-primary" id="next-btn" type="button" disabled>Question suivante <kbd>⏎</kbd></button>
             </div>
 
-            <p class="shortcuts">Raccourcis : <kbd>1</kbd>–<kbd>9</kbd> révéler une réponse · <kbd>X</kbd> erreur · <kbd>⏎</kbd> suivant</p>
+            <p class="shortcuts">Chaque famille tape sa proposition puis <kbd>⏎</kbd> · clic sur une ligne pour corriger · <kbd>1</kbd>–<kbd>9</kbd> révéler · <kbd>X</kbd> erreur · <kbd>Échap</kbd> vider</p>
         </section>
 
         <section class="screen" id="screen-results">

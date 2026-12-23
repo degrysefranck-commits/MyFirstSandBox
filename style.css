@@ -828,6 +828,138 @@ kbd {
     color: rgba(169, 163, 201, 0.55);
 }
 
+/* ---------- Saisie des propositions ---------- */
+
+.proposal {
+    max-width: 860px;
+    margin: clamp(14px, 2.4vh, 26px) auto 0;
+    padding: 14px 18px 12px;
+    border-radius: calc(var(--radius) + 4px);
+    border: 1px solid rgba(245, 195, 75, 0.24);
+    background: rgba(18, 16, 42, 0.86);
+    box-shadow: var(--shadow);
+    backdrop-filter: blur(12px);
+}
+
+.proposal-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 8px 16px;
+    margin-bottom: 10px;
+    flex-wrap: wrap;
+}
+
+.proposal-label {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--gold);
+}
+
+.proposal-hint {
+    font-size: 12px;
+    color: var(--muted);
+}
+
+.proposal-hint.is-ok {
+    color: var(--ok);
+}
+
+.proposal-hint.is-bad {
+    color: var(--danger);
+}
+
+.proposal-hint.is-dup {
+    color: var(--gold);
+}
+
+.proposal-field {
+    display: flex;
+    gap: 10px;
+}
+
+.proposal-input {
+    flex: 1;
+    min-width: 0;
+    padding: 13px 16px;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    background: rgba(7, 6, 15, 0.7);
+    color: var(--text);
+    font: inherit;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.proposal-input::placeholder {
+    color: rgba(169, 163, 201, 0.6);
+}
+
+.proposal-input:focus {
+    outline: none;
+    border-color: var(--gold);
+    box-shadow: 0 0 0 3px rgba(245, 195, 75, 0.18);
+}
+
+.proposal-input:disabled {
+    opacity: 0.45;
+}
+
+.proposal-submit {
+    flex: 0 0 auto;
+}
+
+.proposals {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    max-height: 74px;
+    overflow-y: auto;
+    margin: 10px 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.proposals:empty {
+    display: none;
+}
+
+.proposal-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    max-width: 100%;
+    padding: 4px 11px;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    background: rgba(255, 255, 255, 0.04);
+    font-size: 12px;
+    color: var(--muted);
+}
+
+.proposal-chip span {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.proposal-chip.is-ok {
+    color: #bfffe0;
+    border-color: rgba(61, 220, 151, 0.42);
+}
+
+.proposal-chip.is-bad {
+    color: #ffb3c1;
+    border-color: rgba(255, 61, 95, 0.42);
+}
+
+.proposal-chip.is-dup {
+    color: var(--gold);
+    border-color: rgba(245, 195, 75, 0.38);
+}
+
 /* ---------- Bandeau d'annonce ---------- */
 
 .banner {
@@ -1085,6 +1217,18 @@ kbd {
     .controls .btn {
         padding: 10px 15px;
         font-size: 13px;
+    }
+
+    .proposal {
+        padding: 12px 14px 10px;
+    }
+
+    .proposal-field {
+        flex-direction: column;
+    }
+
+    .proposal-submit {
+        width: 100%;
     }
 
     .controls .btn-primary {

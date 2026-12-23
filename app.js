@@ -36,6 +36,12 @@
         undoBtn: document.getElementById("undo-btn"),
         revealAllBtn: document.getElementById("reveal-all-btn"),
         nextBtn: document.getElementById("next-btn"),
+        proposalForm: document.getElementById("proposal-form"),
+        proposalInput: document.getElementById("proposal-input"),
+        proposalSubmit: document.getElementById("proposal-submit"),
+        proposalTurn: document.getElementById("proposal-turn"),
+        proposalHint: document.getElementById("proposal-hint"),
+        proposals: document.getElementById("proposals"),
         banner: document.getElementById("banner"),
         resultsKicker: document.getElementById("results-kicker"),
         resultsTitle: document.getElementById("results-title"),
@@ -67,6 +73,8 @@
         stealTeam: null,
         awarded: null,
         final: { picks: [], tallies: [0, 0] },
+        proposals: [],
+        hint: null,
         history: [],
         muted: false
     };
@@ -88,6 +96,107 @@
 
     function formatScore(value) {
         return scoreFormat.format(value);
+    }
+
+    /* ---------- Reconnaissance des propositions ---------- */
+
+    const MATCH_THRESHOLD = 0.78;
+    const STOPWORDS = new Set((
+        "le la les l un une des du de d au aux a et ou en dans sur sous pour par avec sans " +
+        "son sa ses mon ma mes ton ta tes notre nos votre vos leur leurs ce cet cette ces " +
+        "il elle ils elles on nous vous je tu se s que qui quoi ne pas plus tres tout tous " +
+        "toute toutes comme chez y est sont etre avoir c j qu"
+    ).split(" "));
+
+    function normalize(value) {
+        return String(value)
+            .toLowerCase()
+            .replace(/œ/g, "oe")
+            .replace(/æ/g, "ae")
+            .normalize("NFD")
+            .replace(/[\u0300-\u036f]/g, "")
+            .replace(/['’`]/g, " ")
+            .replace(/[^a-z0-9]+/g, " ")
+            .replace(/\s+/g, " ")
+            .trim();
+    }
+
+    function keywords(normalized) {
+        return normalized.split(" ").filter(function (word) {
+            return word.length > 1 && !STOPWORDS.has(word);
+        });
+    }
+
+    function levenshtein(a, b) {
+        if (a === b) return 0;
+        let previous = [];
+        for (let j = 0; j <= b.length; j += 1) previous[j] = j;
+        for (let i = 1; i <= a.length; i += 1) {
+            const current = [i];
+            for (let j = 1; j <= b.length; j += 1) {
+                const cost = a.charAt(i - 1) === b.charAt(j - 1) ? 0 : 1;
+                current[j] = Math.min(previous[j] + 1, current[j - 1] + 1, previous[j - 1] + cost);
+            }
+            previous = current;
+        }
+        return previous[b.length];
+    }
+
+    function wordClose(a, b) {
+        return 1 - levenshtein(a, b) / Math.max(1, a.length, b.length);
+    }
+
+    function similarity(proposal, answer) {
+        const left = normalize(proposal);
+        const right = normalize(answer);
+        if (!left || !right) return 0;
+        if (left === right) return 1;
+
+        const leftWords = keywords(left);
+        const rightWords = keywords(right);
+        if (!leftWords.length || !rightWords.length) {
+            return wordClose(left, right);
+        }
+
+        const leftSet = new Set(leftWords);
+        const rightSet = new Set(rightWords);
+        if (leftWords.every(function (word) { return rightSet.has(word); }) ||
+            rightWords.every(function (word) { return leftSet.has(word); })) {
+            return 1;
+        }
+
+        const covered = leftWords.every(function (word) {
+            return rightWords.some(function (other) { return wordClose(word, other) >= 0.82; });
+        });
+        if (covered) return 1;
+
+        const shared = leftWords.filter(function (word) { return rightSet.has(word); }).length;
+        const union = new Set(leftWords.concat(rightWords)).size;
+        const jaccard = shared / union;
+        const close = wordClose(leftWords.join(" "), rightWords.join(" "));
+        return Math.max(jaccard, close);
+    }
+
+    function answerScore(proposal, answer) {
+        let best = similarity(proposal, answer.text);
+        (answer.aliases || []).forEach(function (alias) {
+            best = Math.max(best, similarity(proposal, alias));
+        });
+        return best;
+    }
+
+    function findAnswer(proposal) {
+        if (!state.question) return null;
+        let bestIndex = null;
+        let bestScore = 0;
+        state.question.answers.forEach(function (answer, index) {
+            const score = answerScore(proposal, answer);
+            if (score >= MATCH_THRESHOLD && score > bestScore) {
+                bestScore = score;
+                bestIndex = index;
+            }
+        });
+        return bestIndex;
     }
 
     /* ---------- Audio ---------- */
@@ -255,8 +364,11 @@
         state.history = [];
         state.activeTeam = (state.roundIndex * QUESTIONS_PER_ROUND + state.questionIndex) % 2;
         state.phase = "play";
+        state.proposals = [];
+        state.hint = null;
         renderedQuestion = null;
         render();
+        focusProposal();
     }
 
     function startFinal() {
@@ -280,8 +392,11 @@
         state.history = [];
         state.phase = "pick";
         state.final.picks = [];
+        state.proposals = [];
+        state.hint = null;
         renderedQuestion = null;
         render();
+        focusProposal();
     }
 
     function multiplier() {
@@ -303,7 +418,9 @@
             phase: state.phase,
             stealTeam: state.stealTeam,
             awarded: state.awarded,
-            final: state.final
+            final: state.final,
+            proposals: state.proposals,
+            hint: state.hint
         }));
         if (state.history.length > MAX_HISTORY) state.history.shift();
     }
@@ -315,6 +432,7 @@
         els.banner.classList.remove("is-visible");
         sfx("tick");
         render();
+        focusProposal();
     }
 
     function revealAnswer(index) {
@@ -329,6 +447,11 @@
         if (state.phase === "awarded" || state.revealed[index]) return;
 
         pushHistory();
+        applyReveal(index);
+    }
+
+    function applyReveal(index) {
+        const answers = state.question.answers;
         state.revealed[index] = true;
         state.pot += answers[index].points;
         sfx("correct");
@@ -344,7 +467,10 @@
     function addStrike() {
         if (state.mode === "final" || state.phase === "awarded") return;
         pushHistory();
+        applyStrike();
+    }
 
+    function applyStrike() {
         if (state.phase === "steal") {
             const defender = 1 - state.stealTeam;
             sfx("wrong");
@@ -369,9 +495,83 @@
         if (state.mode === "final" || state.phase !== "play") return;
         pushHistory();
         state.activeTeam = 1 - state.activeTeam;
+        state.hint = null;
         sfx("tick");
         banner(state.teams[state.activeTeam].name + " prend le tableau.");
         render();
+        focusProposal();
+    }
+
+    function canPropose() {
+        if (!state.question) return false;
+        if (state.mode === "final") return state.phase === "pick" && state.final.picks.length < 2;
+        return state.phase !== "awarded";
+    }
+
+    function focusProposal() {
+        if (state.screen !== "game") return;
+        if (!els.proposalInput || els.proposalInput.disabled) return;
+        try {
+            els.proposalInput.focus({ preventScroll: true });
+        } catch (error) {
+            els.proposalInput.focus();
+        }
+    }
+
+    function submitProposal(event) {
+        if (event) event.preventDefault();
+        if (!canPropose()) return;
+
+        const raw = els.proposalInput.value.replace(/\s+/g, " ").trim();
+        if (!raw) return;
+        els.proposalInput.value = "";
+
+        const repeated = state.proposals.some(function (entry) {
+            return entry.kind === "bad" && normalize(entry.text) === normalize(raw);
+        });
+        if (repeated) {
+            state.hint = { text: "« " + raw + " » a déjà été proposée.", kind: "dup" };
+            sfx("tick");
+            render();
+            focusProposal();
+            return;
+        }
+
+        const index = findAnswer(raw);
+
+        if (state.mode === "final") {
+            const team = state.teams[state.final.picks.length];
+            const last = state.final.picks.length === 1;
+            pushHistory();
+            state.proposals.push({
+                text: "Réponse de " + team.name + (index === null ? " (hors tableau)" : ""),
+                kind: index === null ? "bad" : "ok"
+            });
+            state.hint = last
+                ? { text: "Question terminée : comparez les réponses.", kind: "dup" }
+                : { text: "Réponse enregistrée pour " + team.name + ". On garde le secret !", kind: "dup" };
+            applyFinalPick(index);
+            focusProposal();
+            return;
+        }
+
+        const answers = state.question.answers;
+        pushHistory();
+        if (index === null) {
+            state.proposals.push({ text: raw, kind: "bad" });
+            state.hint = { text: "« " + raw + " » n'est pas sur le tableau : erreur.", kind: "bad" };
+            applyStrike();
+        } else if (state.revealed[index]) {
+            state.proposals.push({ text: raw, kind: "dup" });
+            state.hint = { text: "« " + answers[index].text + " » a déjà été trouvée.", kind: "dup" };
+            sfx("tick");
+            render();
+        } else {
+            state.proposals.push({ text: raw, kind: "ok" });
+            state.hint = { text: "Bonne réponse : " + answers[index].text + " (+" + answers[index].points + ")", kind: "ok" };
+            applyReveal(index);
+        }
+        focusProposal();
     }
 
     function revealAll() {
@@ -445,6 +645,10 @@
     function pickFinalAnswer(index) {
         if (state.phase !== "pick" || state.final.picks.length >= 2) return;
         pushHistory();
+        applyFinalPick(index);
+    }
+
+    function applyFinalPick(index) {
         state.final.picks.push(index);
         sfx("tick");
         if (state.final.picks.length === 2) resolveFinalQuestion();
@@ -454,22 +658,26 @@
     function resolveFinalQuestion() {
         const picks = state.final.picks;
         const answers = state.question.answers;
-        const pointsA = answers[picks[0]].points;
-        const pointsB = answers[picks[1]].points;
-        const match = picks[0] === picks[1];
+        const pointsA = picks[0] === null ? 0 : answers[picks[0]].points;
+        const pointsB = picks[1] === null ? 0 : answers[picks[1]].points;
+        const match = picks[0] !== null && picks[0] === picks[1];
         const gainA = match ? pointsA * 2 : pointsA;
         const gainB = match ? pointsB * 2 : pointsB;
 
         state.final.tallies[0] += gainA;
         state.final.tallies[1] += gainB;
-        state.revealed[picks[0]] = true;
-        state.revealed[picks[1]] = true;
+        if (picks[0] !== null) state.revealed[picks[0]] = true;
+        if (picks[1] !== null) state.revealed[picks[1]] = true;
         state.phase = "awarded";
         state.awarded = { team: null, points: 0, match: match };
 
         if (match) {
             banner("Réponses identiques : " + formatScore(gainA) + " et " + formatScore(gainB) + " points doublés !");
             sfx("steal");
+        } else if (picks[0] === null || picks[1] === null) {
+            banner("Réponse hors tableau : " + formatScore(gainA) + " point" +
+                (gainA > 1 ? "s" : "") + " contre " + formatScore(gainB) + " point" + (gainB > 1 ? "s" : "") + ".");
+            sfx("wrong");
         } else {
             banner("Réponses différentes : " + formatScore(gainA) + " points contre " + formatScore(gainB) + ".");
             sfx("correct");
@@ -558,7 +766,64 @@
         renderHud();
         renderTeams();
         renderBoard();
+        renderProposal();
         renderControls();
+    }
+
+    function renderProposal() {
+        if (!state.question) return;
+
+        const isFinal = state.mode === "final";
+        let label = "";
+        let placeholder = "Saisissez la réponse…";
+        let disabled = false;
+
+        if (isFinal) {
+            if (state.phase === "pick") {
+                const team = state.teams[state.final.picks.length];
+                label = "Au tour de " + team.name;
+                placeholder = "Réponse de " + team.name + "…";
+            } else {
+                label = "Question terminée";
+                placeholder = "Réponses enregistrées";
+                disabled = true;
+            }
+        } else if (state.phase === "awarded") {
+            label = "Banque attribuée";
+            placeholder = "Question terminée";
+            disabled = true;
+        } else if (state.phase === "steal") {
+            label = "Vol : " + state.teams[state.stealTeam].name + " — une seule réponse";
+        } else {
+            label = "À vous, " + state.teams[state.activeTeam].name;
+        }
+
+        els.proposalTurn.textContent = label;
+        els.proposalInput.placeholder = placeholder;
+        els.proposalInput.disabled = disabled;
+        els.proposalSubmit.disabled = disabled;
+
+        const hint = state.hint;
+        els.proposalHint.textContent = hint ? hint.text : "Tapez la réponse, puis validez.";
+        els.proposalHint.classList.toggle("is-ok", Boolean(hint) && hint.kind === "ok");
+        els.proposalHint.classList.toggle("is-bad", Boolean(hint) && hint.kind === "bad");
+        els.proposalHint.classList.toggle("is-dup", Boolean(hint) && hint.kind === "dup");
+
+        els.proposals.textContent = "";
+        state.proposals.forEach(function (entry) {
+            const item = document.createElement("li");
+            item.className = "proposal-chip is-" + entry.kind;
+
+            const icon = document.createElement("b");
+            icon.textContent = entry.kind === "ok" ? "✓" : entry.kind === "bad" ? "✗" : "↺";
+            icon.setAttribute("aria-hidden", "true");
+
+            const value = document.createElement("span");
+            value.textContent = entry.text;
+
+            item.append(icon, value);
+            els.proposals.append(item);
+        });
     }
 
     function renderHud() {
@@ -749,6 +1014,8 @@
         revealAnswer(Number(button.dataset.index));
     });
 
+    els.proposalForm.addEventListener("submit", submitProposal);
+
     els.strikeBtn.addEventListener("click", addStrike);
     els.switchBtn.addEventListener("click", switchTeam);
     els.undoBtn.addEventListener("click", undo);
@@ -777,7 +1044,12 @@
     document.addEventListener("keydown", function (event) {
         if (state.screen !== "game") return;
         if (event.ctrlKey || event.metaKey || event.altKey) return;
-        if (event.target instanceof HTMLInputElement || event.target instanceof HTMLTextAreaElement) return;
+        if (event.target instanceof HTMLInputElement || event.target instanceof HTMLTextAreaElement) {
+            if (event.key === "Escape" && event.target === els.proposalInput) {
+                els.proposalInput.value = "";
+            }
+            return;
+        }
 
         const key = event.key.toLowerCase();
         if (/^[1-9]$/.test(key)) {
