@@ -129,6 +129,15 @@ doivent pas partager le même alias, sinon la reconnaissance retiendrait la prem
 Le dépôt est publié par GitHub Pages depuis la branche `main` : chaque commit sur `main`
 met le site à jour, sans workflow ni génération de fichiers.
 
+Deux précautions, GitHub Pages servant les fichiers avec un cache de 10 minutes :
+
+- les feuilles et scripts sont appelés avec un numéro de version (`style.css?v=3`,
+  `app.js?v=3`) : **l'incrémenter à chaque mise à jour**, sinon un visiteur peut garder
+  l'ancien JavaScript alors que la page est déjà à jour ;
+- la page ne contient **aucun `<form>`** (ni à l'accueil, ni pour la saisie) : tout est
+  traité au clic et à la touche `Entrée`, ce qui évite qu'une soumission native recharge
+  le site et renvoie à l'accueil.
+
 ## Mentions
 
 Hommage non officiel au jeu télévisé *La Famille en Or* ; aucune affiliation avec la

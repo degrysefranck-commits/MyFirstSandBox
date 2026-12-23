@@ -12,8 +12,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="icon" type="image/svg+xml" href="favicon.svg">
-    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg?v=3">
+    <link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
     <div class="stage" aria-hidden="true">
@@ -47,19 +47,19 @@
                     surveillez le vol de l'équipe adverse.
                 </p>
 
-                <form class="setup" id="setup-form" autocomplete="off">
+                <div class="setup" id="setup-panel" role="group" aria-label="Noms des équipes">
                     <div class="setup-grid">
                         <label class="setup-field">
                             <span>Équipe 1</span>
-                            <input id="team-a-input" type="text" maxlength="24" value="Famille Martin" required>
+                            <input id="team-a-input" type="text" maxlength="24" value="Famille Martin" autocomplete="off">
                         </label>
                         <label class="setup-field">
                             <span>Équipe 2</span>
-                            <input id="team-b-input" type="text" maxlength="24" value="Famille Bernard" required>
+                            <input id="team-b-input" type="text" maxlength="24" value="Famille Bernard" autocomplete="off">
                         </label>
                     </div>
-                    <button class="btn btn-primary btn-xl" type="submit">Commencer la partie</button>
-                </form>
+                    <button class="btn btn-primary btn-xl" id="start-btn" type="button">Commencer la partie</button>
+                </div>
 
                 <ul class="rules">
                     <li><b>Chaque famille tape sa proposition</b> : si la réponse figure sur le tableau, elle rapporte ses points.</li>
@@ -121,7 +121,7 @@
                 </aside>
             </div>
 
-            <form class="proposal" id="proposal-form" autocomplete="off">
+            <div class="proposal" id="proposal-panel" role="group" aria-labelledby="proposal-turn">
                 <div class="proposal-head">
                     <label class="proposal-label" id="proposal-turn" for="proposal-input">À vous, Famille Martin</label>
                     <span class="proposal-hint" id="proposal-hint" aria-live="polite">Tapez la réponse, puis validez.</span>
@@ -130,10 +130,10 @@
                     <input class="proposal-input" id="proposal-input" type="text" name="proposal" maxlength="60"
                            placeholder="Saisissez la réponse…" enterkeyhint="send" autocapitalize="off"
                            autocorrect="off" spellcheck="false" aria-labelledby="proposal-turn">
-                    <button class="btn btn-primary proposal-submit" id="proposal-submit" type="submit">Valider <kbd>⏎</kbd></button>
+                    <button class="btn btn-primary proposal-submit" id="proposal-submit" type="button">Valider <kbd>⏎</kbd></button>
                 </div>
                 <ul class="proposals" id="proposals" aria-label="Propositions faites pour cette question"></ul>
-            </form>
+            </div>
 
             <div class="controls">
                 <button class="btn btn-danger" id="strike-btn" type="button">Erreur <kbd>X</kbd></button>
@@ -167,7 +167,7 @@
         Hommage non officiel au jeu télévisé <em>La Famille en Or</em> · aucune affiliation avec la production.
     </footer>
 
-    <script src="data/questions.js"></script>
-    <script src="app.js"></script>
+    <script src="data/questions.js?v=3"></script>
+    <script src="app.js?v=3"></script>
 </body>
 </html>

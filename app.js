@@ -15,7 +15,7 @@
         },
         teamAInput: document.getElementById("team-a-input"),
         teamBInput: document.getElementById("team-b-input"),
-        setupForm: document.getElementById("setup-form"),
+        startBtn: document.getElementById("start-btn"),
         logoBtn: document.getElementById("logo-btn"),
         soundBtn: document.getElementById("sound-btn"),
         restartBtn: document.getElementById("restart-btn"),
@@ -36,7 +36,6 @@
         undoBtn: document.getElementById("undo-btn"),
         revealAllBtn: document.getElementById("reveal-all-btn"),
         nextBtn: document.getElementById("next-btn"),
-        proposalForm: document.getElementById("proposal-form"),
         proposalInput: document.getElementById("proposal-input"),
         proposalSubmit: document.getElementById("proposal-submit"),
         proposalTurn: document.getElementById("proposal-turn"),
@@ -518,8 +517,7 @@
         }
     }
 
-    function submitProposal(event) {
-        if (event) event.preventDefault();
+    function submitProposal() {
         if (!canPropose()) return;
 
         const raw = els.proposalInput.value.replace(/\s+/g, " ").trim();
@@ -1003,9 +1001,15 @@
 
     /* ---------- Événements ---------- */
 
-    els.setupForm.addEventListener("submit", function (event) {
-        event.preventDefault();
-        startGame();
+    els.startBtn.addEventListener("click", startGame);
+
+    [els.teamAInput, els.teamBInput].forEach(function (input) {
+        input.addEventListener("keydown", function (event) {
+            if (event.key === "Enter") {
+                event.preventDefault();
+                startGame();
+            }
+        });
     });
 
     els.answers.addEventListener("click", function (event) {
@@ -1014,7 +1018,18 @@
         revealAnswer(Number(button.dataset.index));
     });
 
-    els.proposalForm.addEventListener("submit", submitProposal);
+    els.proposalSubmit.addEventListener("click", function () {
+        submitProposal();
+    });
+
+    els.proposalInput.addEventListener("keydown", function (event) {
+        if (event.key === "Enter") {
+            event.preventDefault();
+            submitProposal();
+        } else if (event.key === "Escape") {
+            els.proposalInput.value = "";
+        }
+    });
 
     els.strikeBtn.addEventListener("click", addStrike);
     els.switchBtn.addEventListener("click", switchTeam);
@@ -1044,12 +1059,7 @@
     document.addEventListener("keydown", function (event) {
         if (state.screen !== "game") return;
         if (event.ctrlKey || event.metaKey || event.altKey) return;
-        if (event.target instanceof HTMLInputElement || event.target instanceof HTMLTextAreaElement) {
-            if (event.key === "Escape" && event.target === els.proposalInput) {
-                els.proposalInput.value = "";
-            }
-            return;
-        }
+        if (event.target instanceof HTMLInputElement || event.target instanceof HTMLTextAreaElement) return;
 
         const key = event.key.toLowerCase();
         if (/^[1-9]$/.test(key)) {
