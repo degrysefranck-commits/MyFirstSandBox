@@ -78,6 +78,14 @@ Le bouton 🔊 coupe ou réactive les sons du jeu (synthétisés dans le navigat
 fichier audio). Les noms d'équipes et le réglage du son sont mémorisés dans le
 navigateur (`localStorage`).
 
+## Générique
+
+Le lancement d'une partie déclenche un **générique original d'environ huit secondes**
+(cuivres, basse et percussions synthétisés en WebAudio), puis la partie enchaîne sur les
+bruitages de bonne réponse, d'erreur, de vol et de victoire. Le générique du jeu télévisé
+étant protégé, il s'agit d'une composition maison dans le même esprit, sans aucun fichier
+audio : couper le son l'interrompt et l'empêche de repartir.
+
 ## Structure du projet
 
 ```

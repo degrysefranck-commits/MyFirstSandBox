@@ -81,6 +81,8 @@
     let renderedQuestion = null;
     let bannerTimer = null;
     let audioContext = null;
+    let themeGain = null;
+    let themeTimer = null;
 
     function shuffle(list) {
         const items = list.slice();
@@ -209,7 +211,7 @@
         return audioContext;
     }
 
-    function tone(frequency, start, duration, type, peak) {
+    function tone(frequency, start, duration, type, peak, destination) {
         const ctx = audio();
         if (!ctx) return;
         const oscillator = ctx.createOscillator();
@@ -221,9 +223,37 @@
         gain.gain.exponentialRampToValueAtTime(peak || 0.16, at + 0.02);
         gain.gain.exponentialRampToValueAtTime(0.0001, at + duration);
         oscillator.connect(gain);
-        gain.connect(ctx.destination);
+        gain.connect(destination || ctx.destination);
         oscillator.start(at);
         oscillator.stop(at + duration + 0.03);
+    }
+
+    function noise(start, duration, peak, destination) {
+        const ctx = audio();
+        if (!ctx) return;
+        const frames = Math.max(1, Math.floor(ctx.sampleRate * duration));
+        const buffer = ctx.createBuffer(1, frames, ctx.sampleRate);
+        const data = buffer.getChannelData(0);
+        for (let i = 0; i < frames; i += 1) {
+            data[i] = (Math.random() * 2 - 1) * (1 - i / frames);
+        }
+        const source = ctx.createBufferSource();
+        const gain = ctx.createGain();
+        gain.gain.value = peak;
+        source.buffer = buffer;
+        source.connect(gain);
+        gain.connect(destination || ctx.destination);
+        source.start(ctx.currentTime + start);
+    }
+
+    function kick(start, destination) {
+        tone(150, start, 0.1, "sine", 0.2, destination);
+        tone(72, start + 0.02, 0.16, "sine", 0.16, destination);
+    }
+
+    function snare(start, destination) {
+        noise(start, 0.13, 0.05, destination);
+        tone(190, start, 0.06, "triangle", 0.05, destination);
     }
 
     function sfx(name) {
@@ -256,6 +286,86 @@
             default:
                 tone(880, 0, 0.05, "triangle", 0.06);
         }
+    }
+
+    /* ---------- Générique ---------- */
+
+    function stopTheme() {
+        clearTimeout(themeTimer);
+        themeTimer = null;
+        const node = themeGain;
+        themeGain = null;
+        if (!node || !audioContext) return;
+        try {
+            const now = audioContext.currentTime;
+            node.gain.cancelScheduledValues(now);
+            node.gain.setValueAtTime(Math.max(node.gain.value, 0.0001), now);
+            node.gain.exponentialRampToValueAtTime(0.0001, now + 0.12);
+            setTimeout(function () {
+                node.disconnect();
+            }, 260);
+        } catch (error) {
+            try {
+                node.disconnect();
+            } catch (ignored) {
+                /* déjà déconnecté */
+            }
+        }
+    }
+
+    function playTheme() {
+        const ctx = audio();
+        if (!ctx) return;
+        stopTheme();
+
+        const master = ctx.createGain();
+        master.gain.value = 0.7;
+        master.connect(ctx.destination);
+        themeGain = master;
+
+        const beats = [
+            0, 0.72, 1.44, 2.16, 2.88, 3.6, 4.32, 5.04, 5.76
+        ];
+        beats.forEach(function (start) {
+            kick(start, master);
+        });
+        [0.36, 1.08, 1.8, 2.52, 3.24, 3.96, 4.68, 5.4].forEach(function (start) {
+            snare(start, master);
+        });
+
+        [
+            [523.25, 0, 0.34],
+            [659.25, 0.36, 0.34],
+            [783.99, 0.72, 0.34],
+            [1046.5, 1.08, 0.68],
+            [987.77, 1.8, 0.34],
+            [783.99, 2.16, 0.34],
+            [659.25, 2.52, 0.68],
+            [587.33, 3.24, 0.34],
+            [698.46, 3.6, 0.34],
+            [880, 3.96, 0.68],
+            [783.99, 4.68, 0.34],
+            [659.25, 5.04, 0.34],
+            [523.25, 5.4, 0.34],
+            [783.99, 5.76, 0.56]
+        ].forEach(function (note) {
+            tone(note[0], note[1], note[2] + 0.1, "triangle", 0.12, master);
+        });
+
+        [
+            [130.81, 0, 1.34],
+            [98, 1.44, 1.34],
+            [87.31, 2.88, 1.34],
+            [130.81, 4.32, 1.34]
+        ].forEach(function (note) {
+            tone(note[0], note[1], note[2], "sawtooth", 0.06, master);
+        });
+
+        [261.63, 329.63, 392, 523.25].forEach(function (frequency) {
+            tone(frequency, 5.76, 1.5, "triangle", 0.08, master);
+        });
+
+        themeTimer = setTimeout(stopTheme, 8000);
     }
 
     /* ---------- Préférences ---------- */
@@ -346,6 +456,7 @@
         renderedQuestion = null;
 
         showScreen("game");
+        playTheme();
         loadQuestion();
         banner(state.teams[0].name + " commence la manche 1 !");
     }
@@ -750,6 +861,7 @@
     function goHome() {
         const inGame = state.screen === "game";
         if (inGame && !window.confirm("Quitter la partie en cours ?")) return;
+        stopTheme();
         state.mode = "round";
         state.question = null;
         state.history = [];
@@ -1039,6 +1151,7 @@
 
     els.soundBtn.addEventListener("click", function () {
         state.muted = !state.muted;
+        if (state.muted) stopTheme();
         renderSound();
         savePrefs();
         if (!state.muted) sfx("correct");
