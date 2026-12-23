@@ -1,80 +1,105 @@
-# MyFirstSandBox
+# La Famille en Or — le jeu
 
-Mon premier site web — une simple page Hello World en HTML/CSS.
+Un jeu de soirée jouable dans le navigateur, inspiré du jeu télévisé : deux équipes,
+des questions posées à 100 personnes, trois erreurs autorisées, et un vol qui peut
+tout faire basculer.
 
-## Lancer le site en local
+Site 100 % statique (HTML/CSS/JS, aucun build, aucun serveur, aucun compte) publié par
+GitHub Pages.
 
-Ouvre simplement `index.html` dans ton navigateur, ou lance un serveur local :
+## Jouer
+
+En ligne : [degrysefranck-commits.github.io/MyFirstSandBox](https://degrysefranck-commits.github.io/MyFirstSandBox/)
+
+En local :
 
 ```bash
 python3 -m http.server 8000
 ```
 
-Puis va sur [http://localhost:8000](http://localhost:8000).
+Puis [http://localhost:8000](http://localhost:8000). Le site fonctionne aussi en ouvrant
+directement `index.html` dans le navigateur.
 
-## Actualités quotidiennes par thème
+## Déroulé d'une partie
 
-La page propose un menu de 9 thèmes, par ordre alphabétique — 🎨 Art, 🚗 Auto, 🎭 Culture,
-💻 High-tech, 🤖 IA, 🌍 Monde, 🌿 Nature, 🏥 Santé, ⚽ Sport — et affiche pour chacun les 3 faits marquants du
-jour en français, avec une vignette image. **Chaque thème agrège 2 à 3 sources RSS** (ex. High-tech :
-Numerama + 01net + Presse Citron) : les articles sont dédupliqués par titre normalisé et classés par
-récence pour ne garder que les plus pertinents ; le nombre de sources actives est affiché sous le titre.
+1. **Accueil** : nommer les deux équipes, puis lancer la partie.
+2. **Manches 1 à 3** : trois questions tirées au hasard par manche, avec des
+   multiplicateurs de **×1**, **×2** puis **×3**.
+3. **Question** : l'animateur clique chaque réponse trouvée par l'équipe au tableau.
+   Les points s'ajoutent à la banque ; la banque n'est attribuée qu'à la fin de la question.
+4. **Trois erreurs** : l'équipe adverse peut tenter un **vol**. Une seule réponse :
+   réussie, elle empoche la banque ; ratée, la banque reste à l'équipe qui jouait.
+5. **Face à face final** : cinq questions, les deux équipes répondent à tour de rôle.
+   Réponses identiques, points doublés.
+6. **Résultats** : les points du face à face s'ajoutent aux manches, la meilleure
+   famille repart avec la couronne.
 
-Un workflow GitHub Actions (`.github/workflows/update-news.yml`) tourne chaque
-jour à 6h00 UTC : il régénère `news.json` via `scripts/update_news.py` (un flux
-RSS par thème, anciennes données conservées si un flux est indisponible) et
-commit le résultat sur `main`, ce qui redéploie automatiquement le site via
-GitHub Pages. Le choix du thème est mémorisé dans le navigateur.
+Une équipe commence une question sur deux : le tableau alterne automatiquement.
 
-Pour mettre à jour manuellement : `python3 scripts/update_news.py`.
+## Commandes de l'animateur
 
-## Tendances de recherche
+| Action | Bouton | Raccourci |
+| --- | --- | --- |
+| Révéler une réponse | clic sur la ligne du tableau | `1` à `9` |
+| Enregistrer une erreur | **Erreur** | `X` |
+| Passer la main à l'autre équipe | **Changer d'équipe** | — |
+| Annuler la dernière action | **↶ Annuler** | — |
+| Révéler toutes les réponses et clôturer | **Tout révéler** | — |
+| Question suivante | **Question suivante** | `Entrée` |
 
-En bas de page, un nuage de mots affiche les tendances **françaises** de la
-veille, consolidées sur 6 sources : Google Trends FR (recherches), Google News
-FR, France 24, France Info, Le Monde (à la une) et le top des consultations
-Wikipédia FR. `trends.json` est régénéré chaque jour par le même workflow.
+Le bouton 🔊 coupe ou réactive les sons du jeu (synthétisés dans le navigateur, aucun
+fichier audio). Les noms d'équipes et le réglage du son sont mémorisés dans le
+navigateur (`localStorage`).
 
-## Gestion dynamique des thèmes
+## Structure du projet
 
-Le bouton **⚙️** à la fin du menu des thèmes ouvre une modale de gestion :
+```
+index.html          les trois écrans (accueil, plateau, résultats)
+style.css           décor de plateau, tableau des réponses, responsive
+app.js              moteur de jeu (manches, banque, erreurs, vol, face à face)
+data/questions.js   banque de questions et de réponses
+favicon.svg         icône du site
+```
 
-- **masquer** un thème par défaut (🗑, restaurable via ↺ ou « Réafficher les thèmes par défaut ») ;
-- **ajouter un thème personnalisé en un seul mot** (ex. « espace », « cinéma », « bitcoin ») :
-  l’application génère automatiquement le flux Google News FR correspondant
-  (`news.google.com/rss/search?q=<mot>`), enregistré dans le navigateur (`localStorage`), affiché
-  par ordre alphabétique avec les autres, et chargé en direct côté client (via `rss2json`, proxy
-  CORS en secours) ;
-- **supprimer** un thème personnalisé (🗑).
+Aucune dépendance : ni framework, ni étape de compilation, ni requête réseau en dehors
+des polices Google Fonts.
 
-Les thèmes personnalisés sont locaux à chaque navigateur. Pour un thème visible par tous les
-visiteurs, ajoutez-le dans `THEMES` (scripts/update_news.py) : le workflow quotidien l'intégrera
-à `news.json` automatiquement.
+## Banque de questions
 
-## Compte (Supabase — backend gratuit)
+`data/questions.js` expose `window.QUESTION_BANK` :
 
-Le bouton **👤** dans la barre de l'horloge mène à `login.html` : connexion ou création de compte
-(e-mail + pseudo + mot de passe) via **Supabase Auth**. Les personnalisations (thème choisi, thèmes
-masqués, thèmes ajoutés en un mot) sont enregistrées dans la table `user_prefs` et **synchronisées
-sur tous les appareils** du compte (cache local en `localStorage`, synchro serveur différée).
+```js
+window.QUESTION_BANK = {
+  rounds: [
+    {
+      multiplier: 1,
+      questions: [
+        {
+          text: "Nous avons interrogé 100 personnes. Citez un endroit où l'on perd son téléphone.",
+          answers: [
+            { text: "Dans le canapé", points: 26 },
+            { text: "Dans la voiture", points: 21 }
+          ]
+        }
+      ]
+    }
+  ],
+  final: [ /* questions du face à face */ ]
+}
+```
 
-### Configuration
-
-1. `supabase-config.js` : URL du projet + clé `anon` (publique, commitable sans risque) ;
-2. Exécuter `supabase/schema.sql` dans l'éditeur SQL du projet (table `user_prefs` + RLS) ;
-3. Déployer la Edge Function RSS (appelée côté serveur pour les thèmes personnalisés, donc plus de
-   proxy CORS tiers en première intention) :
-   ```bash
-   supabase functions deploy rss --project-ref <ref-du-projet>
-   ```
-   (code dans `supabase/functions/rss/index.ts` ; repli client sur `rss2json` puis `allorigins`)
-
-## Archives
-
-Chaque jour, le workflow copie le contenu de `news.json` dans `archives.json` (30 derniers jours
-conservés, clé = date UTC). Un bouton **🗄️ Archives** dans la barre de l'horloge ouvre une modale
-qui permet de revoir les actualités d'un jour précédent, par thème.
+Chaque question propose 5 à 7 réponses dont les points totalisent 100. Les questions de
+chaque manche sont mélangées à chaque partie : trois d'entre elles sont tirées par
+manche, cinq pour le face à face. Pour enrichir le jeu, il suffit d'ajouter des entrées
+dans `rounds[].questions` ou `final`.
 
 ## Publication
 
-Le site est publié sur [https://degrysefranck-commits.github.io/MyFirstSandBox/](https://degrysefranck-commits.github.io/MyFirstSandBox/).
+Le dépôt est publié par GitHub Pages depuis la branche `main` : chaque commit sur `main`
+met le site à jour, sans workflow ni génération de fichiers.
+
+## Mentions
+
+Hommage non officiel au jeu télévisé *La Famille en Or* ; aucune affiliation avec la
+production ni les ayants droit. Les questions et les réponses sont des créations
+originales.

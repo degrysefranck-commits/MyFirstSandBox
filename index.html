@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Famille en Or — Le jeu</title>
+    <meta name="description" content="Le jeu de société télévisé : deux familles, cent personnes interrogées, trois erreurs et un vol. Devinez les réponses les plus populaires.">
+    <meta name="theme-color" content="#0b0a18">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="La Famille en Or — Le jeu">
+    <meta property="og:description" content="Deux familles, cent personnes interrogées, trois erreurs et un vol : devinez les réponses les plus populaires.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="stage" aria-hidden="true">
+        <span class="spot spot-left"></span>
+        <span class="spot spot-right"></span>
+        <span class="floor"></span>
+    </div>
+
+    <header class="topbar">
+        <button class="logo" id="logo-btn" type="button" title="Revenir à l'accueil">
+            <span class="logo-la">LA</span>
+            <span class="logo-main">FAMILLE</span>
+            <span class="logo-en">EN</span>
+            <span class="logo-gold">OR</span>
+        </button>
+        <div class="hud">
+            <span class="hud-chip" id="hud-round">Manche 1 · <b>×1</b></span>
+            <button class="icon-btn" id="sound-btn" type="button" aria-pressed="true" title="Couper le son">🔊</button>
+            <button class="icon-btn" id="restart-btn" type="button" title="Nouvelle partie">↻</button>
+        </div>
+    </header>
+
+    <main id="app">
+        <section class="screen is-active" id="screen-home">
+            <div class="hero">
+                <p class="hero-kicker">Jeu de soirée · 2 équipes · 3 manches</p>
+                <h1 class="hero-title">Devinez ce que<br><span class="gold">100 personnes</span> ont répondu</h1>
+                <p class="hero-lede">
+                    Une question, sept réponses possibles, trois erreurs autorisées.
+                    Trouvez les réponses les plus populaires, remplissez la banque… et
+                    surveillez le vol de l'équipe adverse.
+                </p>
+
+                <form class="setup" id="setup-form" autocomplete="off">
+                    <div class="setup-grid">
+                        <label class="setup-field">
+                            <span>Équipe 1</span>
+                            <input id="team-a-input" type="text" maxlength="24" value="Famille Martin" required>
+                        </label>
+                        <label class="setup-field">
+                            <span>Équipe 2</span>
+                            <input id="team-b-input" type="text" maxlength="24" value="Famille Bernard" required>
+                        </label>
+                    </div>
+                    <button class="btn btn-primary btn-xl" type="submit">Commencer la partie</button>
+                </form>
+
+                <ul class="rules">
+                    <li><b>Bonne réponse</b> : cliquez la réponse sur le tableau, elle rapporte ses points.</li>
+                    <li><b>Trois erreurs</b> : la banque est mise à disposition de l'autre équipe pour un vol unique.</li>
+                    <li><b>Multiplicateurs</b> : ×1, ×2 puis ×3. La manche finale se joue en face à face.</li>
+                </ul>
+                <p class="hero-foot">Un seul écran suffit : un animateur clique, les deux familles devinent.</p>
+            </div>
+        </section>
+
+        <section class="screen" id="screen-game">
+            <div class="table">
+                <aside class="team" id="team-0" data-team="0" aria-labelledby="team-name-0">
+                    <p class="team-tag">Équipe 1</p>
+                    <h2 class="team-name" id="team-name-0" data-name>Famille Martin</h2>
+                    <p class="team-score" data-score>0</p>
+                    <p class="team-meta">
+                        <span class="team-turn" data-turn>—</span>
+                        <span class="team-bank" data-bank></span>
+                    </p>
+                </aside>
+
+                <div class="board">
+                    <div class="board-head">
+                        <p class="board-badge" id="q-badge">Question 1 · Manche 1</p>
+                        <h2 class="board-question" id="q-text">Chargement de la question…</h2>
+                    </div>
+
+                    <ol class="answers" id="answers"></ol>
+
+                    <div class="board-foot">
+                        <div class="foot-block pot">
+                            <span class="foot-label">Banque</span>
+                            <span class="pot-values">
+                                <b id="pot-value">0</b>
+                                <em id="pot-mult">×1</em>
+                            </span>
+                        </div>
+                        <div class="foot-block strikes" id="strikes" role="status" aria-live="polite" aria-label="Erreurs de l'équipe en jeu">
+                            <span class="strike"></span>
+                            <span class="strike"></span>
+                            <span class="strike"></span>
+                        </div>
+                        <div class="foot-block tally" id="final-tally">
+                            <span class="tally-item"><span data-final-name>Équipe 1</span><b data-final-0>0</b></span>
+                            <span class="tally-item"><span data-final-name>Équipe 2</span><b data-final-1>0</b></span>
+                        </div>
+                    </div>
+                </div>
+
+                <aside class="team team-alt" id="team-1" data-team="1" aria-labelledby="team-name-1">
+                    <p class="team-tag">Équipe 2</p>
+                    <h2 class="team-name" id="team-name-1" data-name>Famille Bernard</h2>
+                    <p class="team-score" data-score>0</p>
+                    <p class="team-meta">
+                        <span class="team-turn" data-turn>—</span>
+                        <span class="team-bank" data-bank></span>
+                    </p>
+                </aside>
+            </div>
+
+            <div class="controls">
+                <button class="btn btn-danger" id="strike-btn" type="button">Erreur <kbd>X</kbd></button>
+                <button class="btn btn-ghost" id="switch-btn" type="button">Changer d'équipe</button>
+                <button class="btn btn-ghost" id="undo-btn" type="button">↶ Annuler</button>
+                <button class="btn btn-ghost" id="reveal-all-btn" type="button">Tout révéler</button>
+                <button class="btn btn-primary" id="next-btn" type="button" disabled>Question suivante <kbd>⏎</kbd></button>
+            </div>
+
+            <p class="shortcuts">Raccourcis : <kbd>1</kbd>–<kbd>9</kbd> révéler une réponse · <kbd>X</kbd> erreur · <kbd>⏎</kbd> suivant</p>
+        </section>
+
+        <section class="screen" id="screen-results">
+            <div class="results">
+                <p class="results-kicker" id="results-kicker">Fin de la partie</p>
+                <h1 class="results-title" id="results-title">Famille Martin l'emporte !</h1>
+                <p class="results-lede" id="results-lede"></p>
+                <div class="results-scores" id="results-scores"></div>
+                <div class="results-actions">
+                    <button class="btn btn-primary btn-xl" id="play-again-btn" type="button">Rejouer</button>
+                    <button class="btn btn-ghost" id="results-home-btn" type="button">Accueil</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="banner" id="banner" role="status" aria-live="polite"></div>
+    <div class="confetti" id="confetti" aria-hidden="true"></div>
+
+    <footer class="site-foot">
+        Hommage non officiel au jeu télévisé <em>La Famille en Or</em> · aucune affiliation avec la production.
+    </footer>
+
+    <script src="data/questions.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
