@@ -78,13 +78,22 @@ Le bouton 🔊 coupe ou réactive les sons du jeu (synthétisés dans le navigat
 fichier audio). Les noms d'équipes et le réglage du son sont mémorisés dans le
 navigateur (`localStorage`).
 
-## Générique
+## Intro et générique
 
-Le lancement d'une partie déclenche un **générique original d'environ huit secondes**
-(cuivres, basse et percussions synthétisés en WebAudio), puis la partie enchaîne sur les
-bruitages de bonne réponse, d'erreur, de vol et de victoire. Le générique du jeu télévisé
-étant protégé, il s'agit d'une composition maison dans le même esprit, sans aucun fichier
-audio : couper le son l'interrompt et l'empêche de repartir.
+Le lancement d'une partie affiche une **intro animée d'environ sept secondes** : rideau
+qui s'ouvre, faisceaux de projecteurs, **présentateur en silhouette avec son micro**
+(SVG animé), titre et familles annoncées, le tout calé sur un **générique original**
+(cuivres, basse, grosse caisse et caisse claire synthétisés en WebAudio).
+
+- **Passable** à tout moment : bouton « Passer », `Échap`, `Entrée` ou clic sur le fond.
+- **Voix d'annonce** : la synthèse vocale du navigateur lance « Bienvenue dans La Famille
+  en Or ! » si le son est actif (silencieux sinon, et coupée si l'on passe l'intro).
+- Le plateau reste **inerte** pendant l'intro, puis la saisie reprend le focus.
+- En `prefers-reduced-motion`, l'intro est écourtée et les animations neutralisées.
+
+La vidéo et le générique du vrai jeu télévisé sont protégés, et aucune personne n'est
+filmée : tout est généré (CSS, SVG, WebAudio), sans fichier audio ou vidéo. La partie
+enchaîne ensuite sur les bruitages de bonne réponse, d'erreur, de vol et de victoire.
 
 ## Structure du projet
 

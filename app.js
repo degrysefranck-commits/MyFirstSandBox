@@ -5,6 +5,9 @@
     const FINAL_QUESTIONS = 5;
     const PREFS_KEY = "famille-en-or:prefs";
     const MAX_HISTORY = 30;
+    const INTRO_DURATION = 7000;
+    const INTRO_REDUCED_DURATION = 1300;
+    const ANNOUNCER_TEXT = "Bienvenue dans La Famille en Or !";
     const scoreFormat = new Intl.NumberFormat("fr-FR");
 
     const els = {
@@ -41,6 +44,12 @@
         proposalTurn: document.getElementById("proposal-turn"),
         proposalHint: document.getElementById("proposal-hint"),
         proposals: document.getElementById("proposals"),
+        intro: document.getElementById("intro"),
+        introTeam: [
+            document.getElementById("intro-team-0"),
+            document.getElementById("intro-team-1")
+        ],
+        introSkip: document.getElementById("intro-skip"),
         banner: document.getElementById("banner"),
         resultsKicker: document.getElementById("results-kicker"),
         resultsTitle: document.getElementById("results-title"),
@@ -83,6 +92,9 @@
     let audioContext = null;
     let themeGain = null;
     let themeTimer = null;
+    let introTimer = null;
+    let introHideTimer = null;
+    let introVoiceTimer = null;
 
     function shuffle(list) {
         const items = list.slice();
@@ -368,6 +380,96 @@
         themeTimer = setTimeout(stopTheme, 8000);
     }
 
+    /* ---------- Intro du générique ---------- */
+
+    function isIntroVisible() {
+        return Boolean(els.intro) && !els.intro.hidden;
+    }
+
+    function announce() {
+        if (state.muted) return;
+        const synth = window.speechSynthesis;
+        const Utterance = window.SpeechSynthesisUtterance;
+        if (!synth || typeof Utterance !== "function") return;
+        try {
+            synth.cancel();
+            const voice = new Utterance(ANNOUNCER_TEXT);
+            voice.lang = "fr-FR";
+            voice.rate = 0.95;
+            voice.pitch = 0.85;
+            voice.volume = 0.9;
+            synth.speak(voice);
+        } catch (error) {
+            /* synthèse vocale indisponible : l'intro reste visuelle */
+        }
+    }
+
+    function cancelAnnouncer() {
+        clearTimeout(introVoiceTimer);
+        introVoiceTimer = null;
+        const synth = window.speechSynthesis;
+        if (!synth || typeof synth.cancel !== "function") return;
+        try {
+            synth.cancel();
+        } catch (error) {
+            /* rien à annuler */
+        }
+    }
+
+    function prefersReducedMotion() {
+        return typeof window.matchMedia === "function" &&
+            window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    }
+
+    function runIntro() {
+        if (!els.intro) return;
+        clearTimeout(introTimer);
+        clearTimeout(introHideTimer);
+        clearTimeout(introVoiceTimer);
+
+        els.introTeam[0].textContent = state.teams[0].name;
+        els.introTeam[1].textContent = state.teams[1].name;
+        els.intro.hidden = false;
+        els.intro.classList.remove("is-leaving");
+
+        introVoiceTimer = setTimeout(announce, 1400);
+        introTimer = setTimeout(function () {
+            endIntro(false);
+        }, prefersReducedMotion() ? INTRO_REDUCED_DURATION : INTRO_DURATION);
+
+        if (els.introSkip) els.introSkip.focus();
+    }
+
+    function hideIntroNow() {
+        clearTimeout(introTimer);
+        clearTimeout(introHideTimer);
+        introTimer = null;
+        introHideTimer = null;
+        cancelAnnouncer();
+        if (!isIntroVisible()) return;
+        els.intro.hidden = true;
+        els.intro.classList.remove("is-leaving");
+    }
+
+    function endIntro(skipped) {
+        if (!isIntroVisible()) return;
+        if (els.intro.classList.contains("is-leaving")) return;
+        clearTimeout(introTimer);
+        introTimer = null;
+        cancelAnnouncer();
+        if (skipped) stopTheme();
+
+        els.intro.classList.add("is-leaving");
+        introHideTimer = setTimeout(function () {
+            els.intro.hidden = true;
+            els.intro.classList.remove("is-leaving");
+            focusProposal();
+        }, 520);
+
+        banner(state.teams[0].name + " commence la manche 1 !");
+        focusProposal();
+    }
+
     /* ---------- Préférences ---------- */
 
     function loadPrefs() {
@@ -458,7 +560,7 @@
         showScreen("game");
         playTheme();
         loadQuestion();
-        banner(state.teams[0].name + " commence la manche 1 !");
+        runIntro();
     }
 
     function loadQuestion() {
@@ -613,13 +715,13 @@
     }
 
     function canPropose() {
-        if (!state.question) return false;
+        if (!state.question || isIntroVisible()) return false;
         if (state.mode === "final") return state.phase === "pick" && state.final.picks.length < 2;
         return state.phase !== "awarded";
     }
 
     function focusProposal() {
-        if (state.screen !== "game") return;
+        if (state.screen !== "game" || isIntroVisible()) return;
         if (!els.proposalInput || els.proposalInput.disabled) return;
         try {
             els.proposalInput.focus({ preventScroll: true });
@@ -861,6 +963,7 @@
     function goHome() {
         const inGame = state.screen === "game";
         if (inGame && !window.confirm("Quitter la partie en cours ?")) return;
+        hideIntroNow();
         stopTheme();
         state.mode = "round";
         state.question = null;
@@ -1124,7 +1227,16 @@
         });
     });
 
+    els.introSkip.addEventListener("click", function () {
+        endIntro(true);
+    });
+
+    els.intro.addEventListener("click", function (event) {
+        if (event.target === els.intro) endIntro(true);
+    });
+
     els.answers.addEventListener("click", function (event) {
+        if (isIntroVisible()) return;
         const button = event.target.closest(".answer-btn");
         if (!button) return;
         revealAnswer(Number(button.dataset.index));
@@ -1143,11 +1255,21 @@
         }
     });
 
-    els.strikeBtn.addEventListener("click", addStrike);
-    els.switchBtn.addEventListener("click", switchTeam);
-    els.undoBtn.addEventListener("click", undo);
-    els.revealAllBtn.addEventListener("click", revealAll);
-    els.nextBtn.addEventListener("click", nextStep);
+    els.strikeBtn.addEventListener("click", function () {
+        if (!isIntroVisible()) addStrike();
+    });
+    els.switchBtn.addEventListener("click", function () {
+        if (!isIntroVisible()) switchTeam();
+    });
+    els.undoBtn.addEventListener("click", function () {
+        if (!isIntroVisible()) undo();
+    });
+    els.revealAllBtn.addEventListener("click", function () {
+        if (!isIntroVisible()) revealAll();
+    });
+    els.nextBtn.addEventListener("click", function () {
+        if (!isIntroVisible()) nextStep();
+    });
 
     els.soundBtn.addEventListener("click", function () {
         state.muted = !state.muted;
@@ -1171,6 +1293,15 @@
 
     document.addEventListener("keydown", function (event) {
         if (state.screen !== "game") return;
+
+        if (isIntroVisible()) {
+            if (event.key === "Escape" || event.key === "Enter" || event.key === " ") {
+                event.preventDefault();
+                endIntro(true);
+            }
+            return;
+        }
+
         if (event.ctrlKey || event.metaKey || event.altKey) return;
         if (event.target instanceof HTMLInputElement || event.target instanceof HTMLTextAreaElement) return;
 
