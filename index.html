@@ -12,8 +12,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="icon" type="image/svg+xml" href="favicon.svg?v=5">
-    <link rel="stylesheet" href="style.css?v=5">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg?v=6">
+    <link rel="stylesheet" href="style.css?v=6">
 </head>
 <body>
     <div class="stage" aria-hidden="true">
@@ -66,7 +66,7 @@
                     <li><b>Réponse inconnue</b> : elle compte comme une erreur. Trois erreurs et la banque part en vol.</li>
                     <li><b>Multiplicateurs</b> : ×1, ×2 puis ×3. La manche finale se joue en face à face.</li>
                 </ul>
-                <p class="hero-foot">Un seul écran suffit : chaque famille tape sa réponse au clavier, l'animateur corrige au clic.<br>Intro animée et générique original au lancement.</p>
+                <p class="hero-foot">Un seul écran suffit : chaque famille tape sa réponse au clavier, l'animateur corrige au clic.<br>Intro animée et générique de Noël au lancement.</p>
             </div>
         </section>
 
@@ -160,7 +160,9 @@
         </section>
     </main>
 
-    <div class="intro" id="intro" role="dialog" aria-modal="true" aria-label="Générique de La Famille en Or" hidden>
+    <div class="intro" id="intro" role="dialog" aria-modal="true" aria-label="Générique de Noël de La Famille en Or" hidden>
+        <span class="intro-snow" id="intro-snow" aria-hidden="true"></span>
+        <span class="intro-lights" aria-hidden="true"></span>
         <span class="intro-beam beam-a" aria-hidden="true"></span>
         <span class="intro-beam beam-b" aria-hidden="true"></span>
         <span class="intro-floor" aria-hidden="true"></span>
@@ -168,7 +170,7 @@
         <span class="intro-curtain curtain-right" aria-hidden="true"></span>
 
         <div class="intro-content">
-            <p class="intro-kicker">Ce soir sur le plateau</p>
+            <p class="intro-kicker">Édition spéciale Noël</p>
             <h2 class="intro-title">
                 <span>LA</span> <span>FAMILLE</span> <span>EN</span> <span class="gold">OR</span>
             </h2>
@@ -177,7 +179,7 @@
                 <span class="intro-vs">VS</span>
                 <span class="intro-team intro-team-b" id="intro-team-1">Famille Bernard</span>
             </div>
-            <p class="intro-sub">Cent personnes interrogées, trois erreurs, un vol… Que la meilleure famille gagne !</p>
+            <p class="intro-sub">Cent personnes interrogées, trois erreurs, un vol… et une hotte pleine de cadeaux. Joyeux Noël, et que la meilleure famille gagne !</p>
         </div>
 
         <div class="intro-host" aria-hidden="true">
@@ -196,6 +198,14 @@
                 <ellipse cx="110" cy="312" rx="74" ry="9" fill="rgba(0, 0, 0, 0.5)"/>
                 <g class="host-figure">
                     <circle cx="110" cy="56" r="27" fill="url(#host-suit)" stroke="#f5c34b" stroke-opacity="0.22"/>
+                    <g class="host-hat">
+                        <path d="M84 32 C 88 12 108 0 134 3 C 148 5 151 15 144 21 C 130 31 108 35 84 32 Z"
+                              fill="#c8142f" stroke="#7d0d1c" stroke-width="1.4"/>
+                        <path d="M96 22 C 104 12 118 8 130 8" fill="none" stroke="#ffe29a"
+                              stroke-opacity="0.5" stroke-width="3" stroke-linecap="round"/>
+                        <ellipse cx="110" cy="32" rx="30" ry="8.5" fill="#fff4ec"/>
+                        <circle cx="146" cy="9" r="8.5" fill="#fff4ec"/>
+                    </g>
                     <path d="M96 80 h28 l7 14 h-42 z" fill="#f5c34b" fill-opacity="0.75"/>
                     <path d="M110 88 C 82 92 74 124 72 196 L 148 196 C 146 124 138 92 110 88 Z"
                           fill="url(#host-suit)" stroke="#f5c34b" stroke-opacity="0.16"/>
@@ -225,6 +235,6 @@
     </footer>
 
     <script src="data/questions.js?v=5"></script>
-    <script src="app.js?v=5"></script>
+    <script src="app.js?v=6"></script>
 </body>
 </html>
