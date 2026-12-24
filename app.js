@@ -7,7 +7,7 @@
     const MAX_HISTORY = 30;
     const INTRO_DURATION = 7000;
     const INTRO_REDUCED_DURATION = 1300;
-    const ANNOUNCER_TEXT = "Bienvenue dans La Famille en Or !";
+    const ANNOUNCER_TEXT = "Bienvenue dans La Famille en Or, spécial Noël !";
     const scoreFormat = new Intl.NumberFormat("fr-FR");
 
     const els = {
@@ -50,6 +50,7 @@
             document.getElementById("intro-team-1")
         ],
         introSkip: document.getElementById("intro-skip"),
+        introSnow: document.getElementById("intro-snow"),
         banner: document.getElementById("banner"),
         resultsKicker: document.getElementById("results-kicker"),
         resultsTitle: document.getElementById("results-title"),
@@ -263,11 +264,6 @@
         tone(72, start + 0.02, 0.16, "sine", 0.16, destination);
     }
 
-    function snare(start, destination) {
-        noise(start, 0.13, 0.05, destination);
-        tone(190, start, 0.06, "triangle", 0.05, destination);
-    }
-
     function sfx(name) {
         switch (name) {
             case "correct":
@@ -325,6 +321,18 @@
         }
     }
 
+    function chime(frequency, start, duration, peak, destination) {
+        tone(frequency, start, duration, "sine", peak, destination);
+        tone(frequency * 2.01, start, duration * 0.7, "sine", peak * 0.4, destination);
+        tone(frequency * 3.02, start, duration * 0.45, "sine", peak * 0.2, destination);
+    }
+
+    function sleighBell(start, destination) {
+        noise(start, 0.06, 0.045, destination);
+        tone(2350, start, 0.05, "triangle", 0.045, destination);
+        tone(3150, start + 0.006, 0.04, "triangle", 0.03, destination);
+    }
+
     function playTheme() {
         const ctx = audio();
         if (!ctx) return;
@@ -335,47 +343,45 @@
         master.connect(ctx.destination);
         themeGain = master;
 
-        const beats = [
-            0, 0.72, 1.44, 2.16, 2.88, 3.6, 4.32, 5.04, 5.76
-        ];
-        beats.forEach(function (start) {
+        const beat = 0.36;
+
+        for (let pulse = 0; pulse < 17; pulse += 1) {
+            sleighBell(pulse * beat, master);
+        }
+        [0, 1.44, 2.88].forEach(function (start) {
             kick(start, master);
         });
-        [0.36, 1.08, 1.8, 2.52, 3.24, 3.96, 4.68, 5.4].forEach(function (start) {
-            snare(start, master);
+
+        [
+            [659.25, 0, 1],
+            [659.25, 1, 1],
+            [659.25, 2, 2],
+            [659.25, 4, 1],
+            [659.25, 5, 1],
+            [659.25, 6, 2],
+            [659.25, 8, 1],
+            [783.99, 9, 1],
+            [1046.5, 10, 1],
+            [1174.66, 11, 1],
+            [1318.51, 12, 3]
+        ].forEach(function (note) {
+            chime(note[0], note[1] * beat, note[2] * beat - 0.05, 0.11, master);
         });
 
         [
-            [523.25, 0, 0.34],
-            [659.25, 0.36, 0.34],
-            [783.99, 0.72, 0.34],
-            [1046.5, 1.08, 0.68],
-            [987.77, 1.8, 0.34],
-            [783.99, 2.16, 0.34],
-            [659.25, 2.52, 0.68],
-            [587.33, 3.24, 0.34],
-            [698.46, 3.6, 0.34],
-            [880, 3.96, 0.68],
-            [783.99, 4.68, 0.34],
-            [659.25, 5.04, 0.34],
-            [523.25, 5.4, 0.34],
-            [783.99, 5.76, 0.56]
+            [130.81, 0, 2.7],
+            [98, 2.88, 1.4],
+            [130.81, 4.32, 1.2]
         ].forEach(function (note) {
-            tone(note[0], note[1], note[2] + 0.1, "triangle", 0.12, master);
+            tone(note[0], note[1], note[2], "sawtooth", 0.05, master);
         });
 
-        [
-            [130.81, 0, 1.34],
-            [98, 1.44, 1.34],
-            [87.31, 2.88, 1.34],
-            [130.81, 4.32, 1.34]
-        ].forEach(function (note) {
-            tone(note[0], note[1], note[2], "sawtooth", 0.06, master);
+        [523.25, 659.25, 783.99, 1046.5, 1318.51].forEach(function (frequency, index) {
+            chime(frequency, 5.62 + index * 0.07, 1.5 - index * 0.12, 0.085, master);
         });
-
-        [261.63, 329.63, 392, 523.25].forEach(function (frequency) {
-            tone(frequency, 5.76, 1.5, "triangle", 0.08, master);
-        });
+        sleighBell(5.62, master);
+        sleighBell(5.86, master);
+        sleighBell(6.1, master);
 
         themeTimer = setTimeout(stopTheme, 8000);
     }
@@ -421,12 +427,30 @@
             window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     }
 
+    function seedSnow() {
+        if (!els.introSnow || prefersReducedMotion()) return;
+        if (els.introSnow.dataset.ready === "1") return;
+        els.introSnow.dataset.ready = "1";
+
+        for (let index = 0; index < 60; index += 1) {
+            const flake = document.createElement("span");
+            flake.className = "intro-flake";
+            flake.style.left = (Math.random() * 100).toFixed(2) + "%";
+            flake.style.setProperty("--flake-size", (2 + Math.random() * 4).toFixed(2) + "px");
+            flake.style.setProperty("--flake-drift", (Math.random() * 26 - 13).toFixed(2) + "vw");
+            flake.style.setProperty("--flake-duration", (5 + Math.random() * 6).toFixed(2) + "s");
+            flake.style.setProperty("--flake-delay", (-Math.random() * 9).toFixed(2) + "s");
+            els.introSnow.appendChild(flake);
+        }
+    }
+
     function runIntro() {
         if (!els.intro) return;
         clearTimeout(introTimer);
         clearTimeout(introHideTimer);
         clearTimeout(introVoiceTimer);
 
+        seedSnow();
         els.introTeam[0].textContent = state.teams[0].name;
         els.introTeam[1].textContent = state.teams[1].name;
         els.intro.hidden = false;

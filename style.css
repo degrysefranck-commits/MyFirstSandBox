@@ -974,8 +974,9 @@ kbd {
     padding: 6vh 5vw;
     overflow: hidden;
     background:
-        radial-gradient(90% 70% at 50% 34%, rgba(46, 36, 90, 0.95), rgba(7, 6, 15, 0.98) 70%),
-        #07060f;
+        radial-gradient(80% 58% at 50% 24%, rgba(255, 214, 150, 0.16), transparent 62%),
+        radial-gradient(95% 78% at 50% 38%, rgba(20, 66, 52, 0.94), rgba(4, 12, 12, 0.99) 72%),
+        #040b09;
     opacity: 1;
 }
 
@@ -1011,8 +1012,67 @@ kbd {
 .beam-b {
     right: -10%;
     transform-origin: 50% 0;
-    background: conic-gradient(from 180deg at 50% 0%, transparent 0deg, rgba(79, 139, 255, 0.26) 13deg, transparent 33deg);
+    background: conic-gradient(from 180deg at 50% 0%, transparent 0deg, rgba(214, 40, 63, 0.3) 13deg, transparent 33deg);
     animation-delay: 0.4s, 1.6s;
+}
+
+.intro-lights {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 26px;
+    z-index: 3;
+    pointer-events: none;
+    background-image:
+        radial-gradient(6px 6px at 14px 13px, #ffd36a 55%, rgba(255, 211, 106, 0) 60%),
+        radial-gradient(6px 6px at 40px 13px, #ff6a83 55%, rgba(255, 106, 131, 0) 60%),
+        linear-gradient(to bottom,
+            rgba(255, 211, 106, 0) 12px,
+            rgba(255, 211, 106, 0.32) 12px,
+            rgba(255, 211, 106, 0.32) 13.4px,
+            rgba(255, 211, 106, 0) 13.4px);
+    background-size: 52px 26px, 52px 26px, 52px 26px;
+    background-repeat: repeat-x;
+    animation: lights-twinkle 3.4s ease-in-out infinite alternate;
+}
+
+@keyframes lights-twinkle {
+    from {
+        opacity: 0.5;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+.intro-snow {
+    position: absolute;
+    inset: 0;
+    z-index: 3;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+.intro-flake {
+    position: absolute;
+    top: -6vh;
+    width: var(--flake-size, 4px);
+    height: var(--flake-size, 4px);
+    border-radius: 50%;
+    background: #f6fbff;
+    box-shadow: 0 0 8px rgba(214, 236, 255, 0.7);
+    opacity: 0.85;
+    animation: snow-fall var(--flake-duration, 8s) linear var(--flake-delay, 0s) infinite;
+}
+
+@keyframes snow-fall {
+    from {
+        transform: translate3d(0, -8vh, 0);
+    }
+    to {
+        transform: translate3d(var(--flake-drift, 0), 108vh, 0);
+    }
 }
 
 @keyframes beam-in {
@@ -1087,11 +1147,16 @@ kbd {
 }
 
 .intro-kicker {
+    display: inline-block;
     margin: 0 0 10px;
+    padding: 5px 15px;
+    border-radius: 999px;
+    border: 1px solid rgba(214, 40, 63, 0.6);
+    background: rgba(160, 22, 42, 0.42);
     font-size: clamp(10px, 1vw, 13px);
     letter-spacing: 0.34em;
     text-transform: uppercase;
-    color: var(--gold);
+    color: var(--gold-bright);
     opacity: 0;
     animation: intro-fade-up 0.7s ease 0.95s forwards;
 }
@@ -1184,14 +1249,14 @@ kbd {
 }
 
 .intro-team-a {
-    border-color: rgba(79, 139, 255, 0.55);
-    background: rgba(79, 139, 255, 0.16);
+    border-color: rgba(61, 220, 151, 0.55);
+    background: rgba(38, 148, 104, 0.24);
     animation: team-from-left 0.75s cubic-bezier(0.2, 1.2, 0.4, 1) 2.25s forwards;
 }
 
 .intro-team-b {
-    border-color: rgba(255, 95, 134, 0.55);
-    background: rgba(255, 95, 134, 0.16);
+    border-color: rgba(255, 106, 131, 0.6);
+    background: rgba(168, 26, 47, 0.32);
     animation: team-from-right 0.75s cubic-bezier(0.2, 1.2, 0.4, 1) 2.4s forwards;
 }
 
@@ -1246,7 +1311,7 @@ kbd {
 .intro-sub {
     margin: clamp(12px, 2vh, 20px) 0 0;
     font-size: clamp(12px, 1.3vw, 15px);
-    color: var(--muted);
+    color: #cfe4d8;
     opacity: 0;
     animation: intro-fade-up 0.8s ease 3.25s forwards;
 }

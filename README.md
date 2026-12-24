@@ -78,18 +78,22 @@ Le bouton 🔊 coupe ou réactive les sons du jeu (synthétisés dans le navigat
 fichier audio). Les noms d'équipes et le réglage du son sont mémorisés dans le
 navigateur (`localStorage`).
 
-## Intro et générique
+## Intro et générique de Noël
 
-Le lancement d'une partie affiche une **intro animée d'environ sept secondes** : rideau
-qui s'ouvre, faisceaux de projecteurs, **présentateur en silhouette avec son micro**
-(SVG animé), titre et familles annoncées, le tout calé sur un **générique original**
-(cuivres, basse, grosse caisse et caisse claire synthétisés en WebAudio).
+Le lancement d'une partie affiche une **intro animée d'environ sept secondes** en version
+Noël : rideau qui s'ouvre, faisceaux de projecteurs, **présentateur en silhouette coiffé
+d'un bonnet de père Noël** (SVG animé), guirlande lumineuse, **neige qui tombe**, titre
+« Édition spéciale Noël » et familles annoncées sur fond vert sapin, le tout calé sur un
+**générique de Noël** (clochettes de traîneau, carillon et contrebasse synthétisés en
+WebAudio).
 
 - **Passable** à tout moment : bouton « Passer », `Échap`, `Entrée` ou clic sur le fond.
 - **Voix d'annonce** : la synthèse vocale du navigateur lance « Bienvenue dans La Famille
-  en Or ! » si le son est actif (silencieux sinon, et coupée si l'on passe l'intro).
+  en Or, spécial Noël ! » si le son est actif (silencieux sinon, et coupée si l'on passe
+  l'intro).
 - Le plateau reste **inerte** pendant l'intro, puis la saisie reprend le focus.
-- En `prefers-reduced-motion`, l'intro est écourtée et les animations neutralisées.
+- En `prefers-reduced-motion`, l'intro est écourtée, la neige désactivée et les animations
+  neutralisées.
 
 La vidéo et le générique du vrai jeu télévisé sont protégés, et aucune personne n'est
 filmée : tout est généré (CSS, SVG, WebAudio), sans fichier audio ou vidéo. La partie
