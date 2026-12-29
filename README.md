@@ -159,6 +159,30 @@ Deux précautions, GitHub Pages servant les fichiers avec un cache de 10 minutes
   traité au clic et à la touche `Entrée`, ce qui évite qu'une soumission native recharge
   le site et renvoie à l'accueil.
 
+## Site D'Renov (`d-renov/`)
+
+Le dépôt héberge également le site vitrine de **D'Renov**, l'entreprise de peinture,
+vitrerie et rénovation intérieure de David Degryse à Thumeries :
+
+[degrysefranck-commits.github.io/MyFirstSandBox/d-renov/](https://degrysefranck-commits.github.io/MyFirstSandBox/d-renov/)
+
+```
+d-renov/index.html   prestations, déroulé de chantier, zone, entreprise, contact
+d-renov/style.css    mise en page responsive, nuancier, apparitions au défilement
+d-renov/script.js    menu mobile, ombre d'en-tête, révélation progressive
+d-renov/favicon.svg  icône du site
+```
+
+Site statique lui aussi, sans dépendance ni build, servi par le même GitHub Pages : il
+cohabite avec le jeu, qui reste à la racine du dépôt. Les conventions de cache
+s'appliquent de la même façon (`style.css?v=1`, `script.js?v=1`).
+
+Les informations légales affichées (D RENOV, SARL, SIREN 837 864 164, gérant David
+Degryse, 8 rue Roger Salengro à Thumeries, activité « travaux de peinture et vitrerie »)
+proviennent du registre public des entreprises. **Le téléphone et l'email sont à
+compléter** dans la section contact de `d-renov/index.html` : aucune coordonnée n'a été
+inventée.
+
 ## Mentions
 
 Hommage non officiel au jeu télévisé *La Famille en Or* ; aucune affiliation avec la
