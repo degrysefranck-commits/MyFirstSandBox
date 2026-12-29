@@ -21,6 +21,19 @@ python3 -m http.server 8000
 Puis [http://localhost:8000](http://localhost:8000). Le site fonctionne aussi en ouvrant
 directement `index.html` dans le navigateur.
 
+## Version iOS
+
+`ios/` contient le même jeu en application iOS native (SwiftUI, iOS 17), avec les mêmes
+règles et la même banque de questions. Sur un Mac avec Xcode :
+
+```bash
+open ios/FamilleEnOr.xcodeproj
+```
+
+puis `⌘R` sur un simulateur iPhone. Le moteur, la reconnaissance des réponses et les sons
+sont vérifiés automatiquement contre `app.js` (`bash ios/verification/run-checks.sh`).
+Détails, prérequis et publication : [ios/README.md](ios/README.md).
+
 ## Déroulé d'une partie
 
 1. **Accueil** : nommer les deux équipes, puis lancer la partie.
@@ -107,10 +120,12 @@ style.css           décor de plateau, tableau des réponses, responsive
 app.js              moteur de jeu (manches, banque, erreurs, vol, face à face)
 data/questions.js   banque de questions et de réponses
 favicon.svg         icône du site
+ios/                application iOS native du même jeu (voir ios/README.md)
 ```
 
 Aucune dépendance : ni framework, ni étape de compilation, ni requête réseau en dehors
-des polices Google Fonts.
+des polices Google Fonts. La version iOS n'ajoute aucune dépendance non plus : uniquement
+SwiftUI, `Foundation` et `AVFoundation`.
 
 ## Banque de questions
 
