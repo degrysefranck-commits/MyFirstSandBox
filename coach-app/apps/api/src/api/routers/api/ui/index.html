@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Coach Personnel</title>
+  <style>
+    :root { --bg: #0f172a; --card: #1e293b; --text: #e2e8f0; --muted: #94a3b8; --accent: #38bdf8; --accent2: #34d399; }
+    * { box-sizing: border-box; }
+    body { font-family: system-ui, sans-serif; margin: 0; background: var(--bg); color: var(--text); }
+    header { display: flex; justify-content: space-between; align-items: center; padding: 1rem 1.5rem; border-bottom: 1px solid #334155; }
+    header h1 { font-size: 1.2rem; margin: 0; }
+    #streak { color: var(--accent2); font-weight: 600; }
+    main { max-width: 900px; margin: 1.5rem auto; padding: 0 1rem; display: grid; gap: 1rem; }
+    .card { background: var(--card); border-radius: 12px; padding: 1rem 1.25rem; }
+    .card h2 { margin: 0 0 .5rem; font-size: 1rem; color: var(--accent); }
+    .muted { color: var(--muted); font-size: .9em; }
+    button { font: inherit; background: var(--accent); color: #082f49; border: 0; border-radius: 8px; padding: .45rem .9rem; cursor: pointer; font-weight: 600; }
+    button.secondary { background: #334155; color: var(--text); }
+    button:disabled { opacity: .5; cursor: default; }
+    input, textarea { font: inherit; padding: .45rem .6rem; border-radius: 8px; border: 1px solid #334155; background: #0f172a; color: var(--text); }
+    #goals { display: flex; flex-wrap: wrap; gap: .5rem; margin: .75rem 0; }
+    .goal { border: 1px solid #334155; border-radius: 999px; padding: .35rem .8rem; cursor: pointer; user-select: none; }
+    .goal.selected { background: var(--accent); color: #082f49; border-color: var(--accent); font-weight: 600; }
+    #chat-log { height: 320px; overflow-y: auto; display: flex; flex-direction: column; gap: .5rem; margin-bottom: .75rem; }
+    .msg { max-width: 80%; padding: .5rem .8rem; border-radius: 10px; white-space: pre-wrap; }
+    .msg.user { align-self: flex-end; background: var(--accent); color: #082f49; }
+    .msg.assistant { align-self: flex-start; background: #334155; }
+    #chat-form { display: flex; gap: .5rem; }
+    #chat-form input { flex: 1; }
+    ul#routines { list-style: none; padding: 0; margin: 0 0 .75rem; }
+    ul#routines li { padding: .4rem 0; border-bottom: 1px solid #334155; }
+    #routine-form { display: flex; gap: .5rem; }
+    #routine-form input { flex: 1; }
+    .error { color: #f87171; }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🎯 Coach Personnel</h1>
+    <span id="streak"></span>
+  </header>
+  <main>
+    <section id="onboarding" class="card hidden">
+      <h2>Bienvenue ! Quels sont tes objectifs ?</h2>
+      <p class="muted">Choisis 1 à 3 objectifs. Ton coach s'adaptera à toi.</p>
+      <div id="goals"></div>
+      <button id="onboarding-submit">Commencer</button>
+      <span id="onboarding-error" class="error"></span>
+    </section>
+
+    <section id="checkin-card" class="card hidden">
+      <h2>Check-in du jour</h2>
+      <div id="checkin-body"></div>
+      <button id="checkin-generate" class="secondary">Générer mon check-in</button>
+    </section>
+
+    <section id="routines-card" class="card hidden">
+      <h2>Mes routines</h2>
+      <ul id="routines"></ul>
+      <form id="routine-form">
+        <input name="title" placeholder="Nouvelle routine" required>
+        <button>Ajouter</button>
+      </form>
+    </section>
+
+    <section id="chat-card" class="card hidden">
+      <h2>Parler à mon coach</h2>
+      <div id="chat-log"></div>
+      <form id="chat-form">
+        <input name="content" placeholder="Écris à ton coach…" required autocomplete="off">
+        <button>Envoyer</button>
+      </form>
+    </section>
+  </main>
+
+  <script>
+    const api = (path, options) =>
+      fetch(`/api/v1/${path}`, options).then(async (response) => {
+        if (response.status === 204) return null;
+        const body = await response.json().catch(() => null);
+        if (!response.ok) throw new Error((body && body.detail) || response.statusText);
+        return body;
+      });
+    const escape = (text) => String(text ?? "").replace(/[&<>"]/g, (c) => `&#${c.charCodeAt(0)};`);
+    const GOAL_SUGGESTIONS = ["Dormir mieux", "Faire du sport", "Être plus concentré", "Lire plus", "Moins procrastiner", "Méditer", "Boire plus d'eau", "Écrire un journal"];
+    let selectedGoals = new Set();
+
+    function show(id) { document.getElementById(id).classList.remove("hidden"); }
+
+    async function loadProfile() {
+      const profile = await api("profile");
+      if (!profile || !profile.onboarding_done) {
+        show("onboarding");
+        renderGoals();
+        return;
+      }
+      ["checkin-card", "routines-card", "chat-card"].forEach(show);
+      await Promise.all([loadStats(), loadCheckin(), loadRoutines(), loadChat()]);
+    }
+
+    function renderGoals() {
+      document.getElementById("goals").innerHTML = GOAL_SUGGESTIONS
+        .map((g) => `<span class="goal${selectedGoals.has(g) ? " selected" : ""}" data-goal="${escape(g)}">${escape(g)}</span>`)
+        .join("");
+      document.querySelectorAll(".goal").forEach((el) =>
+        el.addEventListener("click", () => {
+          const g = el.dataset.goal;
+          if (selectedGoals.has(g)) selectedGoals.delete(g);
+          else if (selectedGoals.size < 3) selectedGoals.add(g);
+          el.classList.toggle("selected");
+        })
+      );
+    }
+
+    async function loadStats() {
+      const stats = await api("checkins/summary/stats");
+      document.getElementById("streak").textContent = `🔥 ${stats.streak} jour${stats.streak > 1 ? "s" : ""} de suite`;
+    }
+
+    async function loadCheckin() {
+      const c = await api("checkins/today");
+      const body = document.getElementById("checkin-body");
+      if (!c) {
+        body.innerHTML = `<p class="muted">Pas encore de check-in aujourd'hui.</p>`;
+        return;
+      }
+      body.innerHTML = `
+        <p><strong>${escape(c.question)}</strong></p>
+        <p class="muted">Micro-action : ${escape(c.micro_action)}</p>
+        <button id="checkin-done" ${c.done ? "disabled" : ""}>${c.done ? "✔ Fait aujourd'hui" : "Marquer comme fait"}</button>`;
+      const btn = document.getElementById("checkin-done");
+      if (btn && !c.done) btn.addEventListener("click", async () => {
+        await api(`checkins/${c.id}/done`, { method: "POST" });
+        await loadCheckin(); await loadStats();
+      });
+    }
+
+    async function loadRoutines() {
+      const routines = await api("routines");
+      document.getElementById("routines").innerHTML = routines
+        .map((r) => `<li><strong>${escape(r.title)}</strong> <span class="muted">${escape(r.detail)}</span></li>`)
+        .join("") || `<li class="muted">Aucune routine pour l'instant.</li>`;
+    }
+
+    async function loadChat() {
+      const history = await api("chat");
+      const log = document.getElementById("chat-log");
+      log.innerHTML = history.map((m) => `<div class="msg ${m.role}">${escape(m.content)}</div>`).join("");
+      log.scrollTop = log.scrollHeight;
+    }
+
+    document.getElementById("onboarding-submit").addEventListener("click", async () => {
+      const error = document.getElementById("onboarding-error");
+      error.textContent = "";
+      if (selectedGoals.size === 0) { error.textContent = "Choisis au moins un objectif."; return; }
+      await api("profile", { method: "PUT", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ goals: [...selectedGoals], onboarding_done: true }) });
+      document.getElementById("onboarding").classList.add("hidden");
+      ["checkin-card", "routines-card", "chat-card"].forEach(show);
+      await Promise.all([loadStats(), loadCheckin(), loadRoutines(), loadChat()]);
+    });
+
+    document.getElementById("checkin-generate").addEventListener("click", async () => {
+      await api("checkins/generate", { method: "POST" });
+      await loadCheckin();
+    });
+
+    document.getElementById("routine-form").addEventListener("submit", async (event) => {
+      event.preventDefault();
+      const input = event.target.elements.title;
+      await api("routines", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ title: input.value }) });
+      input.value = "";
+      await loadRoutines();
+    });
+
+    document.getElementById("chat-form").addEventListener("submit", async (event) => {
+      event.preventDefault();
+      const input = event.target.elements.content;
+      const content = input.value;
+      input.value = "";
+      const log = document.getElementById("chat-log");
+      log.innerHTML += `<div class="msg user">${escape(content)}</div>`;
+      log.scrollTop = log.scrollHeight;
+      const { history } = await api("chat", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ content }) });
+      log.innerHTML = history.map((m) => `<div class="msg ${m.role}">${escape(m.content)}</div>`).join("");
+      log.scrollTop = log.scrollHeight;
+    });
+
+    loadProfile().catch((e) => { document.querySelector("main").innerHTML = `<p class="error">${escape(e.message)}</p>`; });
+  </script>
+</body>
+</html>
